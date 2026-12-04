@@ -1,0 +1,1141 @@
+item_id,og_comps_index,negative_sample_type,acceptable_concept,unacceptable_concept,property,acceptable_sent,unacceptable_sent
+p2141,15935,co-occurrence,radio,magnetron,kan batterijen nodig hebben,een radio kan batterijen nodig hebben.,een magnetron kan batterijen nodig hebben.
+p2141,15933,taxonomic,radio,televisie,kan batterijen nodig hebben,een radio kan batterijen nodig hebben.,een televisie kan batterijen nodig hebben.
+p2141,15936,random,radio,ham,kan batterijen nodig hebben,een radio kan batterijen nodig hebben.,een ham kan batterijen nodig hebben.
+p2141,15934,overlap,radio,broodrooster,kan batterijen nodig hebben,een radio kan batterijen nodig hebben.,een broodrooster kan batterijen nodig hebben.
+p1780,36973,taxonomic,boon,rabarber,kan gesneden zijn,een boon kan gesneden zijn.,rabarber kan gesneden zijn.
+p1780,36974,overlap,boon,pinda,kan gesneden zijn,een boon kan gesneden zijn.,een pinda kan gesneden zijn.
+p1780,36976,random,boon,champagne,kan gesneden zijn,een boon kan gesneden zijn.,champagne kan gesneden zijn.
+p1780,36975,co-occurrence,boon,rijst,kan gesneden zijn,een boon kan gesneden zijn.,rijst kan gesneden zijn.
+p214,15844,random,gong,duif,kan de aandacht trekken,een gong kan de aandacht trekken.,een duif kan de aandacht trekken.
+p214,15842,overlap,gong,bekken,kan de aandacht trekken,een gong kan de aandacht trekken.,een bekken kan de aandacht trekken.
+p214,15843,co-occurrence,gong,tamboerijn,kan de aandacht trekken,een gong kan de aandacht trekken.,een tamboerijn kan de aandacht trekken.
+p214,15841,taxonomic,gong,castagnette,kan de aandacht trekken,een gong kan de aandacht trekken.,een castagnette kan de aandacht trekken.
+p2668,14167,co-occurrence,vlo,mug,kan dieren infecteren,een vlo kan dieren infecteren.,een mug kan dieren infecteren.
+p2668,14166,overlap,vlo,huisvlieg,kan dieren infecteren,een vlo kan dieren infecteren.,een huisvlieg kan dieren infecteren.
+p2668,14168,random,vlo,cello,kan dieren infecteren,een vlo kan dieren infecteren.,een cello kan dieren infecteren.
+p2668,14165,taxonomic,vlo,kever,kan dieren infecteren,een vlo kan dieren infecteren.,een kever kan dieren infecteren.
+p2575,17120,random,bed,satsuma,ondersteunt het lichaam,een bed ondersteunt het lichaam.,een satsuma ondersteunt het lichaam.
+p2575,17119,co-occurrence,bed,badkuip,ondersteunt het lichaam,een bed ondersteunt het lichaam.,een badkuip ondersteunt het lichaam.
+p2575,17118,overlap,bed,bak,ondersteunt het lichaam,een bed ondersteunt het lichaam.,een bak ondersteunt het lichaam.
+p2575,17117,taxonomic,bed,tas,ondersteunt het lichaam,een bed ondersteunt het lichaam.,een tas ondersteunt het lichaam.
+p1294,20214,overlap,papaver,geranium,heeft een zwart hart,papaver heeft een zwart hart.,een geranium heeft een zwart hart.
+p1294,20215,co-occurrence,papaver,zonnebloem,heeft een zwart hart,papaver heeft een zwart hart.,een zonnebloem heeft een zwart hart.
+p1294,20213,taxonomic,papaver,madeliefje,heeft een zwart hart,papaver heeft een zwart hart.,een madeliefje heeft een zwart hart.
+p1294,20216,random,papaver,spruitje,heeft een zwart hart,papaver heeft een zwart hart.,een spruitje heeft een zwart hart.
+p3206,16801,taxonomic,mayonaise,knoflook,kan je spuiten,mayonaise kan je spuiten.,knoflook kan je spuiten.
+p3206,16802,overlap,mayonaise,boter,kan je spuiten,mayonaise kan je spuiten.,boter kan je spuiten.
+p3206,16803,co-occurrence,mayonaise,ui,kan je spuiten,mayonaise kan je spuiten.,een ui kan je spuiten.
+p3206,16804,random,mayonaise,leguaan,kan je spuiten,mayonaise kan je spuiten.,een leguaan kan je spuiten.
+p1190,13177,taxonomic,watermeloen,meloen,kan een groene schil hebben,een watermeloen kan een groene schil hebben.,een meloen kan een groene schil hebben.
+p1190,13179,co-occurrence,watermeloen,ananas,kan een groene schil hebben,een watermeloen kan een groene schil hebben.,een ananas kan een groene schil hebben.
+p1190,13180,random,watermeloen,maïs,kan een groene schil hebben,een watermeloen kan een groene schil hebben.,maïs kan een groene schil hebben.
+p1190,13178,overlap,watermeloen,grapefruit,kan een groene schil hebben,een watermeloen kan een groene schil hebben.,een grapefruit kan een groene schil hebben.
+p1677,28775,co-occurrence,zeepaardje,dolfijn,heeft mannen die de eieren dragen,een zeepaardje heeft mannen die de eieren dragen.,een dolfijn heeft mannen die de eieren dragen.
+p1677,28774,overlap,zeepaardje,platvis,heeft mannen die de eieren dragen,een zeepaardje heeft mannen die de eieren dragen.,een platvis heeft mannen die de eieren dragen.
+p1677,28776,random,zeepaardje,schildpad,heeft mannen die de eieren dragen,een zeepaardje heeft mannen die de eieren dragen.,een schildpad heeft mannen die de eieren dragen.
+p1677,28773,taxonomic,zeepaardje,paling,heeft mannen die de eieren dragen,een zeepaardje heeft mannen die de eieren dragen.,een paling heeft mannen die de eieren dragen.
+p2058,31550,overlap,oorwarmer,sjaal,heeft twee oorkappen,een oorwarmer heeft twee oorkappen.,een sjaal heeft twee oorkappen.
+p2058,31551,co-occurrence,oorwarmer,parka,heeft twee oorkappen,een oorwarmer heeft twee oorkappen.,een parka heeft twee oorkappen.
+p2058,31549,taxonomic,oorwarmer,pantser,heeft twee oorkappen,een oorwarmer heeft twee oorkappen.,een pantser heeft twee oorkappen.
+p2058,31552,random,oorwarmer,ambulance,heeft twee oorkappen,een oorwarmer heeft twee oorkappen.,een ambulance heeft twee oorkappen.
+p3141,32409,taxonomic,haai,paling,jaagt op zeehonden,een haai jaagt op zeehonden.,een paling jaagt op zeehonden.
+p3141,32410,overlap,haai,elrits,jaagt op zeehonden,een haai jaagt op zeehonden.,een elrits jaagt op zeehonden.
+p3141,32412,random,haai,dienblad,jaagt op zeehonden,een haai jaagt op zeehonden.,een dienblad jaagt op zeehonden.
+p3141,32411,co-occurrence,haai,walvis,jaagt op zeehonden,een haai jaagt op zeehonden.,een walvis jaagt op zeehonden.
+p2247,17725,taxonomic,schip,olietanker,heeft reddingsboten,een schip heeft reddingsboten.,een olietanker heeft reddingsboten.
+p2247,17726,overlap,schip,boot,heeft reddingsboten,een schip heeft reddingsboten.,een boot heeft reddingsboten.
+p2247,17728,random,schip,bank,heeft reddingsboten,een schip heeft reddingsboten.,een bank heeft reddingsboten.
+p1850,24100,random,schorpioen,gewaad,heeft een angel,een schorpioen heeft een angel.,een gewaad heeft een angel.
+p1850,24099,co-occurrence,schorpioen,hagedis,heeft een angel,een schorpioen heeft een angel.,een hagedis heeft een angel.
+p1850,24097,taxonomic,schorpioen,spin,heeft een angel,een schorpioen heeft een angel.,een spin heeft een angel.
+p1850,24098,overlap,schorpioen,tarantula,heeft een angel,een schorpioen heeft een angel.,een tarantula heeft een angel.
+p543,14445,taxonomic,jam,gelei,kan lang bewaard worden,jam kan lang bewaard worden.,gelei kan lang bewaard worden.
+p543,14448,random,jam,hark,kan lang bewaard worden,jam kan lang bewaard worden.,een hark kan lang bewaard worden.
+p543,14446,overlap,jam,taart,kan lang bewaard worden,jam kan lang bewaard worden.,taart kan lang bewaard worden.
+p543,14447,co-occurrence,jam,aardbei,kan lang bewaard worden,jam kan lang bewaard worden.,een aardbei kan lang bewaard worden.
+p2077,4362,overlap,shirt,tas,kan los vallen,een shirt kan los vallen.,een tas kan los vallen.
+p2077,4364,random,shirt,nectarine,kan los vallen,een shirt kan los vallen.,een nectarine kan los vallen.
+p2077,4363,co-occurrence,shirt,sinaasappel,kan los vallen,een shirt kan los vallen.,een sinaasappel kan los vallen.
+p2077,4361,taxonomic,shirt,koffiezetapparaat,kan los vallen,een shirt kan los vallen.,een koffiezetapparaat kan los vallen.
+p3174,1094,overlap,donut,koekje,kan worden bedekt met hagelslag,een donut kan worden bedekt met hagelslag.,een koekje kan worden bedekt met hagelslag.
+p3174,1095,co-occurrence,donut,chocolade,kan worden bedekt met hagelslag,een donut kan worden bedekt met hagelslag.,chocolade kan worden bedekt met hagelslag.
+p3174,1096,random,donut,trui,kan worden bedekt met hagelslag,een donut kan worden bedekt met hagelslag.,een trui kan worden bedekt met hagelslag.
+p3174,1093,taxonomic,donut,taart,kan worden bedekt met hagelslag,een donut kan worden bedekt met hagelslag.,een taart kan worden bedekt met hagelslag.
+p492,36541,taxonomic,ballon,katapult,is bevestigd aan een koord,een ballon is bevestigd aan een koord.,een katapult is bevestigd aan een koord.
+p492,36542,overlap,ballon,knikker,is bevestigd aan een koord,een ballon is bevestigd aan een koord.,een knikker is bevestigd aan een koord.
+p492,36544,random,ballon,vrachtwagen,is bevestigd aan een koord,een ballon is bevestigd aan een koord.,een vrachtwagen is bevestigd aan een koord.
+p492,36543,co-occurrence,ballon,raket,is bevestigd aan een koord,een ballon is bevestigd aan een koord.,een raket is bevestigd aan een koord.
+p2491,37799,co-occurrence,duikpak,handschoen,kan deel zijn van een duikuitrusting,een duikpak kan deel zijn van een duikuitrusting.,een handschoen kan deel zijn van een duikuitrusting.
+p2491,37800,random,duikpak,pistool,kan deel zijn van een duikuitrusting,een duikpak kan deel zijn van een duikuitrusting.,een pistool kan deel zijn van een duikuitrusting.
+p2491,37798,overlap,duikpak,badpak,kan deel zijn van een duikuitrusting,een duikpak kan deel zijn van een duikuitrusting.,een badpak kan deel zijn van een duikuitrusting.
+p2491,37797,taxonomic,duikpak,balletpakje,kan deel zijn van een duikuitrusting,een duikpak kan deel zijn van een duikuitrusting.,een balletpakje kan deel zijn van een duikuitrusting.
+p2323,47448,random,kalkoen,poppetje,woont in een hok,een kalkoen woont in een hok.,een poppetje woont in een hok.
+p2323,47445,taxonomic,kalkoen,duif,woont in een hok,een kalkoen woont in een hok.,een duif woont in een hok.
+p2323,47447,co-occurrence,kalkoen,ham,woont in een hok,een kalkoen woont in een hok.,een ham woont in een hok.
+p2323,47446,overlap,kalkoen,patrijs,woont in een hok,een kalkoen woont in een hok.,een patrijs woont in een hok.
+p1613,39162,overlap,otter,gerbil,is te vinden in het water,een otter is te vinden in het water.,een gerbil is te vinden in het water.
+p1613,39163,co-occurrence,otter,wasbeer,is te vinden in het water,een otter is te vinden in het water.,een wasbeer is te vinden in het water.
+p1613,39161,taxonomic,otter,stinkdier,is te vinden in het water,een otter is te vinden in het water.,een stinkdier is te vinden in het water.
+p1613,39164,random,otter,perzik,is te vinden in het water,een otter is te vinden in het water.,een perzik is te vinden in het water.
+p3176,13470,overlap,zwaard,speer,heeft scherpe randen,een zwaard heeft scherpe randen.,een speer heeft scherpe randen.
+p3176,13469,taxonomic,zwaard,boog,heeft scherpe randen,een zwaard heeft scherpe randen.,een boog heeft scherpe randen.
+p3176,13472,random,zwaard,aardbei,heeft scherpe randen,een zwaard heeft scherpe randen.,een aardbei heeft scherpe randen.
+p3176,13471,co-occurrence,zwaard,pantser,heeft scherpe randen,een zwaard heeft scherpe randen.,een pantser heeft scherpe randen.
+p2340,41872,random,paardenbloem,aubergine,wordt geplukt,een paardenbloem wordt geplukt.,een aubergine wordt geplukt.
+p2340,41871,co-occurrence,paardenbloem,radijs,wordt geplukt,een paardenbloem wordt geplukt.,een radijs wordt geplukt.
+p2340,41869,taxonomic,paardenbloem,boterbloem,wordt geplukt,een paardenbloem wordt geplukt.,een boterbloem wordt geplukt.
+p2340,41870,overlap,paardenbloem,narcis,wordt geplukt,een paardenbloem wordt geplukt.,een narcis wordt geplukt.
+p1894,33809,taxonomic,been,vinger,is een ledemaat,een been is een ledemaat.,een vinger is een ledemaat.
+p1894,33811,co-occurrence,been,teen,is een ledemaat,een been is een ledemaat.,een teen is een ledemaat.
+p1894,33812,random,been,boter,is een ledemaat,een been is een ledemaat.,boter is een ledemaat.
+p1894,33810,overlap,been,voet,is een ledemaat,een been is een ledemaat.,een voet is een ledemaat.
+p1852,38976,random,zalm,ui,is te vinden in zoet water,zalm is te vinden in zoet water.,een ui is te vinden in zoet water.
+p1852,38973,taxonomic,zalm,paling,is te vinden in zoet water,zalm is te vinden in zoet water.,paling is te vinden in zoet water.
+p1852,38975,co-occurrence,zalm,garnaal,is te vinden in zoet water,zalm is te vinden in zoet water.,een garnaal is te vinden in zoet water.
+p1852,38974,overlap,zalm,tonijn,is te vinden in zoet water,zalm is te vinden in zoet water.,tonijn is te vinden in zoet water.
+p2516,21173,taxonomic,spiegel,schiller,heeft een vlak oppervlakte,een spiegel heeft een vlak oppervlakte.,een schiller heeft een vlak oppervlakte.
+p2516,21176,random,spiegel,viool,heeft een vlak oppervlakte,een spiegel heeft een vlak oppervlakte.,een viool heeft een vlak oppervlakte.
+p2516,21174,overlap,spiegel,wieg,heeft een vlak oppervlakte,een spiegel heeft een vlak oppervlakte.,een wieg heeft een vlak oppervlakte.
+p2516,21175,co-occurrence,spiegel,lamp,heeft een vlak oppervlakte,een spiegel heeft een vlak oppervlakte.,een lamp heeft een vlak oppervlakte.
+p2084,39991,co-occurrence,donut,broodje,wordt gegeten bij speciale gelegenheden,een donut wordt gegeten bij speciale gelegenheden.,een broodje wordt gegeten bij speciale gelegenheden.
+p2084,39990,overlap,donut,brood,wordt gegeten bij speciale gelegenheden,een donut wordt gegeten bij speciale gelegenheden.,een brood wordt gegeten bij speciale gelegenheden.
+p2084,39989,taxonomic,donut,artisjok,wordt gegeten bij speciale gelegenheden,een donut wordt gegeten bij speciale gelegenheden.,een artisjok wordt gegeten bij speciale gelegenheden.
+p2084,39992,random,donut,drum,wordt gegeten bij speciale gelegenheden,een donut wordt gegeten bij speciale gelegenheden.,een drum wordt gegeten bij speciale gelegenheden.
+p2795,29953,taxonomic,stekelvarken,bever,heeft scherpe stekels,een stekelvarken heeft scherpe stekels.,een bever heeft scherpe stekels.
+p2795,29956,random,stekelvarken,knikker,heeft scherpe stekels,een stekelvarken heeft scherpe stekels.,een knikker heeft scherpe stekels.
+p2795,29954,overlap,stekelvarken,stinkdier,heeft scherpe stekels,een stekelvarken heeft scherpe stekels.,een stinkdier heeft scherpe stekels.
+p2795,29955,co-occurrence,stekelvarken,wasbeer,heeft scherpe stekels,een stekelvarken heeft scherpe stekels.,een wasbeer heeft scherpe stekels.
+p640,22063,co-occurrence,pak,jurk,heeft een jasje,een pak heeft een jasje.,een jurk heeft een jasje.
+p640,22061,taxonomic,pak,balletpakje,heeft een jasje,een pak heeft een jasje.,een balletpakje heeft een jasje.
+p640,22062,overlap,pak,shirt,heeft een jasje,een pak heeft een jasje.,een shirt heeft een jasje.
+p640,22064,random,pak,gans,heeft een jasje,een pak heeft een jasje.,een gans heeft een jasje.
+p2146,45653,taxonomic,klem,schiller,wordt in werkplaatsen gebruikt,een klem wordt in werkplaatsen gebruikt.,een schiller wordt in werkplaatsen gebruikt.
+p2146,45655,co-occurrence,klem,schroef,wordt in werkplaatsen gebruikt,een klem wordt in werkplaatsen gebruikt.,een schroef wordt in werkplaatsen gebruikt.
+p2146,45654,overlap,klem,tang,wordt in werkplaatsen gebruikt,een klem wordt in werkplaatsen gebruikt.,een tang wordt in werkplaatsen gebruikt.
+p2146,45656,random,klem,caravan,wordt in werkplaatsen gebruikt,een klem wordt in werkplaatsen gebruikt.,een caravan wordt in werkplaatsen gebruikt.
+p1370,28339,co-occurrence,yoghurt,mayonaise,bevat lactose,yoghurt bevat lactose.,mayonaise bevat lactose.
+p1370,28337,taxonomic,yoghurt,boter,bevat lactose,yoghurt bevat lactose.,boter bevat lactose.
+p1370,28340,random,yoghurt,deegroller,bevat lactose,yoghurt bevat lactose.,een deegroller bevat lactose.
+p1370,28338,overlap,yoghurt,soep,bevat lactose,yoghurt bevat lactose.,soep bevat lactose.
+p2354,42723,co-occurrence,sjaal,trui,wordt bij sneeuwpoppen omgedaan,een sjaal wordt bij sneeuwpoppen omgedaan.,een trui wordt bij sneeuwpoppen omgedaan.
+p2354,42724,random,sjaal,vleermuis,wordt bij sneeuwpoppen omgedaan,een sjaal wordt bij sneeuwpoppen omgedaan.,een vleermuis wordt bij sneeuwpoppen omgedaan.
+p2354,42721,taxonomic,sjaal,balletpakje,wordt bij sneeuwpoppen omgedaan,een sjaal wordt bij sneeuwpoppen omgedaan.,een balletpakje wordt bij sneeuwpoppen omgedaan.
+p2830,41829,taxonomic,kool,chocolade,kool is beperkt houdbaar,kool kool is beperkt houdbaar.,chocolade kool is beperkt houdbaar.
+p2830,41830,overlap,kool,anjer,kool is beperkt houdbaar,kool kool is beperkt houdbaar.,een anjer kool is beperkt houdbaar.
+p2830,41832,random,kool,zalm,kool is beperkt houdbaar,kool kool is beperkt houdbaar.,zalm kool is beperkt houdbaar.
+p2830,41831,co-occurrence,kool,soep,kool is beperkt houdbaar,kool kool is beperkt houdbaar.,soep kool is beperkt houdbaar.
+p902,20322,overlap,zonnebloem,narcis,heeft een bruin hart,een zonnebloem heeft een bruin hart.,een narcis heeft een bruin hart.
+p902,20324,random,zonnebloem,spek,heeft een bruin hart,een zonnebloem heeft een bruin hart.,spek heeft een bruin hart.
+p902,20321,taxonomic,zonnebloem,madeliefje,heeft een bruin hart,een zonnebloem heeft een bruin hart.,een madeliefje heeft een bruin hart.
+p902,20323,co-occurrence,zonnebloem,pinda,heeft een bruin hart,een zonnebloem heeft een bruin hart.,een pinda heeft een bruin hart.
+p2351,11180,random,klem,uil,kan dingen vastklemmen,een klem kan dingen vastklemmen.,een uil kan dingen vastklemmen.
+p2351,11179,co-occurrence,klem,schroef,kan dingen vastklemmen,een klem kan dingen vastklemmen.,een schroef kan dingen vastklemmen.
+p2351,11178,overlap,klem,tang,kan dingen vastklemmen,een klem kan dingen vastklemmen.,een tang kan dingen vastklemmen.
+p2351,11177,taxonomic,klem,schiller,kan dingen vastklemmen,een klem kan dingen vastklemmen.,een schiller kan dingen vastklemmen.
+p3382,34057,taxonomic,vogelbekdier,vleermuis,is een snaveldier,een vogelbekdier is een snaveldier.,een vleermuis is een snaveldier.
+p3382,34059,co-occurrence,vogelbekdier,kangoeroe,is een snaveldier,een vogelbekdier is een snaveldier.,een kangoeroe is een snaveldier.
+p3382,34058,overlap,vogelbekdier,otter,is een snaveldier,een vogelbekdier is een snaveldier.,een otter is een snaveldier.
+p3382,34060,random,vogelbekdier,paardenbloem,is een snaveldier,een vogelbekdier is een snaveldier.,een paardenbloem is een snaveldier.
+p429,23368,random,oog,snijplank,heeft oogwit,een oog heeft oogwit.,een snijplank heeft oogwit.
+p429,23366,overlap,oog,lip,heeft oogwit,een oog heeft oogwit.,een lip heeft oogwit.
+p429,23367,co-occurrence,oog,neus,heeft oogwit,een oog heeft oogwit.,een neus heeft oogwit.
+p429,23365,taxonomic,oog,oor,heeft oogwit,een oog heeft oogwit.,een oor heeft oogwit.
+p2100,49080,random,boemerang,sok,beschrijft een boog,een boemerang beschrijft een boog.,een sok beschrijft een boog.
+p2100,49077,taxonomic,boemerang,pijl,beschrijft een boog,een boemerang beschrijft een boog.,een pijl beschrijft een boog.
+p2100,49079,co-occurrence,boemerang,harpoen,beschrijft een boog,een boemerang beschrijft een boog.,een harpoen beschrijft een boog.
+p2100,49078,overlap,boemerang,frisbee,beschrijft een boog,een boemerang beschrijft een boog.,een frisbee beschrijft een boog.
+p1016,38783,co-occurrence,bajonet,geweer,wordt gebruikt in een man-tot-mangevecht,een bajonet wordt gebruikt in een man-tot-mangevecht.,een geweer wordt gebruikt in een man-tot-mangevecht.
+p1016,38781,taxonomic,bajonet,dolk,wordt gebruikt in een man-tot-mangevecht,een bajonet wordt gebruikt in een man-tot-mangevecht.,een dolk wordt gebruikt in een man-tot-mangevecht.
+p1016,38784,random,bajonet,buggy,wordt gebruikt in een man-tot-mangevecht,een bajonet wordt gebruikt in een man-tot-mangevecht.,een buggy wordt gebruikt in een man-tot-mangevecht.
+p1016,38782,overlap,bajonet,zwaard,wordt gebruikt in een man-tot-mangevecht,een bajonet wordt gebruikt in een man-tot-mangevecht.,een zwaard wordt gebruikt in een man-tot-mangevecht.
+p2090,18829,taxonomic,oor,oog,heeft gangen,een oor heeft gangen.,een oog heeft gangen.
+p2090,18830,overlap,oor,neus,heeft gangen,een oor heeft gangen.,een neus heeft gangen.
+p2090,18831,co-occurrence,oor,tong,heeft gangen,een oor heeft gangen.,een tong heeft gangen.
+p2090,18832,random,oor,ananas,heeft gangen,een oor heeft gangen.,een ananas heeft gangen.
+p2923,15556,random,peer,paling,kan gebruikt worden voor cider,een peer kan gebruikt worden voor cider.,een paling kan gebruikt worden voor cider.
+p2923,15553,taxonomic,peer,abrikoos,kan gebruikt worden voor cider,een peer kan gebruikt worden voor cider.,een abrikoos kan gebruikt worden voor cider.
+p2923,15554,overlap,peer,meloen,kan gebruikt worden voor cider,een peer kan gebruikt worden voor cider.,een meloen kan gebruikt worden voor cider.
+p2923,15555,co-occurrence,peer,perzik,kan gebruikt worden voor cider,een peer kan gebruikt worden voor cider.,een perzik kan gebruikt worden voor cider.
+p2679,19704,random,rups,valk,gaat door een metamorfose,een rups gaat door een metamorfose.,een valk gaat door een metamorfose.
+p2679,19702,overlap,rups,wandelende tak,gaat door een metamorfose,een rups gaat door een metamorfose.,een wandelende tak gaat door een metamorfose.
+p2679,19703,co-occurrence,rups,kever,gaat door een metamorfose,een rups gaat door een metamorfose.,een kever gaat door een metamorfose.
+p2679,19701,taxonomic,rups,worm,gaat door een metamorfose,een rups gaat door een metamorfose.,een worm gaat door een metamorfose.
+p2308,26802,overlap,wasbeer,stinkdier,heeft donker omringde ogen,een wasbeer heeft donker omringde ogen.,een stinkdier heeft donker omringde ogen.
+p2308,26801,taxonomic,wasbeer,beer,heeft donker omringde ogen,een wasbeer heeft donker omringde ogen.,een beer heeft donker omringde ogen.
+p2308,26804,random,wasbeer,bezem,heeft donker omringde ogen,een wasbeer heeft donker omringde ogen.,een bezem heeft donker omringde ogen.
+p2308,26803,co-occurrence,wasbeer,eekhoorn,heeft donker omringde ogen,een wasbeer heeft donker omringde ogen.,een eekhoorn heeft donker omringde ogen.
+p2120,9419,co-occurrence,bank,schommelstoel,hoeft geen rugleuning te hebben,een bank hoeft geen rugleuning te hebben.,een schommelstoel hoeft geen rugleuning te hebben.
+p2120,9420,random,bank,flamingo,hoeft geen rugleuning te hebben,een bank hoeft geen rugleuning te hebben.,een flamingo hoeft geen rugleuning te hebben.
+p2120,9418,overlap,bank,bureau,hoeft geen rugleuning te hebben,een bank hoeft geen rugleuning te hebben.,een bureau hoeft geen rugleuning te hebben.
+p389,1181,taxonomic,dressoir,lamp,kan omslachtig zijn om te verplaatsen,een dressoir kan omslachtig zijn om te verplaatsen.,een lamp kan omslachtig zijn om te verplaatsen.
+p389,1184,random,dressoir,ananas,kan omslachtig zijn om te verplaatsen,een dressoir kan omslachtig zijn om te verplaatsen.,een ananas kan omslachtig zijn om te verplaatsen.
+p389,1182,overlap,dressoir,kast,kan omslachtig zijn om te verplaatsen,een dressoir kan omslachtig zijn om te verplaatsen.,een kast kan omslachtig zijn om te verplaatsen.
+p389,1183,co-occurrence,dressoir,bank,kan omslachtig zijn om te verplaatsen,een dressoir kan omslachtig zijn om te verplaatsen.,een bank kan omslachtig zijn om te verplaatsen.
+p2131,2056,random,broek,dolk,kan flared zijn,een broek kan flared zijn.,een dolk kan flared zijn.
+p2131,2053,taxonomic,broek,balletpakje,kan flared zijn,een broek kan flared zijn.,een balletpakje kan flared zijn.
+p2131,2055,co-occurrence,broek,blouse,kan flared zijn,een broek kan flared zijn.,een blouse kan flared zijn.
+p2131,2054,overlap,broek,rok,kan flared zijn,een broek kan flared zijn.,een rok kan flared zijn.
+p1191,41152,random,gelei,pompoen,wordt gemaakt met geleimix,gelei wordt gemaakt met geleimix.,pompoen wordt gemaakt met geleimix.
+p1191,41150,overlap,gelei,taart,wordt gemaakt met geleimix,gelei wordt gemaakt met geleimix.,taart wordt gemaakt met geleimix.
+p1191,41151,co-occurrence,gelei,aardbei,wordt gemaakt met geleimix,gelei wordt gemaakt met geleimix.,een aardbei wordt gemaakt met geleimix.
+p1191,41149,taxonomic,gelei,jam,wordt gemaakt met geleimix,gelei wordt gemaakt met geleimix.,jam wordt gemaakt met geleimix.
+p1821,13371,co-occurrence,mango,ananas,kan een rode schil hebben,een mango kan een rode schil hebben.,een ananas kan een rode schil hebben.
+p1821,13372,random,mango,pinguïn,kan een rode schil hebben,een mango kan een rode schil hebben.,een pinguïn kan een rode schil hebben.
+p1821,13369,taxonomic,mango,appel,kan een rode schil hebben,een mango kan een rode schil hebben.,een appel kan een rode schil hebben.
+p1821,13370,overlap,mango,nectarine,kan een rode schil hebben,een mango kan een rode schil hebben.,een nectarine kan een rode schil hebben.
+p3513,35536,random,parka,ijsje,is een soort jas,een parka is een soort jas.,een ijsje is een soort jas.
+p1924,41627,co-occurrence,troon,zwaard,is voor de sier,een troon is voor de sier.,een zwaard is voor de sier.
+p1924,41628,random,troon,typemachine,is voor de sier,een troon is voor de sier.,een typemachine is voor de sier.
+p1924,41625,taxonomic,troon,stoel,is voor de sier,een troon is voor de sier.,een stoel is voor de sier.
+p1924,41626,overlap,troon,bank,is voor de sier,een troon is voor de sier.,een bank is voor de sier.
+p3540,47209,taxonomic,limoen,appel,is scherp,een limoen is scherp.,een appel is scherp.
+p3540,47210,overlap,limoen,meloen,is scherp,een limoen is scherp.,een meloen is scherp.
+p3540,47211,co-occurrence,limoen,ananas,is scherp,een limoen is scherp.,een ananas is scherp.
+p3540,47212,random,limoen,schelp,is scherp,een limoen is scherp.,een schelp is scherp.
+p2176,8721,taxonomic,boekenkast,commode,kan worden gebruikt om een geheime doorgang te verbergen,een boekenkast kan worden gebruikt om een geheime doorgang te verbergen.,een commode kan worden gebruikt om een geheime doorgang te verbergen.
+p2176,8722,overlap,boekenkast,dressoir,kan worden gebruikt om een geheime doorgang te verbergen,een boekenkast kan worden gebruikt om een geheime doorgang te verbergen.,een dressoir kan worden gebruikt om een geheime doorgang te verbergen.
+p2176,8723,co-occurrence,boekenkast,hok,kan worden gebruikt om een geheime doorgang te verbergen,een boekenkast kan worden gebruikt om een geheime doorgang te verbergen.,een hok kan worden gebruikt om een geheime doorgang te verbergen.
+p2176,8724,random,boekenkast,beker,kan worden gebruikt om een geheime doorgang te verbergen,een boekenkast kan worden gebruikt om een geheime doorgang te verbergen.,een beker kan worden gebruikt om een geheime doorgang te verbergen.
+p562,31723,co-occurrence,broodrooster,oven,heeft twee of meer sleuven,een broodrooster heeft twee of meer sleuven.,een oven heeft twee of meer sleuven.
+p562,31721,taxonomic,broodrooster,koffiezetapparaat,heeft twee of meer sleuven,een broodrooster heeft twee of meer sleuven.,een koffiezetapparaat heeft twee of meer sleuven.
+p562,31722,overlap,broodrooster,magnetron,heeft twee of meer sleuven,een broodrooster heeft twee of meer sleuven.,een magnetron heeft twee of meer sleuven.
+p562,31724,random,broodrooster,krent,heeft twee of meer sleuven,een broodrooster heeft twee of meer sleuven.,een krent heeft twee of meer sleuven.
+p2660,24511,co-occurrence,pony,hond,heeft dikke manen,een pony heeft dikke manen.,een hond heeft dikke manen.
+p2660,24512,random,pony,pompoen,heeft dikke manen,een pony heeft dikke manen.,een pompoen heeft dikke manen.
+p2660,24510,overlap,pony,ezel,heeft dikke manen,een pony heeft dikke manen.,een ezel heeft dikke manen.
+p2660,24509,taxonomic,pony,zebra,heeft dikke manen,een pony heeft dikke manen.,een zebra heeft dikke manen.
+p1179,40420,random,bromfiets,wasmachine,heeft een laag vermogen,een bromfiets heeft een laag vermogen.,een wasmachine heeft een laag vermogen.
+p1179,40419,co-occurrence,bromfiets,driewieler,heeft een laag vermogen,een bromfiets heeft een laag vermogen.,een driewieler heeft een laag vermogen.
+p1179,40417,taxonomic,bromfiets,motorfiets,heeft een laag vermogen,een bromfiets heeft een laag vermogen.,een motorfiets heeft een laag vermogen.
+p1179,40418,overlap,bromfiets,fiets,heeft een laag vermogen,een bromfiets heeft een laag vermogen.,een fiets heeft een laag vermogen.
+p2022,32334,overlap,emmer,bak,bevat vloeistof,een emmer bevat vloeistof.,een bak bevat vloeistof.
+p2022,32336,random,emmer,wijn,bevat vloeistof,een emmer bevat vloeistof.,wijn bevat vloeistof.
+p2022,32333,taxonomic,emmer,vat,bevat vloeistof,een emmer bevat vloeistof.,een vat bevat vloeistof.
+p2022,32335,co-occurrence,emmer,schep,bevat vloeistof,een emmer bevat vloeistof.,een schep bevat vloeistof.
+p387,39505,taxonomic,ijsje,gelei,eet men in de zomer,een ijsje eet men in de zomer.,gelei eet men in de zomer.
+p387,39507,co-occurrence,ijsje,chocolade,eet men in de zomer,een ijsje eet men in de zomer.,chocolade eet men in de zomer.
+p387,39506,overlap,ijsje,taart,eet men in de zomer,een ijsje eet men in de zomer.,taart eet men in de zomer.
+p387,39508,random,ijsje,pelikaan,eet men in de zomer,een ijsje eet men in de zomer.,een pelikaan eet men in de zomer.
+p3410,41479,co-occurrence,neus,lip,valt op,een neus valt op.,een lip valt op.
+p3410,41480,random,neus,sok,valt op,een neus valt op.,een sok valt op.
+p3410,41477,taxonomic,neus,oog,valt op,een neus valt op.,een oog valt op.
+p3410,41478,overlap,neus,teen,valt op,een neus valt op.,een teen valt op.
+p664,38562,overlap,jurk,blouse,heeft een vrouwelijke uitstraling,een jurk heeft een vrouwelijke uitstraling.,een blouse heeft een vrouwelijke uitstraling.
+p664,38564,random,jurk,den,heeft een vrouwelijke uitstraling,een jurk heeft een vrouwelijke uitstraling.,een den heeft een vrouwelijke uitstraling.
+p664,38563,co-occurrence,jurk,badjas,heeft een vrouwelijke uitstraling,een jurk heeft een vrouwelijke uitstraling.,een badjas heeft een vrouwelijke uitstraling.
+p2489,10189,taxonomic,kip,haan,kan salmonella bij zich dragen,een kip kan salmonella bij zich dragen.,een haan kan salmonella bij zich dragen.
+p2489,10190,overlap,kip,kalkoen,kan salmonella bij zich dragen,een kip kan salmonella bij zich dragen.,een kalkoen kan salmonella bij zich dragen.
+p2489,10191,co-occurrence,kip,soep,kan salmonella bij zich dragen,een kip kan salmonella bij zich dragen.,soep kan salmonella bij zich dragen.
+p2489,10192,random,kip,beker,kan salmonella bij zich dragen,een kip kan salmonella bij zich dragen.,een beker kan salmonella bij zich dragen.
+p1570,6953,taxonomic,soep,broodje,kan in pakken verkocht worden,soep kan in pakken verkocht worden.,een broodje kan in pakken verkocht worden.
+p1570,6956,random,soep,zonnebloem,kan in pakken verkocht worden,soep kan in pakken verkocht worden.,een zonnebloem kan in pakken verkocht worden.
+p1570,6954,overlap,soep,yoghurt,kan in pakken verkocht worden,soep kan in pakken verkocht worden.,yoghurt kan in pakken verkocht worden.
+p1570,6955,co-occurrence,soep,kip,kan in pakken verkocht worden,soep kan in pakken verkocht worden.,kip kan in pakken verkocht worden.
+p3538,45797,taxonomic,sluier,balletpakje,wordt gebruikt om je gezicht mee te verbergen,een sluier wordt gebruikt om je gezicht mee te verbergen.,een balletpakje wordt gebruikt om je gezicht mee te verbergen.
+p3538,45799,co-occurrence,sluier,jurk,wordt gebruikt om je gezicht mee te verbergen,een sluier wordt gebruikt om je gezicht mee te verbergen.,een jurk wordt gebruikt om je gezicht mee te verbergen.
+p3538,45800,random,sluier,hagedis,wordt gebruikt om je gezicht mee te verbergen,een sluier wordt gebruikt om je gezicht mee te verbergen.,een hagedis wordt gebruikt om je gezicht mee te verbergen.
+p3538,45798,overlap,sluier,kous,wordt gebruikt om je gezicht mee te verbergen,een sluier wordt gebruikt om je gezicht mee te verbergen.,een kous wordt gebruikt om je gezicht mee te verbergen.
+p2032,43095,co-occurrence,duif,arend,wordt vrijgelaten tijdens een bruiloft,een duif wordt vrijgelaten tijdens een bruiloft.,een arend wordt vrijgelaten tijdens een bruiloft.
+p2032,43094,overlap,duif,winterkoning,wordt vrijgelaten tijdens een bruiloft,een duif wordt vrijgelaten tijdens een bruiloft.,een winterkoning wordt vrijgelaten tijdens een bruiloft.
+p2032,43096,random,duif,vos,wordt vrijgelaten tijdens een bruiloft,een duif wordt vrijgelaten tijdens een bruiloft.,een vos wordt vrijgelaten tijdens een bruiloft.
+p1379,17311,co-occurrence,kroonluchter,libelle,kan schitteren,een kroonluchter kan schitteren.,een libelle kan schitteren.
+p1379,17309,taxonomic,kroonluchter,gootsteen,kan schitteren,een kroonluchter kan schitteren.,een gootsteen kan schitteren.
+p1379,17312,random,kroonluchter,limoen,kan schitteren,een kroonluchter kan schitteren.,een limoen kan schitteren.
+p1379,17310,overlap,kroonluchter,lamp,kan schitteren,een kroonluchter kan schitteren.,een lamp kan schitteren.
+p3395,20457,taxonomic,pruim,olijf,heeft een pit,een pruim heeft een pit.,een olijf heeft een pit.
+p3395,20460,random,pruim,accordeon,heeft een pit,een pruim heeft een pit.,een accordeon heeft een pit.
+p3395,20458,overlap,pruim,druif,heeft een pit,een pruim heeft een pit.,een druif heeft een pit.
+p3395,20459,co-occurrence,pruim,framboos,heeft een pit,een pruim heeft een pit.,een framboos heeft een pit.
+p140,22059,co-occurrence,duizendpoot,kakkerlak,heeft honderd poten,een duizendpoot heeft honderd poten.,een kakkerlak heeft honderd poten.
+p140,22060,random,duizendpoot,pistool,heeft honderd poten,een duizendpoot heeft honderd poten.,een pistool heeft honderd poten.
+p140,22058,overlap,duizendpoot,rups,heeft honderd poten,een duizendpoot heeft honderd poten.,een rups heeft honderd poten.
+p1349,47528,random,stekelvarken,knikker,woont in de jungle,een stekelvarken woont in de jungle.,een knikker woont in de jungle.
+p1349,47525,taxonomic,stekelvarken,bever,woont in de jungle,een stekelvarken woont in de jungle.,een bever woont in de jungle.
+p1349,47526,overlap,stekelvarken,stinkdier,woont in de jungle,een stekelvarken woont in de jungle.,een stinkdier woont in de jungle.
+p1349,47527,co-occurrence,stekelvarken,wasbeer,woont in de jungle,een stekelvarken woont in de jungle.,een wasbeer woont in de jungle.
+p2172,6540,random,bier,garde,kan getapt worden,bier kan getapt worden.,een garde kan getapt worden.
+p2172,6539,co-occurrence,bier,whisky,kan getapt worden,bier kan getapt worden.,whisky kan getapt worden.
+p2172,6537,taxonomic,bier,wijn,kan getapt worden,bier kan getapt worden.,wijn kan getapt worden.
+p2172,6538,overlap,bier,cider,kan getapt worden,bier kan getapt worden.,cider kan getapt worden.
+p1154,10400,random,beitel,boterbloem,kan bikken,een beitel kan bikken.,een boterbloem kan bikken.
+p1154,10397,taxonomic,beitel,bijl,kan bikken,een beitel kan bikken.,een bijl kan bikken.
+p1154,10398,overlap,beitel,schep,kan bikken,een beitel kan bikken.,een schep kan bikken.
+p1154,10399,co-occurrence,beitel,troffel,kan bikken,een beitel kan bikken.,een troffel kan bikken.
+p1219,16778,overlap,stinkdier,wasbeer,kan een schadelijke geur spuiten,een stinkdier kan een schadelijke geur spuiten.,een wasbeer kan een schadelijke geur spuiten.
+p1219,16780,random,stinkdier,peterselie,kan een schadelijke geur spuiten,een stinkdier kan een schadelijke geur spuiten.,peterselie kan een schadelijke geur spuiten.
+p1219,16777,taxonomic,stinkdier,otter,kan een schadelijke geur spuiten,een stinkdier kan een schadelijke geur spuiten.,een otter kan een schadelijke geur spuiten.
+p1219,16779,co-occurrence,stinkdier,eekhoorn,kan een schadelijke geur spuiten,een stinkdier kan een schadelijke geur spuiten.,een eekhoorn kan een schadelijke geur spuiten.
+p2059,4401,taxonomic,onderzeeboot,asbak,kan veel lawaai maken,een onderzeeboot kan veel lawaai maken.,een asbak kan veel lawaai maken.
+p2059,4404,random,onderzeeboot,ligstoel,kan veel lawaai maken,een onderzeeboot kan veel lawaai maken.,een ligstoel kan veel lawaai maken.
+p2059,4402,overlap,onderzeeboot,kano,kan veel lawaai maken,een onderzeeboot kan veel lawaai maken.,een kano kan veel lawaai maken.
+p2059,4403,co-occurrence,onderzeeboot,haai,kan veel lawaai maken,een onderzeeboot kan veel lawaai maken.,een haai kan veel lawaai maken.
+p1737,39437,taxonomic,rijst,maïs,wordt op rijstvelden verbouwd,rijst wordt op rijstvelden verbouwd.,maïs wordt op rijstvelden verbouwd.
+p1737,39439,co-occurrence,rijst,aardappel,wordt op rijstvelden verbouwd,rijst wordt op rijstvelden verbouwd.,aardappel wordt op rijstvelden verbouwd.
+p1737,39438,overlap,rijst,bloemkool,wordt op rijstvelden verbouwd,rijst wordt op rijstvelden verbouwd.,bloemkool wordt op rijstvelden verbouwd.
+p1737,39440,random,rijst,zwaard,wordt op rijstvelden verbouwd,rijst wordt op rijstvelden verbouwd.,een zwaard wordt op rijstvelden verbouwd.
+p1718,22082,overlap,klavecimbel,harp,heeft toetsen,een klavecimbel heeft toetsen.,een harp heeft toetsen.
+p1718,22081,taxonomic,klavecimbel,banjo,heeft toetsen,een klavecimbel heeft toetsen.,een banjo heeft toetsen.
+p1718,22084,random,klavecimbel,koffiezetapparaat,heeft toetsen,een klavecimbel heeft toetsen.,een koffiezetapparaat heeft toetsen.
+p1718,22083,co-occurrence,klavecimbel,cello,heeft toetsen,een klavecimbel heeft toetsen.,een cello heeft toetsen.
+p1915,25044,random,madeliefje,broodje,heeft een geel hart,een madeliefje heeft een geel hart.,een broodje heeft een geel hart.
+p1915,25041,taxonomic,madeliefje,goudsbloem,heeft een geel hart,een madeliefje heeft een geel hart.,een goudsbloem heeft een geel hart.
+p1915,25043,co-occurrence,madeliefje,vlinder,heeft een geel hart,een madeliefje heeft een geel hart.,een vlinder heeft een geel hart.
+p1915,25042,overlap,madeliefje,lelie,heeft een geel hart,een madeliefje heeft een geel hart.,een lelie heeft een geel hart.
+p3016,8309,taxonomic,tuinslang,ballon,kan gebruikt worden om de planten water te geven,een tuinslang kan gebruikt worden om de planten water te geven.,een ballon kan gebruikt worden om de planten water te geven.
+p3016,8311,co-occurrence,tuinslang,klem,kan gebruikt worden om de planten water te geven,een tuinslang kan gebruikt worden om de planten water te geven.,een klem kan gebruikt worden om de planten water te geven.
+p3016,8310,overlap,tuinslang,bezem,kan gebruikt worden om de planten water te geven,een tuinslang kan gebruikt worden om de planten water te geven.,een bezem kan gebruikt worden om de planten water te geven.
+p3016,8312,random,tuinslang,krab,kan gebruikt worden om de planten water te geven,een tuinslang kan gebruikt worden om de planten water te geven.,een krab kan gebruikt worden om de planten water te geven.
+p1473,41244,random,whisky,worm,kan gemengd worden met andere dranken,whisky kan gemengd worden met andere dranken.,een worm kan gemengd worden met andere dranken.
+p1473,41241,taxonomic,whisky,brandewijn,kan gemengd worden met andere dranken,whisky kan gemengd worden met andere dranken.,brandewijn kan gemengd worden met andere dranken.
+p1473,41243,co-occurrence,whisky,bier,kan gemengd worden met andere dranken,whisky kan gemengd worden met andere dranken.,bier kan gemengd worden met andere dranken.
+p1473,41242,overlap,whisky,wijn,kan gemengd worden met andere dranken,whisky kan gemengd worden met andere dranken.,wijn kan gemengd worden met andere dranken.
+p1326,32513,taxonomic,boon,erwt,is een groot zaadje,een boon is een groot zaadje.,een erwt is een groot zaadje.
+p1326,32514,overlap,boon,prei,is een groot zaadje,een boon is een groot zaadje.,een prei is een groot zaadje.
+p1326,32515,co-occurrence,boon,rijst,is een groot zaadje,een boon is een groot zaadje.,rijst is een groot zaadje.
+p1326,32516,random,boon,schildpad,is een groot zaadje,een boon is een groot zaadje.,een schildpad is een groot zaadje.
+p2356,42650,overlap,koets,busje,is een vorm van openbaar vervoer,een koets is een vorm van openbaar vervoer.,een busje is een vorm van openbaar vervoer.
+p2356,42651,co-occurrence,koets,voetbal,is een vorm van openbaar vervoer,een koets is een vorm van openbaar vervoer.,een voetbal is een vorm van openbaar vervoer.
+p2356,42652,random,koets,bezem,is een vorm van openbaar vervoer,een koets is een vorm van openbaar vervoer.,een bezem is een vorm van openbaar vervoer.
+p2356,42649,taxonomic,koets,raket,is een vorm van openbaar vervoer,een koets is een vorm van openbaar vervoer.,een raket is een vorm van openbaar vervoer.
+p371,12545,taxonomic,trompet,accordeon,heeft een klankbeker,een trompet heeft een klankbeker.,een accordeon heeft een klankbeker.
+p371,12547,co-occurrence,trompet,klarinet,heeft een klankbeker,een trompet heeft een klankbeker.,een klarinet heeft een klankbeker.
+p371,12546,overlap,trompet,saxofoon,heeft een klankbeker,een trompet heeft een klankbeker.,een saxofoon heeft een klankbeker.
+p371,12548,random,trompet,olietanker,heeft een klankbeker,een trompet heeft een klankbeker.,een olietanker heeft een klankbeker.
+p3278,23492,random,schroevendraaier,breekijzer,heeft een gevormd uiteinde,een schroevendraaier heeft een gevormd uiteinde.,een breekijzer heeft een gevormd uiteinde.
+p3278,23489,taxonomic,schroevendraaier,hamer,heeft een gevormd uiteinde,een schroevendraaier heeft een gevormd uiteinde.,een hamer heeft een gevormd uiteinde.
+p3278,23491,co-occurrence,schroevendraaier,schroef,heeft een gevormd uiteinde,een schroevendraaier heeft een gevormd uiteinde.,een schroef heeft een gevormd uiteinde.
+p3278,23490,overlap,schroevendraaier,tang,heeft een gevormd uiteinde,een schroevendraaier heeft een gevormd uiteinde.,een tang heeft een gevormd uiteinde.
+p661,11798,overlap,hond,kat,kan een bal halen,een hond kan een bal halen.,een kat kan een bal halen.
+p661,11800,random,hond,klem,kan een bal halen,een hond kan een bal halen.,een klem kan een bal halen.
+p661,11797,taxonomic,hond,vos,kan een bal halen,een hond kan een bal halen.,een vos kan een bal halen.
+p661,11799,co-occurrence,hond,paard,kan een bal halen,een hond kan een bal halen.,een paard kan een bal halen.
+p499,9308,random,boter,noot,kan met toast worden gegeten,boter kan met toast worden gegeten.,een noot kan met toast worden gegeten.
+p499,9305,taxonomic,boter,kaas,kan met toast worden gegeten,boter kan met toast worden gegeten.,kaas kan met toast worden gegeten.
+p499,9307,co-occurrence,boter,meel,kan met toast worden gegeten,boter kan met toast worden gegeten.,meel kan met toast worden gegeten.
+p499,9306,overlap,boter,mayonaise,kan met toast worden gegeten,boter kan met toast worden gegeten.,mayonaise kan met toast worden gegeten.
+p1157,832,random,ambulance,lelie,kan felgekleurd zijn,een ambulance kan felgekleurd zijn.,een lelie kan felgekleurd zijn.
+p1157,831,co-occurrence,ambulance,helikopter,kan felgekleurd zijn,een ambulance kan felgekleurd zijn.,een helikopter kan felgekleurd zijn.
+p1157,830,overlap,ambulance,vrachtwagen,kan felgekleurd zijn,een ambulance kan felgekleurd zijn.,een vrachtwagen kan felgekleurd zijn.
+p1157,829,taxonomic,ambulance,auto,kan felgekleurd zijn,een ambulance kan felgekleurd zijn.,een auto kan felgekleurd zijn.
+p587,14909,taxonomic,druif,appel,kan worden gedroogd tot een rozijn,een druif kan worden gedroogd tot een rozijn.,een appel kan worden gedroogd tot een rozijn.
+p587,14910,overlap,druif,kers,kan worden gedroogd tot een rozijn,een druif kan worden gedroogd tot een rozijn.,een kers kan worden gedroogd tot een rozijn.
+p587,14911,co-occurrence,druif,wijn,kan worden gedroogd tot een rozijn,een druif kan worden gedroogd tot een rozijn.,wijn kan worden gedroogd tot een rozijn.
+p587,14912,random,druif,rups,kan worden gedroogd tot een rozijn,een druif kan worden gedroogd tot een rozijn.,een rups kan worden gedroogd tot een rozijn.
+p2813,48864,random,trein,jurk,een trein rijdt op het spoor,een trein een trein rijdt op het spoor.,een jurk een trein rijdt op het spoor.
+p2813,48862,overlap,trein,koets,een trein rijdt op het spoor,een trein een trein rijdt op het spoor.,een koets een trein rijdt op het spoor.
+p2813,48863,co-occurrence,trein,taxi,een trein rijdt op het spoor,een trein een trein rijdt op het spoor.,een taxi een trein rijdt op het spoor.
+p2813,48861,taxonomic,trein,bus,een trein rijdt op het spoor,een trein een trein rijdt op het spoor.,een bus een trein rijdt op het spoor.
+p3317,31663,co-occurrence,klok,bureau,heeft twee wijzers,een klok heeft twee wijzers.,een bureau heeft twee wijzers.
+p3317,31664,random,klok,konijn,heeft twee wijzers,een klok heeft twee wijzers.,een konijn heeft twee wijzers.
+p3317,31661,taxonomic,klok,boog,heeft twee wijzers,een klok heeft twee wijzers.,een boog heeft twee wijzers.
+p3317,31662,overlap,klok,tafel,heeft twee wijzers,een klok heeft twee wijzers.,een tafel heeft twee wijzers.
+p3241,7230,overlap,soep,yoghurt,kan in blik worden opgeslagen,soep kan in blik worden opgeslagen.,yoghurt kan in blik worden opgeslagen.
+p3241,7232,random,soep,driewieler,kan in blik worden opgeslagen,soep kan in blik worden opgeslagen.,een driewieler kan in blik worden opgeslagen.
+p3241,7231,co-occurrence,soep,kip,kan in blik worden opgeslagen,soep kan in blik worden opgeslagen.,kip kan in blik worden opgeslagen.
+p3241,7229,taxonomic,soep,broodje,kan in blik worden opgeslagen,soep kan in blik worden opgeslagen.,een broodje kan in blik worden opgeslagen.
+p1367,30725,taxonomic,trein,bus,komt aan op stations,een trein komt aan op stations.,een bus komt aan op stations.
+p1367,30728,random,trein,limousine,komt aan op stations,een trein komt aan op stations.,een limousine komt aan op stations.
+p1367,30727,co-occurrence,trein,taxi,komt aan op stations,een trein komt aan op stations.,een taxi komt aan op stations.
+p1367,30726,overlap,trein,koets,komt aan op stations,een trein komt aan op stations.,een koets komt aan op stations.
+p1023,41753,taxonomic,selderij,artisjok,is caloriearm dieetvoedsel,selderij is caloriearm dieetvoedsel.,een artisjok is caloriearm dieetvoedsel.
+p1023,41754,overlap,selderij,prei,is caloriearm dieetvoedsel,selderij is caloriearm dieetvoedsel.,een prei is caloriearm dieetvoedsel.
+p1023,41756,random,selderij,schaar,is caloriearm dieetvoedsel,selderij is caloriearm dieetvoedsel.,een schaar is caloriearm dieetvoedsel.
+p1023,41755,co-occurrence,selderij,ui,is caloriearm dieetvoedsel,selderij is caloriearm dieetvoedsel.,een ui is caloriearm dieetvoedsel.
+p2455,2797,taxonomic,havik,buizerd,kan in de bergen gevonden worden,een havik kan in de bergen gevonden worden.,een buizerd kan in de bergen gevonden worden.
+p2455,2800,random,havik,mot,kan in de bergen gevonden worden,een havik kan in de bergen gevonden worden.,een mot kan in de bergen gevonden worden.
+p2455,2799,co-occurrence,havik,duif,kan in de bergen gevonden worden,een havik kan in de bergen gevonden worden.,een duif kan in de bergen gevonden worden.
+p2455,2798,overlap,havik,nachtegaal,kan in de bergen gevonden worden,een havik kan in de bergen gevonden worden.,een nachtegaal kan in de bergen gevonden worden.
+p124,21447,co-occurrence,kastanje,eik,heeft een groene bast,een kastanje heeft een groene bast.,een eik heeft een groene bast.
+p124,21446,overlap,kastanje,esdoorn,heeft een groene bast,een kastanje heeft een groene bast.,een esdoorn heeft een groene bast.
+p124,21445,taxonomic,kastanje,berk,heeft een groene bast,een kastanje heeft een groene bast.,een berk heeft een groene bast.
+p124,21448,random,kastanje,eenwieler,heeft een groene bast,een kastanje heeft een groene bast.,een eenwieler heeft een groene bast.
+p86,29687,co-occurrence,helikopter,ambulance,heeft roterende bladen,een helikopter heeft roterende bladen.,een ambulance heeft roterende bladen.
+p86,29686,overlap,helikopter,vrachtwagen,heeft roterende bladen,een helikopter heeft roterende bladen.,een vrachtwagen heeft roterende bladen.
+p86,29688,random,helikopter,libelle,heeft roterende bladen,een helikopter heeft roterende bladen.,een libelle heeft roterende bladen.
+p86,29685,taxonomic,helikopter,vliegtuig,heeft roterende bladen,een helikopter heeft roterende bladen.,een vliegtuig heeft roterende bladen.
+p1766,41744,random,pet,koffie,maakt deel uit van vrijetijdskleding,een pet maakt deel uit van vrijetijdskleding.,koffie maakt deel uit van vrijetijdskleding.
+p1766,41742,overlap,pet,oorwarmer,maakt deel uit van vrijetijdskleding,een pet maakt deel uit van vrijetijdskleding.,een oorwarmer maakt deel uit van vrijetijdskleding.
+p1766,41741,taxonomic,pet,helm,maakt deel uit van vrijetijdskleding,een pet maakt deel uit van vrijetijdskleding.,een helm maakt deel uit van vrijetijdskleding.
+p1766,41743,co-occurrence,pet,schroef,maakt deel uit van vrijetijdskleding,een pet maakt deel uit van vrijetijdskleding.,een schroef maakt deel uit van vrijetijdskleding.
+p2315,38793,taxonomic,wieg,boekenkast,is voor babies,een wieg is voor babies.,een boekenkast is voor babies.
+p2315,38796,random,wieg,trui,is voor babies,een wieg is voor babies.,een trui is voor babies.
+p2315,38795,co-occurrence,wieg,deegroller,is voor babies,een wieg is voor babies.,een deegroller is voor babies.
+p2315,38794,overlap,wieg,bed,is voor babies,een wieg is voor babies.,een bed is voor babies.
+p3456,33253,taxonomic,chocolade,taart,kan een smaak voor melk zijn,chocolade kan een smaak voor melk zijn.,taart kan een smaak voor melk zijn.
+p3456,33255,co-occurrence,chocolade,boter,kan een smaak voor melk zijn,chocolade kan een smaak voor melk zijn.,boter kan een smaak voor melk zijn.
+p3456,33254,overlap,chocolade,ijsje,kan een smaak voor melk zijn,chocolade kan een smaak voor melk zijn.,een ijsje kan een smaak voor melk zijn.
+p3456,33256,random,chocolade,trombone,kan een smaak voor melk zijn,chocolade kan een smaak voor melk zijn.,een trombone kan een smaak voor melk zijn.
+p3501,41556,random,teen,kiwi,zit aan de voet,een teen zit aan de voet.,een kiwi zit aan de voet.
+p3501,41554,overlap,teen,duim,zit aan de voet,een teen zit aan de voet.,een duim zit aan de voet.
+p3501,41555,co-occurrence,teen,voet,zit aan de voet,een teen zit aan de voet.,een voet zit aan de voet.
+p3501,41553,taxonomic,teen,vinger,zit aan de voet,een teen zit aan de voet.,een vinger zit aan de voet.
+p3405,591,co-occurrence,gitaar,piano,kan een bas zijn,een gitaar kan een bas zijn.,een piano kan een bas zijn.
+p3405,592,random,gitaar,jojo,kan een bas zijn,een gitaar kan een bas zijn.,een jojo kan een bas zijn.
+p3405,590,overlap,gitaar,viool,kan een bas zijn,een gitaar kan een bas zijn.,een viool kan een bas zijn.
+p3405,589,taxonomic,gitaar,banjo,kan een bas zijn,een gitaar kan een bas zijn.,een banjo kan een bas zijn.
+p2400,20728,random,schorpioen,busje,heeft een gekrulde staart,een schorpioen heeft een gekrulde staart.,een busje heeft een gekrulde staart.
+p2400,20727,co-occurrence,schorpioen,wesp,heeft een gekrulde staart,een schorpioen heeft een gekrulde staart.,een wesp heeft een gekrulde staart.
+p2400,20725,taxonomic,schorpioen,spin,heeft een gekrulde staart,een schorpioen heeft een gekrulde staart.,een spin heeft een gekrulde staart.
+p2400,20726,overlap,schorpioen,tarantula,heeft een gekrulde staart,een schorpioen heeft een gekrulde staart.,een tarantula heeft een gekrulde staart.
+p468,43099,co-occurrence,wasmachine,koffiezetapparaat,ziet eruit als een doos,een wasmachine ziet eruit als een doos.,een koffiezetapparaat ziet eruit als een doos.
+p468,43100,random,wasmachine,rolschaats,ziet eruit als een doos,een wasmachine ziet eruit als een doos.,een rolschaats ziet eruit als een doos.
+p468,43097,taxonomic,wasmachine,vaatwasser,ziet eruit als een doos,een wasmachine ziet eruit als een doos.,een vaatwasser ziet eruit als een doos.
+p468,43098,overlap,wasmachine,oven,ziet eruit als een doos,een wasmachine ziet eruit als een doos.,een oven ziet eruit als een doos.
+p1195,33753,taxonomic,eland,hert,is een groot hert,een eland is een groot hert.,een hert is een groot hert.
+p1195,33755,co-occurrence,eland,wolf,is een groot hert,een eland is een groot hert.,een wolf is een groot hert.
+p1195,33754,overlap,eland,buffel,is een groot hert,een eland is een groot hert.,een buffel is een groot hert.
+p1195,33756,random,eland,mandarijn,is een groot hert,een eland is een groot hert.,een mandarijn is een groot hert.
+p2586,38505,taxonomic,helm,pet,wordt aan de voorkant vastgemaakt,een helm wordt aan de voorkant vastgemaakt.,een pet wordt aan de voorkant vastgemaakt.
+p2586,38506,overlap,helm,pantser,wordt aan de voorkant vastgemaakt,een helm wordt aan de voorkant vastgemaakt.,een pantser wordt aan de voorkant vastgemaakt.
+p2586,38507,co-occurrence,helm,handschoen,wordt aan de voorkant vastgemaakt,een helm wordt aan de voorkant vastgemaakt.,een handschoen wordt aan de voorkant vastgemaakt.
+p2586,38508,random,helm,eend,wordt aan de voorkant vastgemaakt,een helm wordt aan de voorkant vastgemaakt.,een eend wordt aan de voorkant vastgemaakt.
+p718,37413,taxonomic,donut,taart,wordt genuttigd met thee,een donut wordt genuttigd met thee.,een taart wordt genuttigd met thee.
+p718,37416,random,donut,meeuw,wordt genuttigd met thee,een donut wordt genuttigd met thee.,een meeuw wordt genuttigd met thee.
+p718,37415,co-occurrence,donut,chocolade,wordt genuttigd met thee,een donut wordt genuttigd met thee.,chocolade wordt genuttigd met thee.
+p295,37787,co-occurrence,bord,kom,kan aan de muur gehangen worden,een bord kan aan de muur gehangen worden.,een kom kan aan de muur gehangen worden.
+p295,37788,random,bord,panter,kan aan de muur gehangen worden,een bord kan aan de muur gehangen worden.,een panter kan aan de muur gehangen worden.
+p295,37785,taxonomic,bord,beker,kan aan de muur gehangen worden,een bord kan aan de muur gehangen worden.,een beker kan aan de muur gehangen worden.
+p295,37786,overlap,bord,dienblad,kan aan de muur gehangen worden,een bord kan aan de muur gehangen worden.,een dienblad kan aan de muur gehangen worden.
+p368,17065,taxonomic,pot,vat,kan saus bevatten,een pot kan saus bevatten.,een vat kan saus bevatten.
+p368,17067,co-occurrence,pot,kan,kan saus bevatten,een pot kan saus bevatten.,een kan kan saus bevatten.
+p368,17068,random,pot,cavia,kan saus bevatten,een pot kan saus bevatten.,een cavia kan saus bevatten.
+p368,17066,overlap,pot,fles,kan saus bevatten,een pot kan saus bevatten.,een fles kan saus bevatten.
+p1129,2788,random,pauw,commode,kan worden gevonden op grote landgoederen,een pauw kan worden gevonden op grote landgoederen.,een commode kan worden gevonden op grote landgoederen.
+p1129,2785,taxonomic,pauw,patrijs,kan worden gevonden op grote landgoederen,een pauw kan worden gevonden op grote landgoederen.,een patrijs kan worden gevonden op grote landgoederen.
+p1129,2786,overlap,pauw,specht,kan worden gevonden op grote landgoederen,een pauw kan worden gevonden op grote landgoederen.,een specht kan worden gevonden op grote landgoederen.
+p1129,2787,co-occurrence,pauw,libelle,kan worden gevonden op grote landgoederen,een pauw kan worden gevonden op grote landgoederen.,een libelle kan worden gevonden op grote landgoederen.
+p1568,23200,random,gong,poppetje,maakt een klingelend geluid,een gong maakt een klingelend geluid.,een poppetje maakt een klingelend geluid.
+p1568,23199,co-occurrence,gong,tamboerijn,maakt een klingelend geluid,een gong maakt een klingelend geluid.,een tamboerijn maakt een klingelend geluid.
+p1568,23197,taxonomic,gong,castagnette,maakt een klingelend geluid,een gong maakt een klingelend geluid.,een castagnette maakt een klingelend geluid.
+p1568,23198,overlap,gong,drum,maakt een klingelend geluid,een gong maakt een klingelend geluid.,een drum maakt een klingelend geluid.
+p2149,13330,overlap,boekenkast,dressoir,kan er papier op hebben liggen,een boekenkast kan er papier op hebben liggen.,een dressoir kan er papier op hebben liggen.
+p2149,13331,co-occurrence,boekenkast,hok,kan er papier op hebben liggen,een boekenkast kan er papier op hebben liggen.,een hok kan er papier op hebben liggen.
+p2149,13332,random,boekenkast,forel,kan er papier op hebben liggen,een boekenkast kan er papier op hebben liggen.,een forel kan er papier op hebben liggen.
+p2149,13329,taxonomic,boekenkast,commode,kan er papier op hebben liggen,een boekenkast kan er papier op hebben liggen.,een commode kan er papier op hebben liggen.
+p648,35901,taxonomic,zoete aardappel,wortel,is een knolgewas,een zoete aardappel is een knolgewas.,een wortel is een knolgewas.
+p648,35903,co-occurrence,zoete aardappel,tomaat,is een knolgewas,een zoete aardappel is een knolgewas.,een tomaat is een knolgewas.
+p648,35904,random,zoete aardappel,boterbloem,is een knolgewas,een zoete aardappel is een knolgewas.,een boterbloem is een knolgewas.
+p1377,17045,taxonomic,pot,vat,kan jam bevatten,een pot kan jam bevatten.,een vat kan jam bevatten.
+p1377,17047,co-occurrence,pot,kan,kan jam bevatten,een pot kan jam bevatten.,een kan kan jam bevatten.
+p1377,17046,overlap,pot,fles,kan jam bevatten,een pot kan jam bevatten.,een fles kan jam bevatten.
+p1377,17048,random,pot,noot,kan jam bevatten,een pot kan jam bevatten.,een noot kan jam bevatten.
+p724,37983,co-occurrence,wijn,druif,kan droog zijn,wijn kan droog zijn.,een druif kan droog zijn.
+p724,37981,taxonomic,wijn,champagne,kan droog zijn,wijn kan droog zijn.,champagne kan droog zijn.
+p724,37984,random,wijn,valk,kan droog zijn,wijn kan droog zijn.,een valk kan droog zijn.
+p467,26512,random,koffiezetapparaat,been,heeft knoppen voor verschillende opties,een koffiezetapparaat heeft knoppen voor verschillende opties.,een been heeft knoppen voor verschillende opties.
+p467,26509,taxonomic,koffiezetapparaat,magnetron,heeft knoppen voor verschillende opties,een koffiezetapparaat heeft knoppen voor verschillende opties.,een magnetron heeft knoppen voor verschillende opties.
+p467,26511,co-occurrence,koffiezetapparaat,koffie,heeft knoppen voor verschillende opties,een koffiezetapparaat heeft knoppen voor verschillende opties.,koffie heeft knoppen voor verschillende opties.
+p467,26510,overlap,koffiezetapparaat,broodrooster,heeft knoppen voor verschillende opties,een koffiezetapparaat heeft knoppen voor verschillende opties.,een broodrooster heeft knoppen voor verschillende opties.
+p2377,14120,random,jachtgeweer,broodje,kan mensen verwonden,een jachtgeweer kan mensen verwonden.,een broodje kan mensen verwonden.
+p2377,14119,co-occurrence,jachtgeweer,vat,kan mensen verwonden,een jachtgeweer kan mensen verwonden.,een vat kan mensen verwonden.
+p2377,14117,taxonomic,jachtgeweer,boemerang,kan mensen verwonden,een jachtgeweer kan mensen verwonden.,een boemerang kan mensen verwonden.
+p2377,14118,overlap,jachtgeweer,hamer,kan mensen verwonden,een jachtgeweer kan mensen verwonden.,een hamer kan mensen verwonden.
+p2469,43433,taxonomic,gelei,jam,is ingedikt,gelei is ingedikt.,jam is ingedikt.
+p2469,43435,co-occurrence,gelei,aardbei,is ingedikt,gelei is ingedikt.,een aardbei is ingedikt.
+p2469,43434,overlap,gelei,taart,is ingedikt,gelei is ingedikt.,taart is ingedikt.
+p2469,43436,random,gelei,mango,is ingedikt,gelei is ingedikt.,een mango is ingedikt.
+p3403,20801,taxonomic,boot,barkschip,heeft een zwaard,een boot heeft een zwaard.,een barkschip heeft een zwaard.
+p3403,20802,overlap,boot,schip,heeft een zwaard,een boot heeft een zwaard.,een schip heeft een zwaard.
+p3403,20803,co-occurrence,boot,jacht,heeft een zwaard,een boot heeft een zwaard.,een jacht heeft een zwaard.
+p3403,20804,random,boot,badjas,heeft een zwaard,een boot heeft een zwaard.,een badjas heeft een zwaard.
+p2989,40183,co-occurrence,valk,pelikaan,wordt in een valkerij gehouden,een valk wordt in een valkerij gehouden.,een pelikaan wordt in een valkerij gehouden.
+p2989,40182,overlap,valk,arend,wordt in een valkerij gehouden,een valk wordt in een valkerij gehouden.,een arend wordt in een valkerij gehouden.
+p2989,40184,random,valk,zwaan,wordt in een valkerij gehouden,een valk wordt in een valkerij gehouden.,een zwaan wordt in een valkerij gehouden.
+p2989,40181,taxonomic,valk,havik,wordt in een valkerij gehouden,een valk wordt in een valkerij gehouden.,een havik wordt in een valkerij gehouden.
+p1611,23065,taxonomic,hart,oor,heeft een hartslag,een hart heeft een hartslag.,een oor heeft een hartslag.
+p1611,23067,co-occurrence,hart,waterpas,heeft een hartslag,een hart heeft een hartslag.,een waterpas heeft een hartslag.
+p1611,23068,random,hart,kever,heeft een hartslag,een hart heeft een hartslag.,een kever heeft een hartslag.
+p1611,23066,overlap,hart,lip,heeft een hartslag,een hart heeft een hartslag.,een lip heeft een hartslag.
+p1054,38815,co-occurrence,orgel,harp,is te vinden in een kathedraal,een orgel is te vinden in een kathedraal.,een harp is te vinden in een kathedraal.
+p1054,38814,overlap,orgel,klavecimbel,is te vinden in een kathedraal,een orgel is te vinden in een kathedraal.,een klavecimbel is te vinden in een kathedraal.
+p1054,38813,taxonomic,orgel,piano,is te vinden in een kathedraal,een orgel is te vinden in een kathedraal.,een piano is te vinden in een kathedraal.
+p1054,38816,random,orgel,accordeon,is te vinden in een kathedraal,een orgel is te vinden in een kathedraal.,een accordeon is te vinden in een kathedraal.
+p1927,5828,random,boot,radio,kan door piraten worden bestuurd,een boot kan door piraten worden bestuurd.,een radio kan door piraten worden bestuurd.
+p1927,5827,co-occurrence,boot,jacht,kan door piraten worden bestuurd,een boot kan door piraten worden bestuurd.,een jacht kan door piraten worden bestuurd.
+p1927,5825,taxonomic,boot,barkschip,kan door piraten worden bestuurd,een boot kan door piraten worden bestuurd.,een barkschip kan door piraten worden bestuurd.
+p1398,24731,co-occurrence,snijplank,mes,heeft een hard opppervlakte,een snijplank heeft een hard opppervlakte.,een mes heeft een hard opppervlakte.
+p1398,24729,taxonomic,snijplank,ballon,heeft een hard opppervlakte,een snijplank heeft een hard opppervlakte.,een ballon heeft een hard opppervlakte.
+p1398,24732,random,snijplank,grapefruit,heeft een hard opppervlakte,een snijplank heeft een hard opppervlakte.,een grapefruit heeft een hard opppervlakte.
+p1398,24730,overlap,snijplank,dienblad,heeft een hard opppervlakte,een snijplank heeft een hard opppervlakte.,een dienblad heeft een hard opppervlakte.
+p1045,49018,overlap,konijn,cavia,stampt met zijn poten,een konijn stampt met zijn poten.,een cavia stampt met zijn poten.
+p1045,49019,co-occurrence,konijn,varken,stampt met zijn poten,een konijn stampt met zijn poten.,een varken stampt met zijn poten.
+p1045,49020,random,konijn,inktvis,stampt met zijn poten,een konijn stampt met zijn poten.,een inktvis stampt met zijn poten.
+p1045,49017,taxonomic,konijn,vleermuis,stampt met zijn poten,een konijn stampt met zijn poten.,een vleermuis stampt met zijn poten.
+p3062,16199,co-occurrence,sprinkhaan,wesp,kan zijn vleugels tegen elkaar wrijven,een sprinkhaan kan zijn vleugels tegen elkaar wrijven.,een wesp kan zijn vleugels tegen elkaar wrijven.
+p3062,16200,random,sprinkhaan,kom,kan zijn vleugels tegen elkaar wrijven,een sprinkhaan kan zijn vleugels tegen elkaar wrijven.,een kom kan zijn vleugels tegen elkaar wrijven.
+p3062,16198,overlap,sprinkhaan,krekel,kan zijn vleugels tegen elkaar wrijven,een sprinkhaan kan zijn vleugels tegen elkaar wrijven.,een krekel kan zijn vleugels tegen elkaar wrijven.
+p1522,23944,random,waterkoker,kalf,heeft een tuit,een waterkoker heeft een tuit.,een kalf heeft een tuit.
+p1522,23943,co-occurrence,waterkoker,broodrooster,heeft een tuit,een waterkoker heeft een tuit.,een broodrooster heeft een tuit.
+p1522,23941,taxonomic,waterkoker,rasp,heeft een tuit,een waterkoker heeft een tuit.,een rasp heeft een tuit.
+p1522,23942,overlap,waterkoker,magnetron,heeft een tuit,een waterkoker heeft een tuit.,een magnetron heeft een tuit.
+p321,13161,taxonomic,peterselie,knoflook,kan platte of gekrulde bladeren hebben,peterselie kan platte of gekrulde bladeren hebben.,knoflook kan platte of gekrulde bladeren hebben.
+p321,13163,co-occurrence,peterselie,selderij,kan platte of gekrulde bladeren hebben,peterselie kan platte of gekrulde bladeren hebben.,selderij kan platte of gekrulde bladeren hebben.
+p321,13162,overlap,peterselie,spinazie,kan platte of gekrulde bladeren hebben,peterselie kan platte of gekrulde bladeren hebben.,spinazie kan platte of gekrulde bladeren hebben.
+p321,13164,random,peterselie,taxi,kan platte of gekrulde bladeren hebben,peterselie kan platte of gekrulde bladeren hebben.,een taxi kan platte of gekrulde bladeren hebben.
+p1799,17623,co-occurrence,otter,wasbeer,kan samenwerken,een otter kan samenwerken.,een wasbeer kan samenwerken.
+p1799,17621,taxonomic,otter,stinkdier,kan samenwerken,een otter kan samenwerken.,een stinkdier kan samenwerken.
+p1799,17624,random,otter,snelboot,kan samenwerken,een otter kan samenwerken.,een snelboot kan samenwerken.
+p1799,17622,overlap,otter,vogelbekdier,kan samenwerken,een otter kan samenwerken.,een vogelbekdier kan samenwerken.
+p2715,48236,random,televisie,bloemkool,meldt het nieuws,een televisie meldt het nieuws.,een bloemkool meldt het nieuws.
+p2715,48233,taxonomic,televisie,bal,meldt het nieuws,een televisie meldt het nieuws.,een bal meldt het nieuws.
+p2715,48234,overlap,televisie,broodrooster,meldt het nieuws,een televisie meldt het nieuws.,een broodrooster meldt het nieuws.
+p2715,48235,co-occurrence,televisie,magnetron,meldt het nieuws,een televisie meldt het nieuws.,een magnetron meldt het nieuws.
+p2480,41424,random,duizendpoot,schort,is s nachts actief,een duizendpoot is s nachts actief.,een schort is s nachts actief.
+p2480,41423,co-occurrence,duizendpoot,kakkerlak,is s nachts actief,een duizendpoot is s nachts actief.,een kakkerlak is s nachts actief.
+p2480,41422,overlap,duizendpoot,rups,is s nachts actief,een duizendpoot is s nachts actief.,een rups is s nachts actief.
+p600,14797,taxonomic,melk,cider,kan tot boter gemaakt worden,melk kan tot boter gemaakt worden.,cider kan tot boter gemaakt worden.
+p600,14800,random,melk,oester,kan tot boter gemaakt worden,melk kan tot boter gemaakt worden.,een oester kan tot boter gemaakt worden.
+p600,14799,co-occurrence,melk,boter,kan tot boter gemaakt worden,melk kan tot boter gemaakt worden.,boter kan tot boter gemaakt worden.
+p600,14798,overlap,melk,yoghurt,kan tot boter gemaakt worden,melk kan tot boter gemaakt worden.,yoghurt kan tot boter gemaakt worden.
+p3430,16418,overlap,kip,kalkoen,kan scharrelen,een kip kan scharrelen.,een kalkoen kan scharrelen.
+p3430,16419,co-occurrence,kip,soep,kan scharrelen,een kip kan scharrelen.,soep kan scharrelen.
+p3430,16420,random,kip,dobbelsteen,kan scharrelen,een kip kan scharrelen.,een dobbelsteen kan scharrelen.
+p3430,16417,taxonomic,kip,haan,kan scharrelen,een kip kan scharrelen.,een haan kan scharrelen.
+p2219,19682,overlap,schaap,lam,baart lammeren,een schaap baart lammeren.,een lam baart lammeren.
+p2219,19684,random,schaap,nachtegaal,baart lammeren,een schaap baart lammeren.,een nachtegaal baart lammeren.
+p2219,19683,co-occurrence,schaap,koe,baart lammeren,een schaap baart lammeren.,een koe baart lammeren.
+p2219,19681,taxonomic,schaap,geit,baart lammeren,een schaap baart lammeren.,een geit baart lammeren.
+p3493,7444,random,hond,bever,kan meegenomen worden op een wandeling,een hond kan meegenomen worden op een wandeling.,een bever kan meegenomen worden op een wandeling.
+p3493,7442,overlap,hond,kat,kan meegenomen worden op een wandeling,een hond kan meegenomen worden op een wandeling.,een kat kan meegenomen worden op een wandeling.
+p3493,7443,co-occurrence,hond,paard,kan meegenomen worden op een wandeling,een hond kan meegenomen worden op een wandeling.,een paard kan meegenomen worden op een wandeling.
+p3493,7441,taxonomic,hond,vos,kan meegenomen worden op een wandeling,een hond kan meegenomen worden op een wandeling.,een vos kan meegenomen worden op een wandeling.
+p2697,17712,random,magnetron,koe,mag geen metaal bevatten,een magnetron mag geen metaal bevatten.,een koe mag geen metaal bevatten.
+p2697,17710,overlap,magnetron,oven,mag geen metaal bevatten,een magnetron mag geen metaal bevatten.,een oven mag geen metaal bevatten.
+p2697,17709,taxonomic,magnetron,koffiezetapparaat,mag geen metaal bevatten,een magnetron mag geen metaal bevatten.,een koffiezetapparaat mag geen metaal bevatten.
+p2697,17711,co-occurrence,magnetron,koelkast,mag geen metaal bevatten,een magnetron mag geen metaal bevatten.,een koelkast mag geen metaal bevatten.
+p3224,21303,co-occurrence,olietanker,barkschip,heeft een schoorsteen,een olietanker heeft een schoorsteen.,een barkschip heeft een schoorsteen.
+p3224,21302,overlap,olietanker,onderzeeboot,heeft een schoorsteen,een olietanker heeft een schoorsteen.,een onderzeeboot heeft een schoorsteen.
+p3224,21304,random,olietanker,zeef,heeft een schoorsteen,een olietanker heeft een schoorsteen.,een zeef heeft een schoorsteen.
+p3224,21301,taxonomic,olietanker,schip,heeft een schoorsteen,een olietanker heeft een schoorsteen.,een schip heeft een schoorsteen.
+p1226,15280,random,lepel,kraanvogel,kan voedsel oppakken,een lepel kan voedsel oppakken.,een kraanvogel kan voedsel oppakken.
+p1226,15278,overlap,lepel,spatel,kan voedsel oppakken,een lepel kan voedsel oppakken.,een spatel kan voedsel oppakken.
+p1226,15279,co-occurrence,lepel,zeef,kan voedsel oppakken,een lepel kan voedsel oppakken.,een zeef kan voedsel oppakken.
+p1226,15277,taxonomic,lepel,vat,kan voedsel oppakken,een lepel kan voedsel oppakken.,een vat kan voedsel oppakken.
+p2889,18179,co-occurrence,yoghurt,mayonaise,bevat bacteriën,yoghurt bevat bacteriën.,mayonaise bevat bacteriën.
+p2889,18180,random,yoghurt,koffie,bevat bacteriën,yoghurt bevat bacteriën.,koffie bevat bacteriën.
+p2889,18177,taxonomic,yoghurt,boter,bevat bacteriën,yoghurt bevat bacteriën.,boter bevat bacteriën.
+p2889,18178,overlap,yoghurt,melk,bevat bacteriën,yoghurt bevat bacteriën.,melk bevat bacteriën.
+p2809,39598,overlap,sprinkhaan,krekel,is moeilijk te zien,een sprinkhaan is moeilijk te zien.,een krekel is moeilijk te zien.
+p2809,39599,co-occurrence,sprinkhaan,wesp,is moeilijk te zien,een sprinkhaan is moeilijk te zien.,een wesp is moeilijk te zien.
+p2809,39600,random,sprinkhaan,doos,is moeilijk te zien,een sprinkhaan is moeilijk te zien.,een doos is moeilijk te zien.
+p192,19705,taxonomic,jojo,ballon,gaat omhoog en omlaag,een jojo gaat omhoog en omlaag.,een ballon gaat omhoog en omlaag.
+p192,19708,random,jojo,busje,gaat omhoog en omlaag,een jojo gaat omhoog en omlaag.,een busje gaat omhoog en omlaag.
+p192,19707,co-occurrence,jojo,eenwieler,gaat omhoog en omlaag,een jojo gaat omhoog en omlaag.,een eenwieler gaat omhoog en omlaag.
+p192,19706,overlap,jojo,knikker,gaat omhoog en omlaag,een jojo gaat omhoog en omlaag.,een knikker gaat omhoog en omlaag.
+p1946,46199,co-occurrence,kruk,schommelstoel,wordt gebruikt om iets op hoogte te bereiken,een kruk wordt gebruikt om iets op hoogte te bereiken.,een schommelstoel wordt gebruikt om iets op hoogte te bereiken.
+p1946,46198,overlap,kruk,tafel,wordt gebruikt om iets op hoogte te bereiken,een kruk wordt gebruikt om iets op hoogte te bereiken.,een tafel wordt gebruikt om iets op hoogte te bereiken.
+p1946,46197,taxonomic,kruk,bank,wordt gebruikt om iets op hoogte te bereiken,een kruk wordt gebruikt om iets op hoogte te bereiken.,een bank wordt gebruikt om iets op hoogte te bereiken.
+p1946,46200,random,kruk,badjas,wordt gebruikt om iets op hoogte te bereiken,een kruk wordt gebruikt om iets op hoogte te bereiken.,een badjas wordt gebruikt om iets op hoogte te bereiken.
+p2488,38015,co-occurrence,varken,cavia,wordt als spek gegeten,een varken wordt als spek gegeten.,een cavia wordt als spek gegeten.
+p2488,38013,taxonomic,varken,kameel,wordt als spek gegeten,een varken wordt als spek gegeten.,een kameel wordt als spek gegeten.
+p2488,38016,random,varken,koets,wordt als spek gegeten,een varken wordt als spek gegeten.,een koets wordt als spek gegeten.
+p2488,38014,overlap,varken,geit,wordt als spek gegeten,een varken wordt als spek gegeten.,een geit wordt als spek gegeten.
+p2566,45250,overlap,spatel,lepel,wordt in de scheikunde gebruikt,een spatel wordt in de scheikunde gebruikt.,een lepel wordt in de scheikunde gebruikt.
+p2566,45249,taxonomic,spatel,hamer,wordt in de scheikunde gebruikt,een spatel wordt in de scheikunde gebruikt.,een hamer wordt in de scheikunde gebruikt.
+p2566,45252,random,spatel,bom,wordt in de scheikunde gebruikt,een spatel wordt in de scheikunde gebruikt.,een bom wordt in de scheikunde gebruikt.
+p3104,37310,overlap,been,voet,is verbonden met de heup,een been is verbonden met de heup.,een voet is verbonden met de heup.
+p3104,37312,random,been,citroen,is verbonden met de heup,een been is verbonden met de heup.,een citroen is verbonden met de heup.
+p3104,37311,co-occurrence,been,teen,is verbonden met de heup,een been is verbonden met de heup.,een teen is verbonden met de heup.
+p3104,37309,taxonomic,been,arm,is verbonden met de heup,een been is verbonden met de heup.,een arm is verbonden met de heup.
+p862,376,random,voet,vlinder,kan een meeteenheid zijn,een voet kan een meeteenheid zijn.,een vlinder kan een meeteenheid zijn.
+p862,374,overlap,voet,been,kan een meeteenheid zijn,een voet kan een meeteenheid zijn.,een been kan een meeteenheid zijn.
+p862,373,taxonomic,voet,arm,kan een meeteenheid zijn,een voet kan een meeteenheid zijn.,een arm kan een meeteenheid zijn.
+p862,375,co-occurrence,voet,teen,kan een meeteenheid zijn,een voet kan een meeteenheid zijn.,een teen kan een meeteenheid zijn.
+p889,16711,co-occurrence,neus,lip,kan niezen,een neus kan niezen.,een lip kan niezen.
+p889,16710,overlap,neus,teen,kan niezen,een neus kan niezen.,een teen kan niezen.
+p889,16709,taxonomic,neus,oor,kan niezen,een neus kan niezen.,een oor kan niezen.
+p889,16712,random,neus,oorwarmer,kan niezen,een neus kan niezen.,een oorwarmer kan niezen.
+p797,47287,co-occurrence,schildpad,haai,legt eieren op het strand,een schildpad legt eieren op het strand.,een haai legt eieren op het strand.
+p797,47286,overlap,schildpad,platvis,legt eieren op het strand,een schildpad legt eieren op het strand.,een platvis legt eieren op het strand.
+p797,47288,random,schildpad,schommel,legt eieren op het strand,een schildpad legt eieren op het strand.,een schommel legt eieren op het strand.
+p50,8710,overlap,spatel,lepel,kan worden gebruikt om voedsel om te draaien,een spatel kan worden gebruikt om voedsel om te draaien.,een lepel kan worden gebruikt om voedsel om te draaien.
+p50,8712,random,spatel,struisvogel,kan worden gebruikt om voedsel om te draaien,een spatel kan worden gebruikt om voedsel om te draaien.,een struisvogel kan worden gebruikt om voedsel om te draaien.
+p50,8709,taxonomic,spatel,hamer,kan worden gebruikt om voedsel om te draaien,een spatel kan worden gebruikt om voedsel om te draaien.,een hamer kan worden gebruikt om voedsel om te draaien.
+p359,48794,overlap,paard,kameel,lijkt op een paard,een paard lijkt op een paard.,een kameel lijkt op een paard.
+p359,48795,co-occurrence,paard,hond,lijkt op een paard,een paard lijkt op een paard.,een hond lijkt op een paard.
+p359,48793,taxonomic,paard,neushoorn,lijkt op een paard,een paard lijkt op een paard.,een neushoorn lijkt op een paard.
+p359,48796,random,paard,egel,lijkt op een paard,een paard lijkt op een paard.,een egel lijkt op een paard.
+p1484,49173,taxonomic,typemachine,kettingzaag,gebruikt inkt,een typemachine gebruikt inkt.,een kettingzaag gebruikt inkt.
+p1484,49175,co-occurrence,typemachine,bureau,gebruikt inkt,een typemachine gebruikt inkt.,een bureau gebruikt inkt.
+p1484,49174,overlap,typemachine,camera,gebruikt inkt,een typemachine gebruikt inkt.,een camera gebruikt inkt.
+p1484,49176,random,typemachine,jachtgeweer,gebruikt inkt,een typemachine gebruikt inkt.,een jachtgeweer gebruikt inkt.
+p1220,45307,co-occurrence,troon,zwaard,wordt gebruikt bij kroningen,een troon wordt gebruikt bij kroningen.,een zwaard wordt gebruikt bij kroningen.
+p1220,45306,overlap,troon,bank,wordt gebruikt bij kroningen,een troon wordt gebruikt bij kroningen.,een bank wordt gebruikt bij kroningen.
+p1220,45305,taxonomic,troon,stoel,wordt gebruikt bij kroningen,een troon wordt gebruikt bij kroningen.,een stoel wordt gebruikt bij kroningen.
+p1220,45308,random,troon,courgette,wordt gebruikt bij kroningen,een troon wordt gebruikt bij kroningen.,een courgette wordt gebruikt bij kroningen.
+p925,40524,random,voetbal,voet,is gemaakt van dierenhuid,een voetbal is gemaakt van dierenhuid.,een voet is gemaakt van dierenhuid.
+p925,40523,co-occurrence,voetbal,koets,is gemaakt van dierenhuid,een voetbal is gemaakt van dierenhuid.,een koets is gemaakt van dierenhuid.
+p925,40522,overlap,voetbal,knikker,is gemaakt van dierenhuid,een voetbal is gemaakt van dierenhuid.,een knikker is gemaakt van dierenhuid.
+p2757,28936,random,tractor,boot,heeft meerdere delen,een tractor heeft meerdere delen.,een boot heeft meerdere delen.
+p2757,28935,co-occurrence,tractor,ploeg,heeft meerdere delen,een tractor heeft meerdere delen.,een ploeg heeft meerdere delen.
+p2757,28934,overlap,tractor,snelboot,heeft meerdere delen,een tractor heeft meerdere delen.,een snelboot heeft meerdere delen.
+p2757,28933,taxonomic,tractor,skateboard,heeft meerdere delen,een tractor heeft meerdere delen.,een skateboard heeft meerdere delen.
+p1094,33805,taxonomic,rubberboot,kano,is een reddingsboot,een rubberboot is een reddingsboot.,een kano is een reddingsboot.
+p1094,33808,random,rubberboot,mango,is een reddingsboot,een rubberboot is een reddingsboot.,een mango is een reddingsboot.
+p1094,33806,overlap,rubberboot,vlot,is een reddingsboot,een rubberboot is een reddingsboot.,een vlot is een reddingsboot.
+p2033,4575,co-occurrence,gong,tamboerijn,kan van brons gemaakt worden,een gong kan van brons gemaakt worden.,een tamboerijn kan van brons gemaakt worden.
+p2033,4574,overlap,gong,bekken,kan van brons gemaakt worden,een gong kan van brons gemaakt worden.,een bekken kan van brons gemaakt worden.
+p2033,4576,random,gong,valk,kan van brons gemaakt worden,een gong kan van brons gemaakt worden.,een valk kan van brons gemaakt worden.
+p2033,4573,taxonomic,gong,castagnette,kan van brons gemaakt worden,een gong kan van brons gemaakt worden.,een castagnette kan van brons gemaakt worden.
+p639,47294,overlap,naaktslak,worm,laat een spoor achter,een naaktslak laat een spoor achter.,een worm laat een spoor achter.
+p639,47293,taxonomic,naaktslak,schelp,laat een spoor achter,een naaktslak laat een spoor achter.,een schelp laat een spoor achter.
+p639,47295,co-occurrence,naaktslak,kogel,laat een spoor achter,een naaktslak laat een spoor achter.,een kogel laat een spoor achter.
+p639,47296,random,naaktslak,hoorn,laat een spoor achter,een naaktslak laat een spoor achter.,een hoorn laat een spoor achter.
+p996,39884,random,pinguïn,kever,wordt door zeeleeuwen gejaagd,een pinguïn wordt door zeeleeuwen gejaagd.,een kever wordt door zeeleeuwen gejaagd.
+p996,39881,taxonomic,pinguïn,pelikaan,wordt door zeeleeuwen gejaagd,een pinguïn wordt door zeeleeuwen gejaagd.,een pelikaan wordt door zeeleeuwen gejaagd.
+p996,39882,overlap,pinguïn,eend,wordt door zeeleeuwen gejaagd,een pinguïn wordt door zeeleeuwen gejaagd.,een eend wordt door zeeleeuwen gejaagd.
+p996,39883,co-occurrence,pinguïn,schildpad,wordt door zeeleeuwen gejaagd,een pinguïn wordt door zeeleeuwen gejaagd.,een schildpad wordt door zeeleeuwen gejaagd.
+p3381,40705,taxonomic,yoghurt,boter,is gemaakt van gefermenteerde melk,yoghurt is gemaakt van gefermenteerde melk.,boter is gemaakt van gefermenteerde melk.
+p3381,40706,overlap,yoghurt,melk,is gemaakt van gefermenteerde melk,yoghurt is gemaakt van gefermenteerde melk.,melk is gemaakt van gefermenteerde melk.
+p3381,40708,random,yoghurt,donut,is gemaakt van gefermenteerde melk,yoghurt is gemaakt van gefermenteerde melk.,een donut is gemaakt van gefermenteerde melk.
+p3381,40707,co-occurrence,yoghurt,mayonaise,is gemaakt van gefermenteerde melk,yoghurt is gemaakt van gefermenteerde melk.,mayonaise is gemaakt van gefermenteerde melk.
+p928,36706,overlap,vleermuis,stinkdier,is blind,een vleermuis is blind.,een stinkdier is blind.
+p928,36707,co-occurrence,vleermuis,bal,is blind,een vleermuis is blind.,een bal is blind.
+p928,36705,taxonomic,vleermuis,beer,is blind,een vleermuis is blind.,een beer is blind.
+p928,36708,random,vleermuis,lieveheersbeestje,is blind,een vleermuis is blind.,een lieveheersbeestje is blind.
+p131,32547,co-occurrence,arend,leeuw,is een vogel,een arend is een vogel.,een leeuw is een vogel.
+p131,32546,overlap,arend,vleermuis,is een vogel,een arend is een vogel.,een vleermuis is een vogel.
+p131,32548,random,arend,nectarine,is een vogel,een arend is een vogel.,een nectarine is een vogel.
+p131,32545,taxonomic,arend,kikker,is een vogel,een arend is een vogel.,een kikker is een vogel.
+p60,36808,random,kip,blauwe bes,is gekruist met hanen,een kip is gekruist met hanen.,een blauwe bes is gekruist met hanen.
+p60,36805,taxonomic,kip,haan,is gekruist met hanen,een kip is gekruist met hanen.,een haan is gekruist met hanen.
+p60,36807,co-occurrence,kip,soep,is gekruist met hanen,een kip is gekruist met hanen.,soep is gekruist met hanen.
+p60,36806,overlap,kip,kalkoen,is gekruist met hanen,een kip is gekruist met hanen.,een kalkoen is gekruist met hanen.
+p2132,23887,co-occurrence,mossel,kreeft,heeft een zacht lichaam,een mossel heeft een zacht lichaam.,een kreeft heeft een zacht lichaam.
+p2132,23888,random,mossel,luipaard,heeft een zacht lichaam,een mossel heeft een zacht lichaam.,een luipaard heeft een zacht lichaam.
+p2132,23885,taxonomic,mossel,schelp,heeft een zacht lichaam,een mossel heeft een zacht lichaam.,een schelp heeft een zacht lichaam.
+p2132,23886,overlap,mossel,sint-jacobsschelp,heeft een zacht lichaam,een mossel heeft een zacht lichaam.,een sint-jacobsschelp heeft een zacht lichaam.
+p1033,23282,overlap,boot,kajak,heeft een roer,een boot heeft een roer.,een kajak heeft een roer.
+p1033,23283,co-occurrence,boot,vlot,heeft een roer,een boot heeft een roer.,een vlot heeft een roer.
+p1033,23281,taxonomic,boot,kano,heeft een roer,een boot heeft een roer.,een kano heeft een roer.
+p1033,23284,random,boot,kastanje,heeft een roer,een boot heeft een roer.,een kastanje heeft een roer.
+p542,10629,taxonomic,pak,balletpakje,kan een vest bevatten,een pak kan een vest bevatten.,een balletpakje kan een vest bevatten.
+p542,10630,overlap,pak,shirt,kan een vest bevatten,een pak kan een vest bevatten.,een shirt kan een vest bevatten.
+p542,10631,co-occurrence,pak,jurk,kan een vest bevatten,een pak kan een vest bevatten.,een jurk kan een vest bevatten.
+p542,10632,random,pak,piano,kan een vest bevatten,een pak kan een vest bevatten.,een piano kan een vest bevatten.
+p746,14341,taxonomic,been,arm,kan trappen,een been kan trappen.,een arm kan trappen.
+p746,14344,random,been,mossel,kan trappen,een been kan trappen.,een mossel kan trappen.
+p746,14343,co-occurrence,been,kalf,kan trappen,een been kan trappen.,een kalf kan trappen.
+p746,14342,overlap,been,teen,kan trappen,een been kan trappen.,een teen kan trappen.
+p1392,15432,random,busje,konijn,kan het milieu vervuilen,een busje kan het milieu vervuilen.,een konijn kan het milieu vervuilen.
+p1392,15429,taxonomic,busje,fiets,kan het milieu vervuilen,een busje kan het milieu vervuilen.,een fiets kan het milieu vervuilen.
+p1392,15431,co-occurrence,busje,caravan,kan het milieu vervuilen,een busje kan het milieu vervuilen.,een caravan kan het milieu vervuilen.
+p1717,41097,taxonomic,donut,artisjok,wordt gemaakt met boter,een donut wordt gemaakt met boter.,een artisjok wordt gemaakt met boter.
+p1717,41100,random,donut,pruim,wordt gemaakt met boter,een donut wordt gemaakt met boter.,een pruim wordt gemaakt met boter.
+p1717,41098,overlap,donut,ijsje,wordt gemaakt met boter,een donut wordt gemaakt met boter.,een ijsje wordt gemaakt met boter.
+p1717,41099,co-occurrence,donut,pinda,wordt gemaakt met boter,een donut wordt gemaakt met boter.,een pinda wordt gemaakt met boter.
+p2546,43209,taxonomic,forel,vleermuis,is slijmerig,een forel is slijmerig.,een vleermuis is slijmerig.
+p2546,43210,overlap,forel,garnaal,is slijmerig,een forel is slijmerig.,een garnaal is slijmerig.
+p2546,43212,random,forel,krab,is slijmerig,een forel is slijmerig.,een krab is slijmerig.
+p3231,13857,taxonomic,pot,tas,kan vloeistof vasthouden of bevatten,een pot kan vloeistof vasthouden of bevatten.,een tas kan vloeistof vasthouden of bevatten.
+p3231,13858,overlap,pot,bak,kan vloeistof vasthouden of bevatten,een pot kan vloeistof vasthouden of bevatten.,een bak kan vloeistof vasthouden of bevatten.
+p3231,13859,co-occurrence,pot,koekje,kan vloeistof vasthouden of bevatten,een pot kan vloeistof vasthouden of bevatten.,een koekje kan vloeistof vasthouden of bevatten.
+p3231,13860,random,pot,ui,kan vloeistof vasthouden of bevatten,een pot kan vloeistof vasthouden of bevatten.,een ui kan vloeistof vasthouden of bevatten.
+p877,49278,overlap,pantser,trui,werd gebruikt in de middeleeuwse oorlogsvoering,een pantser werd gebruikt in de middeleeuwse oorlogsvoering.,een trui werd gebruikt in de middeleeuwse oorlogsvoering.
+p877,49279,co-occurrence,pantser,mantel,werd gebruikt in de middeleeuwse oorlogsvoering,een pantser werd gebruikt in de middeleeuwse oorlogsvoering.,een mantel werd gebruikt in de middeleeuwse oorlogsvoering.
+p877,49280,random,pantser,anjer,werd gebruikt in de middeleeuwse oorlogsvoering,een pantser werd gebruikt in de middeleeuwse oorlogsvoering.,een anjer werd gebruikt in de middeleeuwse oorlogsvoering.
+p877,49277,taxonomic,pantser,oorwarmer,werd gebruikt in de middeleeuwse oorlogsvoering,een pantser werd gebruikt in de middeleeuwse oorlogsvoering.,een oorwarmer werd gebruikt in de middeleeuwse oorlogsvoering.
+p3376,46015,co-occurrence,voet,vinger,wordt gebruikt om te springen,een voet wordt gebruikt om te springen.,een vinger wordt gebruikt om te springen.
+p3376,46014,overlap,voet,teen,wordt gebruikt om te springen,een voet wordt gebruikt om te springen.,een teen wordt gebruikt om te springen.
+p3376,46016,random,voet,emoe,wordt gebruikt om te springen,een voet wordt gebruikt om te springen.,een emoe wordt gebruikt om te springen.
+p3376,46013,taxonomic,voet,arm,wordt gebruikt om te springen,een voet wordt gebruikt om te springen.,een arm wordt gebruikt om te springen.
+p466,3621,taxonomic,bord,beker,kan op kasten worden gevonden,een bord kan op kasten worden gevonden.,een beker kan op kasten worden gevonden.
+p466,3622,overlap,bord,dienblad,kan op kasten worden gevonden,een bord kan op kasten worden gevonden.,een dienblad kan op kasten worden gevonden.
+p466,3624,random,bord,boterbloem,kan op kasten worden gevonden,een bord kan op kasten worden gevonden.,een boterbloem kan op kasten worden gevonden.
+p466,3623,co-occurrence,bord,kom,kan op kasten worden gevonden,een bord kan op kasten worden gevonden.,een kom kan op kasten worden gevonden.
+p819,14161,taxonomic,wortel,aardappel,kan het gezichtsvermogen verbeteren,een wortel kan het gezichtsvermogen verbeteren.,aardappel kan het gezichtsvermogen verbeteren.
+p819,14163,co-occurrence,wortel,selderij,kan het gezichtsvermogen verbeteren,een wortel kan het gezichtsvermogen verbeteren.,selderij kan het gezichtsvermogen verbeteren.
+p819,14164,random,wortel,gerbil,kan het gezichtsvermogen verbeteren,een wortel kan het gezichtsvermogen verbeteren.,een gerbil kan het gezichtsvermogen verbeteren.
+p819,14162,overlap,wortel,broccoli,kan het gezichtsvermogen verbeteren,een wortel kan het gezichtsvermogen verbeteren.,broccoli kan het gezichtsvermogen verbeteren.
+p21,39963,co-occurrence,teen,sok,is betrokken bij beweging,een teen is betrokken bij beweging.,een sok is betrokken bij beweging.
+p21,39964,random,teen,meeuw,is betrokken bij beweging,een teen is betrokken bij beweging.,een meeuw is betrokken bij beweging.
+p21,39961,taxonomic,teen,oor,is betrokken bij beweging,een teen is betrokken bij beweging.,een oor is betrokken bij beweging.
+p21,39962,overlap,teen,neus,is betrokken bij beweging,een teen is betrokken bij beweging.,een neus is betrokken bij beweging.
+p1022,24016,random,raap,tuba,heeft een stam,een raap heeft een stam.,een tuba heeft een stam.
+p1022,24015,co-occurrence,raap,spinazie,heeft een stam,een raap heeft een stam.,spinazie heeft een stam.
+p1022,24013,taxonomic,raap,kool,heeft een stam,een raap heeft een stam.,een kool heeft een stam.
+p1022,24014,overlap,raap,knoflook,heeft een stam,een raap heeft een stam.,knoflook heeft een stam.
+p2194,17828,random,melk,huisvlieg,komt van koeien,melk komt van koeien.,een huisvlieg komt van koeien.
+p2194,17825,taxonomic,melk,cider,komt van koeien,melk komt van koeien.,cider komt van koeien.
+p2194,17827,co-occurrence,melk,suiker,komt van koeien,melk komt van koeien.,suiker komt van koeien.
+p2194,17826,overlap,melk,thee,komt van koeien,melk komt van koeien.,thee komt van koeien.
+p1955,11378,overlap,vogelbekdier,otter,kan graven,een vogelbekdier kan graven.,een otter kan graven.
+p1955,11380,random,vogelbekdier,den,kan graven,een vogelbekdier kan graven.,een den kan graven.
+p1955,11377,taxonomic,vogelbekdier,vleermuis,kan graven,een vogelbekdier kan graven.,een vleermuis kan graven.
+p1955,11379,co-occurrence,vogelbekdier,kangoeroe,kan graven,een vogelbekdier kan graven.,een kangoeroe kan graven.
+p1309,6114,overlap,broodje,ham,kan kant-en-klaar zijn,een broodje kan kant-en-klaar zijn.,ham kan kant-en-klaar zijn.
+p1309,6115,co-occurrence,broodje,kaas,kan kant-en-klaar zijn,een broodje kan kant-en-klaar zijn.,kaas kan kant-en-klaar zijn.
+p1309,6116,random,broodje,mango,kan kant-en-klaar zijn,een broodje kan kant-en-klaar zijn.,een mango kan kant-en-klaar zijn.
+p1309,6113,taxonomic,broodje,meel,kan kant-en-klaar zijn,een broodje kan kant-en-klaar zijn.,meel kan kant-en-klaar zijn.
+p514,11735,co-occurrence,pelikaan,reiger,kan kleinere vogels eten,een pelikaan kan kleinere vogels eten.,een reiger kan kleinere vogels eten.
+p514,11733,taxonomic,pelikaan,pinguïn,kan kleinere vogels eten,een pelikaan kan kleinere vogels eten.,een pinguïn kan kleinere vogels eten.
+p514,11734,overlap,pelikaan,kraanvogel,kan kleinere vogels eten,een pelikaan kan kleinere vogels eten.,een kraanvogel kan kleinere vogels eten.
+p514,11736,random,pelikaan,onderzeeboot,kan kleinere vogels eten,een pelikaan kan kleinere vogels eten.,een onderzeeboot kan kleinere vogels eten.
+p2584,5716,random,koe,viooltje,kan door een machine gemolken worden,een koe kan door een machine gemolken worden.,een viooltje kan door een machine gemolken worden.
+p2584,5715,co-occurrence,koe,schaap,kan door een machine gemolken worden,een koe kan door een machine gemolken worden.,een schaap kan door een machine gemolken worden.
+p2584,5714,overlap,koe,kalf,kan door een machine gemolken worden,een koe kan door een machine gemolken worden.,een kalf kan door een machine gemolken worden.
+p2584,5713,taxonomic,koe,os,kan door een machine gemolken worden,een koe kan door een machine gemolken worden.,een os kan door een machine gemolken worden.
+p2379,33800,random,rups,boomeekhoorn,is een larve,een rups is een larve.,een boomeekhoorn is een larve.
+p2379,33799,co-occurrence,rups,kever,is een larve,een rups is een larve.,een kever is een larve.
+p2379,33797,taxonomic,rups,worm,is een larve,een rups is een larve.,een worm is een larve.
+p2379,33798,overlap,rups,wandelende tak,is een larve,een rups is een larve.,een wandelende tak is een larve.
+p1762,46183,co-occurrence,tractor,ploeg,wordt gebruikt om ploegen te trekken,een tractor wordt gebruikt om ploegen te trekken.,een ploeg wordt gebruikt om ploegen te trekken.
+p1762,46182,overlap,tractor,vrachtwagen,wordt gebruikt om ploegen te trekken,een tractor wordt gebruikt om ploegen te trekken.,een vrachtwagen wordt gebruikt om ploegen te trekken.
+p1762,46181,taxonomic,tractor,karretje,wordt gebruikt om ploegen te trekken,een tractor wordt gebruikt om ploegen te trekken.,een karretje wordt gebruikt om ploegen te trekken.
+p1762,46184,random,tractor,waterpas,wordt gebruikt om ploegen te trekken,een tractor wordt gebruikt om ploegen te trekken.,een waterpas wordt gebruikt om ploegen te trekken.
+p342,35447,co-occurrence,parka,gans,is een soort jas,een parka is een soort jas.,een gans is een soort jas.
+p342,35445,taxonomic,parka,jas,is een soort jas,een parka is een soort jas.,een jas is een soort jas.
+p342,35448,random,parka,beer,is een soort jas,een parka is een soort jas.,een beer is een soort jas.
+p2050,1079,co-occurrence,tafel,stoel,kan met stof bedekt zijn,een tafel kan met stof bedekt zijn.,een stoel kan met stof bedekt zijn.
+p2050,1080,random,tafel,pompoen,kan met stof bedekt zijn,een tafel kan met stof bedekt zijn.,een pompoen kan met stof bedekt zijn.
+p2050,1077,taxonomic,tafel,bureau,kan met stof bedekt zijn,een tafel kan met stof bedekt zijn.,een bureau kan met stof bedekt zijn.
+p2050,1078,overlap,tafel,kruk,kan met stof bedekt zijn,een tafel kan met stof bedekt zijn.,een kruk kan met stof bedekt zijn.
+p3033,31743,co-occurrence,hart,waterpas,heeft twee ventrikels,een hart heeft twee ventrikels.,een waterpas heeft twee ventrikels.
+p3033,31742,overlap,hart,lip,heeft twee ventrikels,een hart heeft twee ventrikels.,een lip heeft twee ventrikels.
+p3033,31741,taxonomic,hart,oor,heeft twee ventrikels,een hart heeft twee ventrikels.,een oor heeft twee ventrikels.
+p3033,31744,random,hart,dolfijn,heeft twee ventrikels,een hart heeft twee ventrikels.,een dolfijn heeft twee ventrikels.
+p2854,21231,co-occurrence,konijn,varken,heeft een pluizige staart,een konijn heeft een pluizige staart.,een varken heeft een pluizige staart.
+p2854,21229,taxonomic,konijn,vleermuis,heeft een pluizige staart,een konijn heeft een pluizige staart.,een vleermuis heeft een pluizige staart.
+p2854,21230,overlap,konijn,cavia,heeft een pluizige staart,een konijn heeft een pluizige staart.,een cavia heeft een pluizige staart.
+p2854,21232,random,konijn,kever,heeft een pluizige staart,een konijn heeft een pluizige staart.,een kever heeft een pluizige staart.
+p2283,17451,co-occurrence,pony,hond,kan draven,een pony kan draven.,een hond kan draven.
+p2283,17452,random,pony,tong,kan draven,een pony kan draven.,een tong kan draven.
+p2283,17449,taxonomic,pony,zebra,kan draven,een pony kan draven.,een zebra kan draven.
+p2283,17450,overlap,pony,ezel,kan draven,een pony kan draven.,een ezel kan draven.
+p3110,23021,taxonomic,breekijzer,tang,heeft een tand,een breekijzer heeft een tand.,een tang heeft een tand.
+p3110,23022,overlap,breekijzer,hamer,heeft een tand,een breekijzer heeft een tand.,een hamer heeft een tand.
+p3110,23023,co-occurrence,breekijzer,schroevendraaier,heeft een tand,een breekijzer heeft een tand.,een schroevendraaier heeft een tand.
+p3110,23024,random,breekijzer,os,heeft een tand,een breekijzer heeft een tand.,een os heeft een tand.
+p1059,42858,overlap,donut,koekje,is ringvormig,een donut is ringvormig.,een koekje is ringvormig.
+p1059,42859,co-occurrence,donut,chocolade,is ringvormig,een donut is ringvormig.,chocolade is ringvormig.
+p1059,42860,random,donut,woonboot,is ringvormig,een donut is ringvormig.,een woonboot is ringvormig.
+p1059,42857,taxonomic,donut,taart,is ringvormig,een donut is ringvormig.,een taart is ringvormig.
+p1709,565,taxonomic,limonade,cider,kan slecht zijn voor de tanden,limonade kan slecht zijn voor de tanden.,cider kan slecht zijn voor de tanden.
+p1709,567,co-occurrence,limonade,aardbei,kan slecht zijn voor de tanden,limonade kan slecht zijn voor de tanden.,een aardbei kan slecht zijn voor de tanden.
+p1709,566,overlap,limonade,bier,kan slecht zijn voor de tanden,limonade kan slecht zijn voor de tanden.,bier kan slecht zijn voor de tanden.
+p1709,568,random,limonade,ezel,kan slecht zijn voor de tanden,limonade kan slecht zijn voor de tanden.,een ezel kan slecht zijn voor de tanden.
+p1699,26148,random,bij,melk,heeft zwarte en gele strepen,een bij heeft zwarte en gele strepen.,melk heeft zwarte en gele strepen.
+p1699,26145,taxonomic,bij,mier,heeft zwarte en gele strepen,een bij heeft zwarte en gele strepen.,een mier heeft zwarte en gele strepen.
+p1699,26147,co-occurrence,bij,wandelende tak,heeft zwarte en gele strepen,een bij heeft zwarte en gele strepen.,een wandelende tak heeft zwarte en gele strepen.
+p1699,26146,overlap,bij,wesp,heeft zwarte en gele strepen,een bij heeft zwarte en gele strepen.,een wesp heeft zwarte en gele strepen.
+p203,46955,co-occurrence,want,sok,wordt aan de handen gedragen,een want wordt aan de handen gedragen.,een sok wordt aan de handen gedragen.
+p203,46954,overlap,want,oorwarmer,wordt aan de handen gedragen,een want wordt aan de handen gedragen.,een oorwarmer wordt aan de handen gedragen.
+p203,46953,taxonomic,want,handschoen,wordt aan de handen gedragen,een want wordt aan de handen gedragen.,een handschoen wordt aan de handen gedragen.
+p203,46956,random,want,papaver,wordt aan de handen gedragen,een want wordt aan de handen gedragen.,een papaver wordt aan de handen gedragen.
+p1622,24283,co-occurrence,koffie,koffiezetapparaat,heeft een sterke smaak,koffie heeft een sterke smaak.,een koffiezetapparaat heeft een sterke smaak.
+p1622,24281,taxonomic,koffie,melk,heeft een sterke smaak,koffie heeft een sterke smaak.,melk heeft een sterke smaak.
+p1622,24282,overlap,koffie,limonade,heeft een sterke smaak,koffie heeft een sterke smaak.,limonade heeft een sterke smaak.
+p1622,24284,random,koffie,lieveheersbeestje,heeft een sterke smaak,koffie heeft een sterke smaak.,een lieveheersbeestje heeft een sterke smaak.
+p3233,23819,co-occurrence,hagedis,krokodil,heeft een gladde textuur,een hagedis heeft een gladde textuur.,een krokodil heeft een gladde textuur.
+p3233,23820,random,hagedis,televisie,heeft een gladde textuur,een hagedis heeft een gladde textuur.,een televisie heeft een gladde textuur.
+p3233,23818,overlap,hagedis,schildpad,heeft een gladde textuur,een hagedis heeft een gladde textuur.,een schildpad heeft een gladde textuur.
+p3233,23817,taxonomic,hagedis,leguaan,heeft een gladde textuur,een hagedis heeft een gladde textuur.,een leguaan heeft een gladde textuur.
+p2875,8127,co-occurrence,bak,bom,kan worden gebruikt voor het recyclen van materialen,een bak kan worden gebruikt voor het recyclen van materialen.,een bom kan worden gebruikt voor het recyclen van materialen.
+p2875,8128,random,bak,bank,kan worden gebruikt voor het recyclen van materialen,een bak kan worden gebruikt voor het recyclen van materialen.,een bank kan worden gebruikt voor het recyclen van materialen.
+p2875,8126,overlap,bak,doos,kan worden gebruikt voor het recyclen van materialen,een bak kan worden gebruikt voor het recyclen van materialen.,een doos kan worden gebruikt voor het recyclen van materialen.
+p2875,8125,taxonomic,bak,tas,kan worden gebruikt voor het recyclen van materialen,een bak kan worden gebruikt voor het recyclen van materialen.,een tas kan worden gebruikt voor het recyclen van materialen.
+p336,32904,random,maïs,reiger,is een gewas,maïs is een gewas.,een reiger is een gewas.
+p336,32902,overlap,maïs,erwt,is een gewas,maïs is een gewas.,een erwt is een gewas.
+p336,32903,co-occurrence,maïs,aardappel,is een gewas,maïs is een gewas.,een aardappel is een gewas.
+p336,32901,taxonomic,maïs,rijst,is een gewas,maïs is een gewas.,rijst is een gewas.
+p2690,10842,overlap,boog,knuppel,kan leer bevatten,een boog kan leer bevatten.,een knuppel kan leer bevatten.
+p2690,10844,random,boog,pijl,kan leer bevatten,een boog kan leer bevatten.,een pijl kan leer bevatten.
+p2690,10843,co-occurrence,boog,rok,kan leer bevatten,een boog kan leer bevatten.,een rok kan leer bevatten.
+p1475,10693,taxonomic,stoel,fauteuil,kan stofmateriaal bevatten,een stoel kan stofmateriaal bevatten.,een fauteuil kan stofmateriaal bevatten.
+p1475,10696,random,stoel,otter,kan stofmateriaal bevatten,een stoel kan stofmateriaal bevatten.,een otter kan stofmateriaal bevatten.
+p1475,10695,co-occurrence,stoel,bank,kan stofmateriaal bevatten,een stoel kan stofmateriaal bevatten.,een bank kan stofmateriaal bevatten.
+p2684,48446,overlap,hoorn,orgel,vereist longkracht,een hoorn vereist longkracht.,een orgel vereist longkracht.
+p2684,48447,co-occurrence,hoorn,piano,vereist longkracht,een hoorn vereist longkracht.,een piano vereist longkracht.
+p2684,48448,random,hoorn,kreeft,vereist longkracht,een hoorn vereist longkracht.,een kreeft vereist longkracht.
+p2684,48445,taxonomic,hoorn,accordeon,vereist longkracht,een hoorn vereist longkracht.,een accordeon vereist longkracht.
+p2974,49087,co-occurrence,rups,kever,verandert in een vlinder,een rups verandert in een vlinder.,een kever verandert in een vlinder.
+p2974,49086,overlap,rups,wandelende tak,verandert in een vlinder,een rups verandert in een vlinder.,een wandelende tak verandert in een vlinder.
+p2974,49085,taxonomic,rups,worm,verandert in een vlinder,een rups verandert in een vlinder.,een worm verandert in een vlinder.
+p2974,49088,random,rups,sleepboot,verandert in een vlinder,een rups verandert in een vlinder.,een sleepboot verandert in een vlinder.
+p1356,36441,taxonomic,klavecimbel,orgel,is een oude versie van een piano,een klavecimbel is een oude versie van een piano.,een orgel is een oude versie van een piano.
+p1356,36443,co-occurrence,klavecimbel,cello,is een oude versie van een piano,een klavecimbel is een oude versie van een piano.,een cello is een oude versie van een piano.
+p1356,36444,random,klavecimbel,gong,is een oude versie van een piano,een klavecimbel is een oude versie van een piano.,een gong is een oude versie van een piano.
+p1356,36442,overlap,klavecimbel,piano,is een oude versie van een piano,een klavecimbel is een oude versie van een piano.,een piano is een oude versie van een piano.
+p1550,33471,co-occurrence,want,sok,is een handschoen,een want is een handschoen.,een sok is een handschoen.
+p1550,33469,taxonomic,want,handschoen,is een handschoen,een want is een handschoen.,een handschoen is een handschoen.
+p1550,33472,random,want,reiger,is een handschoen,een want is een handschoen.,een reiger is een handschoen.
+p1550,33470,overlap,want,oorwarmer,is een handschoen,een want is een handschoen.,een oorwarmer is een handschoen.
+p2492,17818,overlap,eekhoorn,wasbeer,verzamelt noten,een eekhoorn verzamelt noten.,een wasbeer verzamelt noten.
+p2492,17819,co-occurrence,eekhoorn,konijn,verzamelt noten,een eekhoorn verzamelt noten.,een konijn verzamelt noten.
+p2492,17817,taxonomic,eekhoorn,bever,verzamelt noten,een eekhoorn verzamelt noten.,een bever verzamelt noten.
+p2492,17820,random,eekhoorn,termiet,verzamelt noten,een eekhoorn verzamelt noten.,een termiet verzamelt noten.
+p1457,26672,random,oog,avocado,heeft kegeltjes,een oog heeft kegeltjes.,een avocado heeft kegeltjes.
+p1457,26671,co-occurrence,oog,neus,heeft kegeltjes,een oog heeft kegeltjes.,een neus heeft kegeltjes.
+p1457,26670,overlap,oog,lip,heeft kegeltjes,een oog heeft kegeltjes.,een lip heeft kegeltjes.
+p1457,26669,taxonomic,oog,oor,heeft kegeltjes,een oog heeft kegeltjes.,een oor heeft kegeltjes.
+p2167,6648,random,koekje,brood,kan geserveerd worden met ijs,een koekje kan geserveerd worden met ijs.,brood kan geserveerd worden met ijs.
+p2167,6645,taxonomic,koekje,donut,kan geserveerd worden met ijs,een koekje kan geserveerd worden met ijs.,een donut kan geserveerd worden met ijs.
+p2167,6647,co-occurrence,koekje,chocolade,kan geserveerd worden met ijs,een koekje kan geserveerd worden met ijs.,chocolade kan geserveerd worden met ijs.
+p2167,6646,overlap,koekje,taart,kan geserveerd worden met ijs,een koekje kan geserveerd worden met ijs.,taart kan geserveerd worden met ijs.
+p1459,45104,random,snelboot,emmer,wordt gebruikt voor watersport,een snelboot wordt gebruikt voor watersport.,een emmer wordt gebruikt voor watersport.
+p1459,45103,co-occurrence,snelboot,rubberboot,wordt gebruikt voor watersport,een snelboot wordt gebruikt voor watersport.,een rubberboot wordt gebruikt voor watersport.
+p1459,45102,overlap,snelboot,jacht,wordt gebruikt voor watersport,een snelboot wordt gebruikt voor watersport.,een jacht wordt gebruikt voor watersport.
+p1071,46706,overlap,jurk,blouse,wordt in ziekenhuizen gedragen,een jurk wordt in ziekenhuizen gedragen.,een blouse wordt in ziekenhuizen gedragen.
+p1071,46707,co-occurrence,jurk,badjas,wordt in ziekenhuizen gedragen,een jurk wordt in ziekenhuizen gedragen.,een badjas wordt in ziekenhuizen gedragen.
+p1071,46708,random,jurk,pak,wordt in ziekenhuizen gedragen,een jurk wordt in ziekenhuizen gedragen.,een pak wordt in ziekenhuizen gedragen.
+p3083,34677,taxonomic,noot,kokosnoot,is een zaad,een noot is een zaad.,een kokosnoot is een zaad.
+p3083,34679,co-occurrence,noot,schroef,is een zaad,een noot is een zaad.,een schroef is een zaad.
+p3083,34680,random,noot,rups,is een zaad,een noot is een zaad.,een rups is een zaad.
+p3083,34678,overlap,noot,pinda,is een zaad,een noot is een zaad.,een pinda is een zaad.
+p914,44747,co-occurrence,vrachtwagen,tractor,wordt gebruikt voor leveringen,een vrachtwagen wordt gebruikt voor leveringen.,een tractor wordt gebruikt voor leveringen.
+p914,44746,overlap,vrachtwagen,bus,wordt gebruikt voor leveringen,een vrachtwagen wordt gebruikt voor leveringen.,een bus wordt gebruikt voor leveringen.
+p914,44745,taxonomic,vrachtwagen,auto,wordt gebruikt voor leveringen,een vrachtwagen wordt gebruikt voor leveringen.,een auto wordt gebruikt voor leveringen.
+p914,44748,random,vrachtwagen,garde,wordt gebruikt voor leveringen,een vrachtwagen wordt gebruikt voor leveringen.,een garde wordt gebruikt voor leveringen.
+p1884,20648,random,oog,cello,heeft een hoornvlies,een oog heeft een hoornvlies.,een cello heeft een hoornvlies.
+p1884,20645,taxonomic,oog,oor,heeft een hoornvlies,een oog heeft een hoornvlies.,een oor heeft een hoornvlies.
+p1884,20647,co-occurrence,oog,neus,heeft een hoornvlies,een oog heeft een hoornvlies.,een neus heeft een hoornvlies.
+p1884,20646,overlap,oog,lip,heeft een hoornvlies,een oog heeft een hoornvlies.,een lip heeft een hoornvlies.
+p3113,36683,co-occurrence,neus,lip,is tussen de mond en de ogen,een neus is tussen de mond en de ogen.,een lip is tussen de mond en de ogen.
+p3113,36681,taxonomic,neus,oor,is tussen de mond en de ogen,een neus is tussen de mond en de ogen.,een oor is tussen de mond en de ogen.
+p3113,36684,random,neus,bijl,is tussen de mond en de ogen,een neus is tussen de mond en de ogen.,een bijl is tussen de mond en de ogen.
+p3113,36682,overlap,neus,teen,is tussen de mond en de ogen,een neus is tussen de mond en de ogen.,een teen is tussen de mond en de ogen.
+p2747,8333,taxonomic,framboos,avocado,kan in desserts worden gebruikt,een framboos kan in desserts worden gebruikt.,een avocado kan in desserts worden gebruikt.
+p2747,8335,co-occurrence,framboos,rozijn,kan in desserts worden gebruikt,een framboos kan in desserts worden gebruikt.,een rozijn kan in desserts worden gebruikt.
+p2747,8334,overlap,framboos,tomaat,kan in desserts worden gebruikt,een framboos kan in desserts worden gebruikt.,een tomaat kan in desserts worden gebruikt.
+p2747,8336,random,framboos,boon,kan in desserts worden gebruikt,een framboos kan in desserts worden gebruikt.,een boon kan in desserts worden gebruikt.
+p1540,46082,overlap,aardbei,druif,wordt gebruikt om jam te maken,een aardbei wordt gebruikt om jam te maken.,een druif wordt gebruikt om jam te maken.
+p1540,46081,taxonomic,aardbei,krent,wordt gebruikt om jam te maken,een aardbei wordt gebruikt om jam te maken.,een krent wordt gebruikt om jam te maken.
+p1540,46083,co-occurrence,aardbei,ananas,wordt gebruikt om jam te maken,een aardbei wordt gebruikt om jam te maken.,een ananas wordt gebruikt om jam te maken.
+p1540,46084,random,aardbei,zeepaardje,wordt gebruikt om jam te maken,een aardbei wordt gebruikt om jam te maken.,een zeepaardje wordt gebruikt om jam te maken.
+p2086,4067,co-occurrence,citroen,boter,kan worden geteeld,een citroen kan worden geteeld.,boter kan worden geteeld.
+p2086,4068,random,citroen,jurk,kan worden geteeld,een citroen kan worden geteeld.,een jurk kan worden geteeld.
+p2086,4065,taxonomic,citroen,krent,kan worden geteeld,een citroen kan worden geteeld.,een krent kan worden geteeld.
+p2086,4066,overlap,citroen,augurk,kan worden geteeld,een citroen kan worden geteeld.,een augurk kan worden geteeld.
+p3356,44590,overlap,tong,vinger,wordt gebruikt tijdens het kussen,een tong wordt gebruikt tijdens het kussen.,een vinger wordt gebruikt tijdens het kussen.
+p3356,44591,co-occurrence,tong,neus,wordt gebruikt tijdens het kussen,een tong wordt gebruikt tijdens het kussen.,een neus wordt gebruikt tijdens het kussen.
+p3356,44589,taxonomic,tong,oor,wordt gebruikt tijdens het kussen,een tong wordt gebruikt tijdens het kussen.,een oor wordt gebruikt tijdens het kussen.
+p3356,44592,random,tong,schoffel,wordt gebruikt tijdens het kussen,een tong wordt gebruikt tijdens het kussen.,een schoffel wordt gebruikt tijdens het kussen.
+p1223,40712,random,hart,leeuw,is gemaakt van vezels,een hart is gemaakt van vezels.,een leeuw is gemaakt van vezels.
+p1223,40709,taxonomic,hart,oor,is gemaakt van vezels,een hart is gemaakt van vezels.,een oor is gemaakt van vezels.
+p1223,40711,co-occurrence,hart,waterpas,is gemaakt van vezels,een hart is gemaakt van vezels.,een waterpas is gemaakt van vezels.
+p1223,40710,overlap,hart,lip,is gemaakt van vezels,een hart is gemaakt van vezels.,een lip is gemaakt van vezels.
+p1323,27404,random,zeehond,trombone,heeft flippers,een zeehond heeft flippers.,een trombone heeft flippers.
+p1323,27401,taxonomic,zeehond,vleermuis,heeft flippers,een zeehond heeft flippers.,een vleermuis heeft flippers.
+p1323,27402,overlap,zeehond,otter,heeft flippers,een zeehond heeft flippers.,een otter heeft flippers.
+p1323,27403,co-occurrence,zeehond,eland,heeft flippers,een zeehond heeft flippers.,een eland heeft flippers.
+p3413,43053,taxonomic,ijsje,gelei,wordt in een kom geserveerd,een ijsje wordt in een kom geserveerd.,gelei wordt in een kom geserveerd.
+p3413,43055,co-occurrence,ijsje,chocolade,wordt in een kom geserveerd,een ijsje wordt in een kom geserveerd.,chocolade wordt in een kom geserveerd.
+p3413,43056,random,ijsje,specht,wordt in een kom geserveerd,een ijsje wordt in een kom geserveerd.,een specht wordt in een kom geserveerd.
+p3413,43054,overlap,ijsje,taart,wordt in een kom geserveerd,een ijsje wordt in een kom geserveerd.,taart wordt in een kom geserveerd.
+p509,9145,taxonomic,bal,voetbal,kan worden gebruikt om cricket te spelen,een bal kan worden gebruikt om cricket te spelen.,een voetbal kan worden gebruikt om cricket te spelen.
+p509,9148,random,bal,zebra,kan worden gebruikt om cricket te spelen,een bal kan worden gebruikt om cricket te spelen.,een zebra kan worden gebruikt om cricket te spelen.
+p509,9146,overlap,bal,knikker,kan worden gebruikt om cricket te spelen,een bal kan worden gebruikt om cricket te spelen.,een knikker kan worden gebruikt om cricket te spelen.
+p509,9147,co-occurrence,bal,schommel,kan worden gebruikt om cricket te spelen,een bal kan worden gebruikt om cricket te spelen.,een schommel kan worden gebruikt om cricket te spelen.
+p2192,5327,co-occurrence,schip,kanon,kan van staal worden gemaakt,een schip kan van staal worden gemaakt.,een kanon kan van staal worden gemaakt.
+p2192,5325,taxonomic,schip,asbak,kan van staal worden gemaakt,een schip kan van staal worden gemaakt.,een asbak kan van staal worden gemaakt.
+p2192,5326,overlap,schip,sleepboot,kan van staal worden gemaakt,een schip kan van staal worden gemaakt.,een sleepboot kan van staal worden gemaakt.
+p2192,5328,random,schip,sluier,kan van staal worden gemaakt,een schip kan van staal worden gemaakt.,een sluier kan van staal worden gemaakt.
+p3197,12509,taxonomic,hond,vos,kan bewaken,een hond kan bewaken.,een vos kan bewaken.
+p3197,12510,overlap,hond,kat,kan bewaken,een hond kan bewaken.,een kat kan bewaken.
+p3197,12512,random,hond,geweer,kan bewaken,een hond kan bewaken.,een geweer kan bewaken.
+p3197,12511,co-occurrence,hond,paard,kan bewaken,een hond kan bewaken.,een paard kan bewaken.
+p837,27439,co-occurrence,paardenbloem,radijs,heeft donzige zaden,een paardenbloem heeft donzige zaden.,een radijs heeft donzige zaden.
+p837,27440,random,paardenbloem,tractor,heeft donzige zaden,een paardenbloem heeft donzige zaden.,een tractor heeft donzige zaden.
+p837,27437,taxonomic,paardenbloem,boterbloem,heeft donzige zaden,een paardenbloem heeft donzige zaden.,een boterbloem heeft donzige zaden.
+p837,27438,overlap,paardenbloem,narcis,heeft donzige zaden,een paardenbloem heeft donzige zaden.,een narcis heeft donzige zaden.
+p2810,10673,taxonomic,chocolade,artisjok,kan chocolade bevatten,chocolade kan chocolade bevatten.,een artisjok kan chocolade bevatten.
+p2810,10675,co-occurrence,chocolade,boter,kan chocolade bevatten,chocolade kan chocolade bevatten.,boter kan chocolade bevatten.
+p2810,10674,overlap,chocolade,taart,kan chocolade bevatten,chocolade kan chocolade bevatten.,een taart kan chocolade bevatten.
+p2810,10676,random,chocolade,sok,kan chocolade bevatten,chocolade kan chocolade bevatten.,een sok kan chocolade bevatten.
+p2726,41249,taxonomic,blender,garde,is modern,een blender is modern.,een garde is modern.
+p2726,41251,co-occurrence,blender,zeef,is modern,een blender is modern.,een zeef is modern.
+p2726,41252,random,blender,tafel,is modern,een blender is modern.,een tafel is modern.
+p2726,41250,overlap,blender,rasp,is modern,een blender is modern.,een rasp is modern.
+p627,1176,random,knoflook,bikini,kan worden verpletterd,knoflook kan worden verpletterd.,een bikini kan worden verpletterd.
+p627,1173,taxonomic,knoflook,ketchup,kan worden verpletterd,knoflook kan worden verpletterd.,ketchup kan worden verpletterd.
+p627,1174,overlap,knoflook,radijs,kan worden verpletterd,knoflook kan worden verpletterd.,een radijs kan worden verpletterd.
+p627,1175,co-occurrence,knoflook,peterselie,kan worden verpletterd,knoflook kan worden verpletterd.,peterselie kan worden verpletterd.
+p1362,40897,taxonomic,sluier,balletpakje,is gemaakt van doorschijnende stof,een sluier is gemaakt van doorschijnende stof.,een balletpakje is gemaakt van doorschijnende stof.
+p1362,40900,random,sluier,hamer,is gemaakt van doorschijnende stof,een sluier is gemaakt van doorschijnende stof.,een hamer is gemaakt van doorschijnende stof.
+p1362,40898,overlap,sluier,oorwarmer,is gemaakt van doorschijnende stof,een sluier is gemaakt van doorschijnende stof.,een oorwarmer is gemaakt van doorschijnende stof.
+p1362,40899,co-occurrence,sluier,mantel,is gemaakt van doorschijnende stof,een sluier is gemaakt van doorschijnende stof.,een mantel is gemaakt van doorschijnende stof.
+p2760,7275,co-occurrence,haar,spijker,kan recht zijn,haar kan recht zijn.,een spijker kan recht zijn.
+p2760,7276,random,haar,framboos,kan recht zijn,haar kan recht zijn.,een framboos kan recht zijn.
+p2760,7273,taxonomic,haar,appel,kan recht zijn,haar kan recht zijn.,een appel kan recht zijn.
+p2760,7274,overlap,haar,lip,kan recht zijn,haar kan recht zijn.,een lip kan recht zijn.
+p1058,13691,co-occurrence,been,kalf,kan helpen om het lichaam in balans te brengen,een been kan helpen om het lichaam in balans te brengen.,een kalf kan helpen om het lichaam in balans te brengen.
+p1058,13689,taxonomic,been,arm,kan helpen om het lichaam in balans te brengen,een been kan helpen om het lichaam in balans te brengen.,een arm kan helpen om het lichaam in balans te brengen.
+p1058,13692,random,been,taart,kan helpen om het lichaam in balans te brengen,een been kan helpen om het lichaam in balans te brengen.,een taart kan helpen om het lichaam in balans te brengen.
+p1058,13690,overlap,been,duim,kan helpen om het lichaam in balans te brengen,een been kan helpen om het lichaam in balans te brengen.,een duim kan helpen om het lichaam in balans te brengen.
+p780,27915,co-occurrence,deegroller,bout,heeft handvatten aan beide uiteinden,een deegroller heeft handvatten aan beide uiteinden.,een bout heeft handvatten aan beide uiteinden.
+p780,27914,overlap,deegroller,snijplank,heeft handvatten aan beide uiteinden,een deegroller heeft handvatten aan beide uiteinden.,een snijplank heeft handvatten aan beide uiteinden.
+p780,27916,random,deegroller,sjaal,heeft handvatten aan beide uiteinden,een deegroller heeft handvatten aan beide uiteinden.,een sjaal heeft handvatten aan beide uiteinden.
+p780,27913,taxonomic,deegroller,blender,heeft handvatten aan beide uiteinden,een deegroller heeft handvatten aan beide uiteinden.,een blender heeft handvatten aan beide uiteinden.
+p2350,15750,overlap,bh,bikini,kan ondersteuning bieden,een bh kan ondersteuning bieden.,een bikini kan ondersteuning bieden.
+p2350,15752,random,bh,ploeg,kan ondersteuning bieden,een bh kan ondersteuning bieden.,een ploeg kan ondersteuning bieden.
+p2350,15749,taxonomic,bh,onderbroek,kan ondersteuning bieden,een bh kan ondersteuning bieden.,een onderbroek kan ondersteuning bieden.
+p2350,15751,co-occurrence,bh,badpak,kan ondersteuning bieden,een bh kan ondersteuning bieden.,een badpak kan ondersteuning bieden.
+p3273,48995,co-occurrence,zalm,tonijn,zwemt stroomopwaarts,een zalm zwemt stroomopwaarts.,een tonijn zwemt stroomopwaarts.
+p3273,48994,overlap,zalm,haring,zwemt stroomopwaarts,een zalm zwemt stroomopwaarts.,een haring zwemt stroomopwaarts.
+p3273,48996,random,zalm,pelikaan,zwemt stroomopwaarts,een zalm zwemt stroomopwaarts.,een pelikaan zwemt stroomopwaarts.
+p3273,48993,taxonomic,zalm,forel,zwemt stroomopwaarts,een zalm zwemt stroomopwaarts.,een forel zwemt stroomopwaarts.
+p561,27716,random,kroonluchter,sjaal,heeft edelstenen,een kroonluchter heeft edelstenen.,een sjaal heeft edelstenen.
+p561,27714,overlap,kroonluchter,lamp,heeft edelstenen,een kroonluchter heeft edelstenen.,een lamp heeft edelstenen.
+p561,27715,co-occurrence,kroonluchter,libelle,heeft edelstenen,een kroonluchter heeft edelstenen.,een libelle heeft edelstenen.
+p561,27713,taxonomic,kroonluchter,gootsteen,heeft edelstenen,een kroonluchter heeft edelstenen.,een gootsteen heeft edelstenen.
+p151,27648,random,vlo,whisky,heeft vacht,een vlo heeft vacht.,whisky heeft vacht.
+p151,27645,taxonomic,vlo,kever,heeft vacht,een vlo heeft vacht.,een kever heeft vacht.
+p151,27647,co-occurrence,vlo,wandelende tak,heeft vacht,een vlo heeft vacht.,een wandelende tak heeft vacht.
+p151,27646,overlap,vlo,mug,heeft vacht,een vlo heeft vacht.,een mug heeft vacht.
+p1793,23233,taxonomic,vaatwasser,wasmachine,heeft een rotor,een vaatwasser heeft een rotor.,een wasmachine heeft een rotor.
+p1793,23234,overlap,vaatwasser,oven,heeft een rotor,een vaatwasser heeft een rotor.,een oven heeft een rotor.
+p1793,23236,random,vaatwasser,bassin,heeft een rotor,een vaatwasser heeft een rotor.,een bassin heeft een rotor.
+p1793,23235,co-occurrence,vaatwasser,koelkast,heeft een rotor,een vaatwasser heeft een rotor.,een koelkast heeft een rotor.
+p1962,5377,taxonomic,mand,tas,kan van stro gemaakt worden,een mand kan van stro gemaakt worden.,een tas kan van stro gemaakt worden.
+p1962,5380,random,mand,boekentas,kan van stro gemaakt worden,een mand kan van stro gemaakt worden.,een boekentas kan van stro gemaakt worden.
+p1962,5378,overlap,mand,doos,kan van stro gemaakt worden,een mand kan van stro gemaakt worden.,een doos kan van stro gemaakt worden.
+p1962,5379,co-occurrence,mand,emmer,kan van stro gemaakt worden,een mand kan van stro gemaakt worden.,een emmer kan van stro gemaakt worden.
+p3422,34634,overlap,bromfiets,fiets,is een scooter,een bromfiets is een scooter.,een fiets is een scooter.
+p3422,34633,taxonomic,bromfiets,motorfiets,is een scooter,een bromfiets is een scooter.,een motorfiets is een scooter.
+p3422,34636,random,bromfiets,rups,is een scooter,een bromfiets is een scooter.,een rups is een scooter.
+p3422,34635,co-occurrence,bromfiets,driewieler,is een scooter,een bromfiets is een scooter.,een driewieler is een scooter.
+p1188,14745,taxonomic,boomeekhoorn,bever,kan een piepend geluid maken,een boomeekhoorn kan een piepend geluid maken.,een bever kan een piepend geluid maken.
+p1188,14748,random,boomeekhoorn,camera,kan een piepend geluid maken,een boomeekhoorn kan een piepend geluid maken.,een camera kan een piepend geluid maken.
+p1188,14747,co-occurrence,boomeekhoorn,wasbeer,kan een piepend geluid maken,een boomeekhoorn kan een piepend geluid maken.,een wasbeer kan een piepend geluid maken.
+p1188,14746,overlap,boomeekhoorn,stinkdier,kan een piepend geluid maken,een boomeekhoorn kan een piepend geluid maken.,een stinkdier kan een piepend geluid maken.
+p2734,40812,random,ijsje,tijger,is gemaakt van ijs,een ijsje is gemaakt van ijs.,een tijger is gemaakt van ijs.
+p2734,40809,taxonomic,ijsje,gelei,is gemaakt van ijs,een ijsje is gemaakt van ijs.,gelei is gemaakt van ijs.
+p2734,40810,overlap,ijsje,taart,is gemaakt van ijs,een ijsje is gemaakt van ijs.,een taart is gemaakt van ijs.
+p2734,40811,co-occurrence,ijsje,chocolade,is gemaakt van ijs,een ijsje is gemaakt van ijs.,chocolade is gemaakt van ijs.
+p1889,46350,overlap,zeef,schiller,wordt gebruikt om voedsel te wassen,een zeef wordt gebruikt om voedsel te wassen.,een schiller wordt gebruikt om voedsel te wassen.
+p1889,46351,co-occurrence,zeef,lepel,wordt gebruikt om voedsel te wassen,een zeef wordt gebruikt om voedsel te wassen.,een lepel wordt gebruikt om voedsel te wassen.
+p1889,46352,random,zeef,gewaad,wordt gebruikt om voedsel te wassen,een zeef wordt gebruikt om voedsel te wassen.,een gewaad wordt gebruikt om voedsel te wassen.
+p2169,36943,co-occurrence,inktvis,krab,is taai,inktvis is taai.,een krab is taai.
+p2169,36944,random,inktvis,tomaat,is taai,inktvis is taai.,een tomaat is taai.
+p2169,36941,taxonomic,inktvis,octopus,is taai,inktvis is taai.,een octopus is taai.
+p2169,36942,overlap,inktvis,garnaal,is taai,inktvis is taai.,een garnaal is taai.
+p3065,16509,taxonomic,lamp,boekenkast,kan stralen,een lamp kan stralen.,een boekenkast kan stralen.
+p3065,16512,random,lamp,krekel,kan stralen,een lamp kan stralen.,een krekel kan stralen.
+p3065,16511,co-occurrence,lamp,kroonluchter,kan stralen,een lamp kan stralen.,een kroonluchter kan stralen.
+p3065,16510,overlap,lamp,tafel,kan stralen,een lamp kan stralen.,een tafel kan stralen.
+p1731,46814,overlap,badpak,balletpakje,wordt in een zwembad gedragen,een badpak wordt in een zwembad gedragen.,een balletpakje wordt in een zwembad gedragen.
+p1731,46813,taxonomic,badpak,bikini,wordt in een zwembad gedragen,een badpak wordt in een zwembad gedragen.,een bikini wordt in een zwembad gedragen.
+p1731,46816,random,badpak,den,wordt in een zwembad gedragen,een badpak wordt in een zwembad gedragen.,een den wordt in een zwembad gedragen.
+p1731,46815,co-occurrence,badpak,bh,wordt in een zwembad gedragen,een badpak wordt in een zwembad gedragen.,een bh wordt in een zwembad gedragen.
+p473,21113,taxonomic,asbak,jacht,heeft een vlakke bodem,een asbak heeft een vlakke bodem.,een jacht heeft een vlakke bodem.
+p473,21114,overlap,asbak,portemonnee,heeft een vlakke bodem,een asbak heeft een vlakke bodem.,een portemonnee heeft een vlakke bodem.
+p473,21115,co-occurrence,asbak,lamp,heeft een vlakke bodem,een asbak heeft een vlakke bodem.,een lamp heeft een vlakke bodem.
+p473,21116,random,asbak,boomeekhoorn,heeft een vlakke bodem,een asbak heeft een vlakke bodem.,een boomeekhoorn heeft een vlakke bodem.
+p1144,48947,co-occurrence,slee,hamer,glijdt naar beneden,een slee glijdt naar beneden.,een hamer glijdt naar beneden.
+p1144,48946,overlap,slee,karretje,glijdt naar beneden,een slee glijdt naar beneden.,een karretje glijdt naar beneden.
+p1144,48945,taxonomic,slee,raket,glijdt naar beneden,een slee glijdt naar beneden.,een raket glijdt naar beneden.
+p1144,48948,random,slee,bajonet,glijdt naar beneden,een slee glijdt naar beneden.,een bajonet glijdt naar beneden.
+p1480,24538,overlap,kolibrie,parkiet,heeft een dunne snavel,een kolibrie heeft een dunne snavel.,een parkiet heeft een dunne snavel.
+p1480,24539,co-occurrence,kolibrie,libelle,heeft een dunne snavel,een kolibrie heeft een dunne snavel.,een libelle heeft een dunne snavel.
+p1480,24537,taxonomic,kolibrie,arend,heeft een dunne snavel,een kolibrie heeft een dunne snavel.,een arend heeft een dunne snavel.
+p1480,24540,random,kolibrie,tulp,heeft een dunne snavel,een kolibrie heeft een dunne snavel.,een tulp heeft een dunne snavel.
+p2953,32200,random,koelkast,kers,heeft draden en kabels,een koelkast heeft draden en kabels.,een kers heeft draden en kabels.
+p2953,32199,co-occurrence,koelkast,kast,heeft draden en kabels,een koelkast heeft draden en kabels.,een kast heeft draden en kabels.
+p2953,32198,overlap,koelkast,lamp,heeft draden en kabels,een koelkast heeft draden en kabels.,een lamp heeft draden en kabels.
+p2953,32197,taxonomic,koelkast,schort,heeft draden en kabels,een koelkast heeft draden en kabels.,een schort heeft draden en kabels.
+p1764,16533,taxonomic,parkiet,arend,kan zingen,een parkiet kan zingen.,een arend kan zingen.
+p1764,16535,co-occurrence,parkiet,gerbil,kan zingen,een parkiet kan zingen.,een gerbil kan zingen.
+p1764,16536,random,parkiet,os,kan zingen,een parkiet kan zingen.,een os kan zingen.
+p1764,16534,overlap,parkiet,specht,kan zingen,een parkiet kan zingen.,een specht kan zingen.
+p3099,3628,random,lamp,schroevendraaier,kan op bureaus worden gevonden,een lamp kan op bureaus worden gevonden.,een schroevendraaier kan op bureaus worden gevonden.
+p3099,3627,co-occurrence,lamp,kroonluchter,kan op bureaus worden gevonden,een lamp kan op bureaus worden gevonden.,een kroonluchter kan op bureaus worden gevonden.
+p3099,3626,overlap,lamp,tafel,kan op bureaus worden gevonden,een lamp kan op bureaus worden gevonden.,een tafel kan op bureaus worden gevonden.
+p3099,3625,taxonomic,lamp,boekenkast,kan op bureaus worden gevonden,een lamp kan op bureaus worden gevonden.,een boekenkast kan op bureaus worden gevonden.
+p305,46735,co-occurrence,handschoen,jas,wordt door keepers gedragen,een handschoen wordt door keepers gedragen.,een jas wordt door keepers gedragen.
+p305,46736,random,handschoen,jurk,wordt door keepers gedragen,een handschoen wordt door keepers gedragen.,een jurk wordt door keepers gedragen.
+p305,46734,overlap,handschoen,oorwarmer,wordt door keepers gedragen,een handschoen wordt door keepers gedragen.,een oorwarmer wordt door keepers gedragen.
+p305,46733,taxonomic,handschoen,want,wordt door keepers gedragen,een handschoen wordt door keepers gedragen.,een want wordt door keepers gedragen.
+p3481,38439,co-occurrence,ambulance,helikopter,is essentieel,een ambulance is essentieel.,een helikopter is essentieel.
+p3481,38438,overlap,ambulance,vrachtwagen,is essentieel,een ambulance is essentieel.,een vrachtwagen is essentieel.
+p3481,38437,taxonomic,ambulance,auto,is essentieel,een ambulance is essentieel.,een auto is essentieel.
+p3481,38440,random,ambulance,harpoen,is essentieel,een ambulance is essentieel.,een harpoen is essentieel.
+p1695,38191,co-occurrence,wortel,selderij,wordt door konijnen gegeten,een wortel wordt door konijnen gegeten.,selderij wordt door konijnen gegeten.
+p1695,38189,taxonomic,wortel,aardappel,wordt door konijnen gegeten,een wortel wordt door konijnen gegeten.,een aardappel wordt door konijnen gegeten.
+p1695,38190,overlap,wortel,broccoli,wordt door konijnen gegeten,een wortel wordt door konijnen gegeten.,een broccoli wordt door konijnen gegeten.
+p1695,38192,random,wortel,jurk,wordt door konijnen gegeten,een wortel wordt door konijnen gegeten.,een jurk wordt door konijnen gegeten.
+p1656,29858,overlap,koets,busje,heeft veiligheidsgordels,een koets heeft veiligheidsgordels.,een busje heeft veiligheidsgordels.
+p1656,29859,co-occurrence,koets,voetbal,heeft veiligheidsgordels,een koets heeft veiligheidsgordels.,een voetbal heeft veiligheidsgordels.
+p1656,29857,taxonomic,koets,bus,heeft veiligheidsgordels,een koets heeft veiligheidsgordels.,een bus heeft veiligheidsgordels.
+p1656,29860,random,koets,neus,heeft veiligheidsgordels,een koets heeft veiligheidsgordels.,een neus heeft veiligheidsgordels.
+p2855,40553,taxonomic,fornuis,koffiezetapparaat,is gemaakt van gietijzer,een fornuis is gemaakt van gietijzer.,een koffiezetapparaat is gemaakt van gietijzer.
+p2855,40555,co-occurrence,fornuis,koelkast,is gemaakt van gietijzer,een fornuis is gemaakt van gietijzer.,een koelkast is gemaakt van gietijzer.
+p2855,40556,random,fornuis,boemerang,is gemaakt van gietijzer,een fornuis is gemaakt van gietijzer.,een boemerang is gemaakt van gietijzer.
+p2855,40554,overlap,fornuis,oven,is gemaakt van gietijzer,een fornuis is gemaakt van gietijzer.,een oven is gemaakt van gietijzer.
+p922,48143,co-occurrence,lama,cavia,produceert wol,een lama produceert wol.,een cavia produceert wol.
+p922,48141,taxonomic,lama,nijlpaard,produceert wol,een lama produceert wol.,een nijlpaard produceert wol.
+p922,48142,overlap,lama,hert,produceert wol,een lama produceert wol.,een hert produceert wol.
+p922,48144,random,lama,teen,produceert wol,een lama produceert wol.,een teen produceert wol.
+p2971,40422,overlap,hond,kat,is loyaal,een hond is loyaal.,een kat is loyaal.
+p2971,40423,co-occurrence,hond,paard,is loyaal,een hond is loyaal.,een paard is loyaal.
+p2971,40421,taxonomic,hond,vos,is loyaal,een hond is loyaal.,een vos is loyaal.
+p2971,40424,random,hond,koffiezetapparaat,is loyaal,een hond is loyaal.,een koffiezetapparaat is loyaal.
+p1606,44448,random,moersleutel,typemachine,wordt door loodgieters gebruikt,een moersleutel wordt door loodgieters gebruikt.,een typemachine wordt door loodgieters gebruikt.
+p1606,44445,taxonomic,moersleutel,hamer,wordt door loodgieters gebruikt,een moersleutel wordt door loodgieters gebruikt.,een hamer wordt door loodgieters gebruikt.
+p1606,44446,overlap,moersleutel,schroevendraaier,wordt door loodgieters gebruikt,een moersleutel wordt door loodgieters gebruikt.,een schroevendraaier wordt door loodgieters gebruikt.
+p1606,44447,co-occurrence,moersleutel,schroef,wordt door loodgieters gebruikt,een moersleutel wordt door loodgieters gebruikt.,een schroef wordt door loodgieters gebruikt.
+p3510,47422,overlap,kabeljauw,tonijn,leeft in koud water,een kabeljauw leeft in koud water.,een tonijn leeft in koud water.
+p3510,47423,co-occurrence,kabeljauw,zalm,leeft in koud water,een kabeljauw leeft in koud water.,een zalm leeft in koud water.
+p3510,47424,random,kabeljauw,bal,leeft in koud water,een kabeljauw leeft in koud water.,een bal leeft in koud water.
+p3510,47421,taxonomic,kabeljauw,paling,leeft in koud water,een kabeljauw leeft in koud water.,een paling leeft in koud water.
+p2717,44856,random,broodrooster,winterkoning,wordt gebruikt om voedsel te verwarmen,een broodrooster wordt gebruikt om voedsel te verwarmen.,een winterkoning wordt gebruikt om voedsel te verwarmen.
+p2717,44854,overlap,broodrooster,koelkast,wordt gebruikt om voedsel te verwarmen,een broodrooster wordt gebruikt om voedsel te verwarmen.,een koelkast wordt gebruikt om voedsel te verwarmen.
+p2717,44853,taxonomic,broodrooster,koffiezetapparaat,wordt gebruikt om voedsel te verwarmen,een broodrooster wordt gebruikt om voedsel te verwarmen.,een koffiezetapparaat wordt gebruikt om voedsel te verwarmen.
+p2717,44855,co-occurrence,broodrooster,waterkoker,wordt gebruikt om voedsel te verwarmen,een broodrooster wordt gebruikt om voedsel te verwarmen.,een waterkoker wordt gebruikt om voedsel te verwarmen.
+p2631,37807,co-occurrence,goudvis,hamster,is gedomesticeerd,een goudvis is gedomesticeerd.,een hamster is gedomesticeerd.
+p2631,37806,overlap,goudvis,platvis,is gedomesticeerd,een goudvis is gedomesticeerd.,een platvis is gedomesticeerd.
+p2631,37805,taxonomic,goudvis,karper,is gedomesticeerd,een goudvis is gedomesticeerd.,een karper is gedomesticeerd.
+p2631,37808,random,goudvis,stinkdier,is gedomesticeerd,een goudvis is gedomesticeerd.,een stinkdier is gedomesticeerd.
+p783,8571,co-occurrence,boekentas,sjaal,kan worden gebruikt om documenten mee te nemen,een boekentas kan worden gebruikt om documenten mee te nemen.,een sjaal kan worden gebruikt om documenten mee te nemen.
+p783,8572,random,boekentas,bot,kan worden gebruikt om documenten mee te nemen,een boekentas kan worden gebruikt om documenten mee te nemen.,een bot kan worden gebruikt om documenten mee te nemen.
+p783,8569,taxonomic,boekentas,portemonnee,kan worden gebruikt om documenten mee te nemen,een boekentas kan worden gebruikt om documenten mee te nemen.,een portemonnee kan worden gebruikt om documenten mee te nemen.
+p1687,9198,overlap,beitel,schep,kan worden gebruikt om stenen te vormen,een beitel kan worden gebruikt om stenen te vormen.,een schep kan worden gebruikt om stenen te vormen.
+p1687,9199,co-occurrence,beitel,troffel,kan worden gebruikt om stenen te vormen,een beitel kan worden gebruikt om stenen te vormen.,een troffel kan worden gebruikt om stenen te vormen.
+p1687,9197,taxonomic,beitel,bijl,kan worden gebruikt om stenen te vormen,een beitel kan worden gebruikt om stenen te vormen.,een bijl kan worden gebruikt om stenen te vormen.
+p1687,9200,random,beitel,parkiet,kan worden gebruikt om stenen te vormen,een beitel kan worden gebruikt om stenen te vormen.,een parkiet kan worden gebruikt om stenen te vormen.
+p796,47248,random,koelkast,elrits,houdt voedsel vers,een koelkast houdt voedsel vers.,een elrits houdt voedsel vers.
+p796,47247,co-occurrence,koelkast,magnetron,houdt voedsel vers,een koelkast houdt voedsel vers.,een magnetron houdt voedsel vers.
+p796,47245,taxonomic,koelkast,vaatwasser,houdt voedsel vers,een koelkast houdt voedsel vers.,een vaatwasser houdt voedsel vers.
+p796,47246,overlap,koelkast,oven,houdt voedsel vers,een koelkast houdt voedsel vers.,een oven houdt voedsel vers.
+p2526,42427,co-occurrence,spruitje,bloemkool,is populair in de winter,een spruitje is populair in de winter.,bloemkool is populair in de winter.
+p2526,42428,random,spruitje,luipaard,is populair in de winter,een spruitje is populair in de winter.,een luipaard is populair in de winter.
+p2526,42425,taxonomic,spruitje,boterbloem,is populair in de winter,een spruitje is populair in de winter.,een boterbloem is populair in de winter.
+p2526,42426,overlap,spruitje,kool,is populair in de winter,een spruitje is populair in de winter.,kool is populair in de winter.
+p1391,9934,overlap,valk,pauw,kan nesten bouwen,een valk kan nesten bouwen.,een pauw kan nesten bouwen.
+p1391,9933,taxonomic,valk,kikker,kan nesten bouwen,een valk kan nesten bouwen.,een kikker kan nesten bouwen.
+p1391,9935,co-occurrence,valk,hoornaar,kan nesten bouwen,een valk kan nesten bouwen.,een hoornaar kan nesten bouwen.
+p1391,9936,random,valk,radijs,kan nesten bouwen,een valk kan nesten bouwen.,een radijs kan nesten bouwen.
+p160,47301,taxonomic,spiegel,schiller,laat je achterom kijken,een spiegel laat je achterom kijken.,een schiller laat je achterom kijken.
+p160,47302,overlap,spiegel,tafel,laat je achterom kijken,een spiegel laat je achterom kijken.,een tafel laat je achterom kijken.
+p160,47304,random,spiegel,dienblad,laat je achterom kijken,een spiegel laat je achterom kijken.,een dienblad laat je achterom kijken.
+p160,47303,co-occurrence,spiegel,lamp,laat je achterom kijken,een spiegel laat je achterom kijken.,een lamp laat je achterom kijken.
+p370,2870,overlap,cavia,gerbil,is te vinden in dierenwinkels,een cavia is te vinden in dierenwinkels.,een gerbil is te vinden in dierenwinkels.
+p370,2871,co-occurrence,cavia,varken,is te vinden in dierenwinkels,een cavia is te vinden in dierenwinkels.,een varken is te vinden in dierenwinkels.
+p370,2869,taxonomic,cavia,bever,is te vinden in dierenwinkels,een cavia is te vinden in dierenwinkels.,een bever is te vinden in dierenwinkels.
+p370,2872,random,cavia,pad,is te vinden in dierenwinkels,een cavia is te vinden in dierenwinkels.,een pad is te vinden in dierenwinkels.
+p599,37990,overlap,pantser,trui,is duurzaam,een pantser is duurzaam.,een trui is duurzaam.
+p599,37991,co-occurrence,pantser,zwaard,is duurzaam,een pantser is duurzaam.,een zwaard is duurzaam.
+p599,37992,random,pantser,egel,is duurzaam,een pantser is duurzaam.,een egel is duurzaam.
+p599,37989,taxonomic,pantser,oorwarmer,is duurzaam,een pantser is duurzaam.,een oorwarmer is duurzaam.
+p3514,32791,co-occurrence,mossel,kreeft,is een schelp,een mossel is een schelp.,een kreeft is een schelp.
+p3514,32792,random,mossel,narcis,is een schelp,een mossel is een schelp.,een narcis is een schelp.
+p3514,32790,overlap,mossel,sint-jacobsschelp,is een schelp,een mossel is een schelp.,een sint-jacobsschelp is een schelp.
+p3514,32789,taxonomic,mossel,schelp,is een schelp,een mossel is een schelp.,een schelp is een schelp.
+p3085,15653,taxonomic,jas,parka,kan beschermen tegen regen,een jas kan beschermen tegen regen.,een parka kan beschermen tegen regen.
+p3085,15656,random,jas,tas,kan beschermen tegen regen,een jas kan beschermen tegen regen.,een tas kan beschermen tegen regen.
+p3085,15655,co-occurrence,jas,shirt,kan beschermen tegen regen,een jas kan beschermen tegen regen.,een shirt kan beschermen tegen regen.
+p3085,15654,overlap,jas,trui,kan beschermen tegen regen,een jas kan beschermen tegen regen.,een trui kan beschermen tegen regen.
+p2786,41717,taxonomic,drum,tamboerijn,maakt deel uit van een drumstel,een drum maakt deel uit van een drumstel.,een tamboerijn maakt deel uit van een drumstel.
+p2786,41718,overlap,drum,piano,maakt deel uit van een drumstel,een drum maakt deel uit van een drumstel.,een piano maakt deel uit van een drumstel.
+p2786,41720,random,drum,limonade,maakt deel uit van een drumstel,een drum maakt deel uit van een drumstel.,limonade maakt deel uit van een drumstel.
+p2786,41719,co-occurrence,drum,gitaar,maakt deel uit van een drumstel,een drum maakt deel uit van een drumstel.,een gitaar maakt deel uit van een drumstel.
+p1361,4851,co-occurrence,handschoen,helm,kan van geïsoleerd materiaal worden gemaakt,een handschoen kan van geïsoleerd materiaal worden gemaakt.,een helm kan van geïsoleerd materiaal worden gemaakt.
+p1361,4850,overlap,handschoen,oorwarmer,kan van geïsoleerd materiaal worden gemaakt,een handschoen kan van geïsoleerd materiaal worden gemaakt.,een oorwarmer kan van geïsoleerd materiaal worden gemaakt.
+p1361,4852,random,handschoen,broodje,kan van geïsoleerd materiaal worden gemaakt,een handschoen kan van geïsoleerd materiaal worden gemaakt.,een broodje kan van geïsoleerd materiaal worden gemaakt.
+p1361,4849,taxonomic,handschoen,schort,kan van geïsoleerd materiaal worden gemaakt,een handschoen kan van geïsoleerd materiaal worden gemaakt.,een schort kan van geïsoleerd materiaal worden gemaakt.
+p376,40825,taxonomic,whisky,brandewijn,is gemaakt van mout,whisky is gemaakt van mout.,brandewijn is gemaakt van mout.
+p376,40828,random,whisky,schaar,is gemaakt van mout,whisky is gemaakt van mout.,een schaar is gemaakt van mout.
+p376,40826,overlap,whisky,jenever,is gemaakt van mout,whisky is gemaakt van mout.,jenever is gemaakt van mout.
+p376,40827,co-occurrence,whisky,cider,is gemaakt van mout,whisky is gemaakt van mout.,cider is gemaakt van mout.
+p2482,44877,taxonomic,waterpas,schiller,wordt gebruikt voor nivelleren,een waterpas wordt gebruikt voor nivelleren.,een schiller wordt gebruikt voor nivelleren.
+p2482,44879,co-occurrence,waterpas,hart,wordt gebruikt voor nivelleren,een waterpas wordt gebruikt voor nivelleren.,een hart wordt gebruikt voor nivelleren.
+p2482,44880,random,waterpas,sint-jacobsschelp,wordt gebruikt voor nivelleren,een waterpas wordt gebruikt voor nivelleren.,een sint-jacobsschelp wordt gebruikt voor nivelleren.
+p2482,44878,overlap,waterpas,schroevendraaier,wordt gebruikt voor nivelleren,een waterpas wordt gebruikt voor nivelleren.,een schroevendraaier wordt gebruikt voor nivelleren.
+p799,9411,co-occurrence,brood,kaas,kan volkoren zijn,brood kan volkoren zijn.,kaas kan volkoren zijn.
+p799,9410,overlap,brood,donut,kan volkoren zijn,brood kan volkoren zijn.,een donut kan volkoren zijn.
+p799,9409,taxonomic,brood,boter,kan volkoren zijn,brood kan volkoren zijn.,boter kan volkoren zijn.
+p799,9412,random,brood,piano,kan volkoren zijn,brood kan volkoren zijn.,een piano kan volkoren zijn.
+p2893,36931,co-occurrence,kreeft,garnaal,is gevangen in kreeftenvallen,kreeft is gevangen in kreeftenvallen.,een garnaal is gevangen in kreeftenvallen.
+p2893,36929,taxonomic,kreeft,krab,is gevangen in kreeftenvallen,kreeft is gevangen in kreeftenvallen.,een krab is gevangen in kreeftenvallen.
+p2893,36932,random,kreeft,os,is gevangen in kreeftenvallen,kreeft is gevangen in kreeftenvallen.,een os is gevangen in kreeftenvallen.
+p331,27599,co-occurrence,libelle,kolibrie,heeft vier vleugels,een libelle heeft vier vleugels.,een kolibrie heeft vier vleugels.
+p331,27600,random,libelle,dressoir,heeft vier vleugels,een libelle heeft vier vleugels.,een dressoir heeft vier vleugels.
+p331,27598,overlap,libelle,huisvlieg,heeft vier vleugels,een libelle heeft vier vleugels.,een huisvlieg heeft vier vleugels.
+p331,27597,taxonomic,libelle,kever,heeft vier vleugels,een libelle heeft vier vleugels.,een kever heeft vier vleugels.
+p3425,12298,overlap,tuinslang,bezem,kan geknoopt worden,een tuinslang kan geknoopt worden.,een bezem kan geknoopt worden.
+p3425,12300,random,tuinslang,katapult,kan geknoopt worden,een tuinslang kan geknoopt worden.,een katapult kan geknoopt worden.
+p3425,12299,co-occurrence,tuinslang,klem,kan geknoopt worden,een tuinslang kan geknoopt worden.,een klem kan geknoopt worden.
+p3425,12297,taxonomic,tuinslang,ballon,kan geknoopt worden,een tuinslang kan geknoopt worden.,een ballon kan geknoopt worden.
+p2720,22007,co-occurrence,zeepaardje,dolfijn,heeft een hoorn,een zeepaardje heeft een hoorn.,een dolfijn heeft een hoorn.
+p2720,22006,overlap,zeepaardje,platvis,heeft een hoorn,een zeepaardje heeft een hoorn.,een platvis heeft een hoorn.
+p2720,22008,random,zeepaardje,kruisboog,heeft een hoorn,een zeepaardje heeft een hoorn.,een kruisboog heeft een hoorn.
+p2720,22005,taxonomic,zeepaardje,paling,heeft een hoorn,een zeepaardje heeft een hoorn.,een paling heeft een hoorn.
+p324,34226,overlap,tamboerijn,accordeon,is een slaginstrument,een tamboerijn is een slaginstrument.,een accordeon is een slaginstrument.
+p324,34225,taxonomic,tamboerijn,banjo,is een slaginstrument,een tamboerijn is een slaginstrument.,een banjo is een slaginstrument.
+p324,34227,co-occurrence,tamboerijn,mondharmonica,is een slaginstrument,een tamboerijn is een slaginstrument.,een mondharmonica is een slaginstrument.
+p324,34228,random,tamboerijn,waterkoker,is een slaginstrument,een tamboerijn is een slaginstrument.,een waterkoker is een slaginstrument.
+p1269,28892,random,slak,kwal,heeft vochtige huid,een slak heeft vochtige huid.,een kwal heeft vochtige huid.
+p1269,28889,taxonomic,slak,schelp,heeft vochtige huid,een slak heeft vochtige huid.,een schelp heeft vochtige huid.
+p1269,28891,co-occurrence,slak,schildpad,heeft vochtige huid,een slak heeft vochtige huid.,een schildpad heeft vochtige huid.
+p1269,28890,overlap,slak,rups,heeft vochtige huid,een slak heeft vochtige huid.,een rups heeft vochtige huid.
+p752,31665,taxonomic,gans,kikker,heeft twee benen,een gans heeft twee benen.,een kikker heeft twee benen.
+p752,31666,overlap,gans,vogelbekdier,heeft twee benen,een gans heeft twee benen.,een vogelbekdier heeft twee benen.
+p752,31667,co-occurrence,gans,parka,heeft twee benen,een gans heeft twee benen.,een parka heeft twee benen.
+p752,31668,random,gans,den,heeft twee benen,een gans heeft twee benen.,een den heeft twee benen.
+p575,22768,random,parkiet,blikopener,heeft een hals,een parkiet heeft een hals.,een blikopener heeft een hals.
+p575,22767,co-occurrence,parkiet,tarantula,heeft een hals,een parkiet heeft een hals.,een tarantula heeft een hals.
+p575,22766,overlap,parkiet,krekel,heeft een hals,een parkiet heeft een hals.,een krekel heeft een hals.
+p575,22765,taxonomic,parkiet,haai,heeft een hals,een parkiet heeft een hals.,een haai heeft een hals.
+p1940,40328,random,frisbee,grapefruit,wordt door honden leuk gevonden,een frisbee wordt door honden leuk gevonden.,een grapefruit wordt door honden leuk gevonden.
+p1940,40326,overlap,frisbee,vlieger,wordt door honden leuk gevonden,een frisbee wordt door honden leuk gevonden.,een vlieger wordt door honden leuk gevonden.
+p1940,40325,taxonomic,frisbee,schommel,wordt door honden leuk gevonden,een frisbee wordt door honden leuk gevonden.,een schommel wordt door honden leuk gevonden.
+p1940,40327,co-occurrence,frisbee,bal,wordt door honden leuk gevonden,een frisbee wordt door honden leuk gevonden.,een bal wordt door honden leuk gevonden.
+p1125,41389,taxonomic,kajak,rubberboot,is smal van vorm,een kajak is smal van vorm.,een rubberboot is smal van vorm.
+p1125,41391,co-occurrence,kajak,boot,is smal van vorm,een kajak is smal van vorm.,een boot is smal van vorm.
+p1125,41390,overlap,kajak,vlot,is smal van vorm,een kajak is smal van vorm.,een vlot is smal van vorm.
+p1125,41392,random,kajak,typemachine,is smal van vorm,een kajak is smal van vorm.,een typemachine is smal van vorm.
+p1278,43836,random,walvis,tong,is het grootste dier,een walvis is het grootste dier.,een tong is het grootste dier.
+p1278,43834,overlap,walvis,zeehond,is het grootste dier,een walvis is het grootste dier.,een zeehond is het grootste dier.
+p1278,43835,co-occurrence,walvis,haai,is het grootste dier,een walvis is het grootste dier.,een haai is het grootste dier.
+p1278,43833,taxonomic,walvis,dolfijn,is het grootste dier,een walvis is het grootste dier.,een dolfijn is het grootste dier.
+p168,40824,random,haar,vaatwasser,is gemaakt van keratine,haar is gemaakt van keratine.,een vaatwasser is gemaakt van keratine.
+p168,40823,co-occurrence,haar,spijker,is gemaakt van keratine,haar is gemaakt van keratine.,een spijker is gemaakt van keratine.
+p168,40821,taxonomic,haar,appel,is gemaakt van keratine,haar is gemaakt van keratine.,een appel is gemaakt van keratine.
+p168,40822,overlap,haar,lip,is gemaakt van keratine,haar is gemaakt van keratine.,een lip is gemaakt van keratine.
+p477,21517,taxonomic,rat,bever,heeft een haarloze staart,een rat heeft een haarloze staart.,een bever heeft een haarloze staart.
+p477,21519,co-occurrence,rat,konijn,heeft een haarloze staart,een rat heeft een haarloze staart.,een konijn heeft een haarloze staart.
+p477,21518,overlap,rat,muis,heeft een haarloze staart,een rat heeft een haarloze staart.,een muis heeft een haarloze staart.
+p477,21520,random,rat,knoflook,heeft een haarloze staart,een rat heeft een haarloze staart.,knoflook heeft een haarloze staart.
+p2900,28067,co-occurrence,schelp,kreeft,heeft scharnieren,een schelp heeft scharnieren.,een kreeft heeft scharnieren.
+p2900,28065,taxonomic,schelp,mossel,heeft scharnieren,een schelp heeft scharnieren.,een mossel heeft scharnieren.
+p2900,28068,random,schelp,ketchup,heeft scharnieren,een schelp heeft scharnieren.,ketchup heeft scharnieren.
+p162,29249,taxonomic,viooltje,spruitje,heeft bloemblaadjes,een viooltje heeft bloemblaadjes.,een spruitje heeft bloemblaadjes.
+p162,29251,co-occurrence,viooltje,pauw,heeft bloemblaadjes,een viooltje heeft bloemblaadjes.,een pauw heeft bloemblaadjes.
+p162,29252,random,viooltje,kanarie,heeft bloemblaadjes,een viooltje heeft bloemblaadjes.,een kanarie heeft bloemblaadjes.
+p162,29250,overlap,viooltje,eucalyptus,heeft bloemblaadjes,een viooltje heeft bloemblaadjes.,een eucalyptus heeft bloemblaadjes.
+p448,9579,co-occurrence,mand,emmer,kan worden geweven,een mand kan worden geweven.,een emmer kan worden geweven.
+p448,9580,random,mand,fluit,kan worden geweven,een mand kan worden geweven.,een fluit kan worden geweven.
+p448,9578,overlap,mand,doos,kan worden geweven,een mand kan worden geweven.,een doos kan worden geweven.
+p448,9577,taxonomic,mand,tas,kan worden geweven,een mand kan worden geweven.,een tas kan worden geweven.
+p2364,44421,taxonomic,asbak,jacht,wordt gebruikt door mensen die roken,een asbak wordt gebruikt door mensen die roken.,een jacht wordt gebruikt door mensen die roken.
+p2364,44422,overlap,asbak,bak,wordt gebruikt door mensen die roken,een asbak wordt gebruikt door mensen die roken.,een bak wordt gebruikt door mensen die roken.
+p2364,44423,co-occurrence,asbak,lamp,wordt gebruikt door mensen die roken,een asbak wordt gebruikt door mensen die roken.,een lamp wordt gebruikt door mensen die roken.
+p2364,44424,random,asbak,zeef,wordt gebruikt door mensen die roken,een asbak wordt gebruikt door mensen die roken.,een zeef wordt gebruikt door mensen die roken.
+p3190,45790,overlap,schep,schoffel,wordt gebruikt om sneeuw te verwijderen,een schep wordt gebruikt om sneeuw te verwijderen.,een schoffel wordt gebruikt om sneeuw te verwijderen.
+p3190,45791,co-occurrence,schep,troffel,wordt gebruikt om sneeuw te verwijderen,een schep wordt gebruikt om sneeuw te verwijderen.,een troffel wordt gebruikt om sneeuw te verwijderen.
+p3190,45789,taxonomic,schep,hamer,wordt gebruikt om sneeuw te verwijderen,een schep wordt gebruikt om sneeuw te verwijderen.,een hamer wordt gebruikt om sneeuw te verwijderen.
+p3190,45792,random,schep,eik,wordt gebruikt om sneeuw te verwijderen,een schep wordt gebruikt om sneeuw te verwijderen.,een eik wordt gebruikt om sneeuw te verwijderen.
+p1449,47931,co-occurrence,klok,bureau,meet tijd,een klok meet tijd.,een bureau meet tijd.
+p1449,47929,taxonomic,klok,boog,meet tijd,een klok meet tijd.,een boog meet tijd.
+p1449,47930,overlap,klok,tafel,meet tijd,een klok meet tijd.,een tafel meet tijd.
+p1449,47932,random,klok,lama,meet tijd,een klok meet tijd.,een lama meet tijd.
+p2683,13984,random,kooi,specht,kan huisdieren huisvesten,een kooi kan huisdieren huisvesten.,een specht kan huisdieren huisvesten.
+p2683,13981,taxonomic,kooi,hok,kan huisdieren huisvesten,een kooi kan huisdieren huisvesten.,een hok kan huisdieren huisvesten.
+p2683,13982,overlap,kooi,bak,kan huisdieren huisvesten,een kooi kan huisdieren huisvesten.,een bak kan huisdieren huisvesten.
+p2683,13983,co-occurrence,kooi,hamster,kan huisdieren huisvesten,een kooi kan huisdieren huisvesten.,een hamster kan huisdieren huisvesten.
+p1935,20326,overlap,bezem,hamer,heeft een penseel,een bezem heeft een penseel.,een hamer heeft een penseel.
+p1935,20328,random,bezem,blauwe bes,heeft een penseel,een bezem heeft een penseel.,een blauwe bes heeft een penseel.
+p1935,20327,co-occurrence,bezem,schep,heeft een penseel,een bezem heeft een penseel.,een schep heeft een penseel.
+p1935,20325,taxonomic,bezem,bout,heeft een penseel,een bezem heeft een penseel.,een bout heeft een penseel.
+p764,36335,co-occurrence,ambulance,helikopter,is een hulpvoertuig,een ambulance is een hulpvoertuig.,een helikopter is een hulpvoertuig.
+p764,36333,taxonomic,ambulance,auto,is een hulpvoertuig,een ambulance is een hulpvoertuig.,een auto is een hulpvoertuig.
+p764,36336,random,ambulance,waterkoker,is een hulpvoertuig,een ambulance is een hulpvoertuig.,een waterkoker is een hulpvoertuig.
+p764,36334,overlap,ambulance,vrachtwagen,is een hulpvoertuig,een ambulance is een hulpvoertuig.,een vrachtwagen is een hulpvoertuig.
+p349,3698,overlap,buffel,termiet,kan op land worden gevonden,een buffel kan op land worden gevonden.,een termiet kan op land worden gevonden.
+p349,3699,co-occurrence,buffel,hoorn,kan op land worden gevonden,een buffel kan op land worden gevonden.,een hoorn kan op land worden gevonden.
+p349,3697,taxonomic,buffel,walvis,kan op land worden gevonden,een buffel kan op land worden gevonden.,een walvis kan op land worden gevonden.
+p349,3700,random,buffel,gootsteen,kan op land worden gevonden,een buffel kan op land worden gevonden.,een gootsteen kan op land worden gevonden.
+p2142,19791,co-occurrence,kers,pruim,groeit in trossen,een kers groeit in trossen.,een pruim groeit in trossen.
+p2142,19792,random,kers,papaver,groeit in trossen,een kers groeit in trossen.,papaver groeit in trossen.
+p2142,19790,overlap,kers,abrikoos,groeit in trossen,een kers groeit in trossen.,een abrikoos groeit in trossen.
+p2142,19789,taxonomic,kers,olijf,groeit in trossen,een kers groeit in trossen.,een olijf groeit in trossen.

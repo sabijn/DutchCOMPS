@@ -1,0 +1,401 @@
+item_id,item_type,stratum,source_index,english_concept,english_example,dutch_concept_old,dutch_concept_new,english_prefix,english_property,dutch_prefix,dutch_property_old,dutch_property_new,sampling_weight,concept_edited,set,overlap_set
+c88,concept,ec,88,pansy,a pansy grows short.,vijgjesbloem,viooltje,,,,,,1.0,True,8,9
+c441,concept,ec,441,radish,radish can be spicy and tangy.,raapje,radijs,,,,,,1.0,True,2,
+c91,concept,ec,91,dice,a dice can be fair.,dobbelstenen,dobbelsteen,,,,,,1.0,True,12,
+c280,concept,ec,280,skunk,a skunk can spray harmful scent.,skunk,stinkdier,,,,,,1.0,True,13,14
+c173,concept,ec,173,lobster,a lobster has long antenna.,Lobster,kreeft,,,,,,1.0,True,7,
+c118,concept,ec,118,platypus,a platypus has a beaver tail.,platypus,vogelbekdier,,,,,,1.0,True,11,
+c16,concept,ec,16,emu,an emu has a small head.,emu,emoe,,,,,,1.0,True,7,
+c290,concept,ec,290,van,a van is used for deliveries.,van,busje,,,,,,1.0,True,1,
+c385,concept,ec,385,yoyo,a yoyo can unravel.,yoyo,jojo,,,,,,1.0,True,15,
+c445,concept,ec,445,hoe,a hoe is an old tool.,Hark,schoffel,,,,,,1.0,True,6,7
+c484,concept,ec,484,sparrow,a sparrow is speckled.,vogel,mus,,,,,,1.0,True,1,
+c186,concept,ec,186,buzzard,a buzzard is a vulture.,Bussard,buizerd,,,,,,1.0,True,9,
+c150,concept,ec,150,typewriter,a typewriter can print.,typewriter,typemachine,,,,,,1.0,True,13,
+c437,concept,ec,437,jellyfish,a jellyfish has a jelly like texture.,kwallen,kwal,,,,,,1.0,True,15,
+c192,concept,ec,192,doll,a doll can be dressed up.,poppen,pop,,,,,,1.0,True,14,
+c50,concept,ec,50,nail,a nail can go into wall.,nagel,spijker,,,,,,1.0,True,5,
+c407,concept,ec,407,leotard,a leotard can be worn for workouts.,maillot,balletpakje,,,,,,1.0,True,11,
+c501,concept,ec,501,club,a club can be thick in shape.,club,knuppel,,,,,,1.0,True,13,
+c158,concept,ec,158,peacock,a peacock has a fanned tail.,pauwen,pauw,,,,,,1.0,True,6,
+c31,concept,ec,31,mitten,a mitten is a glove.,wanten,want,,,,,,1.0,True,16,
+c329,concept,ec,329,jelly,jelly can be wobbly.,jelly,gelei,,,,,,1.0,True,8,
+c61,concept,ec,61,boomerang,a boomerang is aboriginal.,boomerang,boemerang,,,,,,1.0,True,5,6
+c442,concept,ec,442,prawn|shrimp,a prawn is pink when cooked.|a shrimp is a prawn.,garnalen,garnaal,,,,,,1.0,True,4,5
+c362,concept,ec,362,chipmunk,a chipmunk can store food in its cheeks.,sciurus,boomeekhoorn,,,,,,1.0,True,3,
+c439,concept,ec,439,cymbal,a cymbal can make a crashing sound.,becken,bekken,,,,,,1.0,True,2,
+c356,concept,ec,356,minnow,a minnow can glitter.,elritsje,elrits,,,,,,1.0,True,7,8
+c299,concept,ec,299,robe,a robe is used in graduation ceremonies.,gewaden,gewaad,,,,,,1.0,True,16,
+c105,concept,ec,105,sycamore,a sycamore tree has helicopter seeds.,Vederboom,esdoorn,,,,,,1.0,True,12,
+c464,concept,ec,464,stick_insect,a stick insect looks like a stick.,Stekelige insect,wandelende tak,,,,,,1.0,True,9,10
+c365,concept,ec,365,marble,a marble is a small glass ball.,marmer,knikker,,,,,,1.0,True,10,
+c146,concept,ec,146,hose,a hose can be banned in a drought.,slang,tuinslang,,,,,,1.0,True,3,
+c400,concept,ec,400,kangaroo,a kangaroo can box.,kangaroo,kangoeroe,,,,,,1.0,True,12,13
+c485,concept,ec,485,harpsichord,a harpsichord is an old instrument.,clavecimbel,klavecimbel,,,,,,1.0,True,6,
+c295,concept,ec,295,nightingale,a nightingale is poetic.,nachtigal,nachtegaal,,,,,,1.0,True,8,
+c332,concept,ec,332,brussels_sprout,a brussels sprout can make you fart.,spruitjes,spruitje,,,,,,1.0,True,4,
+c73,concept,ec,73,whale,a whale has baleen.,wal,walvis,,,,,,1.0,True,10,11
+c502,concept,ec,502,scissors,scissors can cut through fabric.,schaaar,schaar,,,,,,1.0,True,1,
+c18,concept,ec,18,gloves,gloves is used for hygiene.,handschoenen,handschoen,,,,,,1.0,True,11,
+c213,concept,ec,213,crane,a crane has a call.,kraan,kraanvogel,,,,,,1.0,True,16,
+c205,concept,ec,205,earmuffs,earmuffs can be soundproof.,oorwarmers,oorwarmer,,,,,,1.0,True,2,
+c164,concept,ec,164,mosquito,a mosquito can transmit malaria.,muggen,mug,,,,,,1.0,True,14,
+c95,concept,ec,95,castanets,castanets can be held in the palm.,castagnetten,castagnette,,,,,,1.0,True,14,
+c387,concept,ec,387,tongue,a tongue can taste.,tongue,tong,,,,,,1.0,True,5,
+c405,concept,ec,405,lips,a lip can be covered in lip balm.,lippen,lip,,,,,,1.0,True,4,
+c381,concept,ec,381,cricket,a cricket has bent legs.,cricket,krekel,,,,,,1.0,True,3,4
+c459,concept,ec,459,can_opener,a can opener can open cans.,blikkenopener,blikopener,,,,,,1.0,True,9,
+c263,concept,ec,263,organ,an organ has many pipes.,orgaan,orgel,,,,,,1.0,True,10,
+c288,concept,cc,288,clamp,a clamp can be used on car wheels.,klem,,,,,,,7.6,False,15,
+c379,concept,cc,379,whiskey,whiskey is aged.,whisky,,,,,,,7.6,False,9,10
+c392,concept,cc,392,bee,a bee can be frightening.,bij,,,,,,,7.6,False,5,
+c368,concept,cc,368,bean,a bean can be baked.,boon,,,,,,,7.6,False,4,
+c211,concept,cc,211,chisel,a chisel can be used to shape stones.,beitel,,,,,,,7.6,False,10,
+c355,concept,cc,355,peanut,a peanut can be sold salted.,pinda,,,,,,,7.6,False,16,
+c310,concept,cc,310,tractor,a tractor has large rear wheels.,tractor,,,,,,,7.6,False,2,
+c42,concept,cc,42,oyster,an oyster can cling.,oester,,,,,,,7.6,False,15,
+c456,concept,cc,456,table,a table can be covered in cloth.,tafel,,,,,,,7.6,False,9,
+c3,concept,cc,3,cabbage,cabbage is eaten by slugs.,kool,,,,,,,7.6,False,7,
+c15,concept,cc,15,apricot,an apricot can be eaten dried.,abrikoos,,,,,,,7.6,False,13,
+c169,concept,cc,169,birch,a birch tree has silver bark.,berk,,,,,,,7.6,False,13,
+c481,concept,cc,481,blueberry,blueberry is dark blue.,blauwe bes,,,,,,,7.6,False,4,5
+c359,concept,cc,359,rattlesnake,a rattlesnake is a snake.,ratelslang,,,,,,,7.6,False,6,
+c401,concept,cc,401,rolling_pin,a rolling pin can flatten.,deegroller,,,,,,,7.6,False,4,
+c259,concept,cc,259,asparagus,an asparagus can affect urine.,asperge,,,,,,,7.6,False,11,
+c170,concept,cc,170,spider,a spider can hang from the ceiling.,spin,,,,,,,7.6,False,2,3
+c270,concept,cc,270,moth,a moth consumes fabric.,mot,,,,,,,7.6,False,8,
+c232,concept,cc,232,drum,a drum has a tight surface.,drum,,,,,,,7.6,False,6,7
+c409,concept,cc,409,coach,a coach can be used for school trips.,koets,,,,,,,7.6,False,12,
+c421,concept,cc,421,hutch,a hutch can have a food bowl.,hok,,,,,,,7.6,False,13,
+c298,concept,cc,298,refrigerator,a refrigerator can chill food.,koelkast,,,,,,,7.6,False,11,
+c278,concept,cc,278,boat,a boat has a bow at the front.,boot,,,,,,,7.6,False,3,
+c37,concept,cc,37,veil,a veil is religious.,sluier,,,,,,,7.6,False,12,13
+c89,concept,cc,89,accordion,an accordion can compress and expand.,accordeon,,,,,,,7.6,False,6,
+c222,concept,cc,222,cradle,a cradle can keep babies safe.,wieg,,,,,,,7.6,False,6,
+c353,concept,cc,353,parka,a parka has a fur hood.,parka,,,,,,,7.6,False,13,
+c350,concept,cc,350,unicycle,a unicycle has no handlebars.,eenwieler,,,,,,,7.6,False,14,15
+c214,concept,cc,214,wheelbarrow,a wheelbarrow has a barrow.,kruiwagen,,,,,,,7.6,False,1,
+c145,concept,cc,145,spear,a spear is pointy.,speer,,,,,,,7.6,False,8,
+c491,concept,cc,491,bathtub,a bathtub can be made of enamel.,badkuip,,,,,,,7.6,False,16,1
+c135,concept,cc,135,eucalyptus,a eucalyptus tree contains sap.,eucalyptus,,,,,,,7.6,False,14,
+c215,concept,cc,215,tiger,a tiger can roar.,tijger,,,,,,,7.6,False,1,
+c262,concept,cc,262,milk,milk can be pasteurised.,melk,,,,,,,7.6,False,5,
+c300,concept,cc,300,fox,a fox lives in a den.,vos,,,,,,,7.6,False,15,16
+c28,concept,cc,28,sheep,a sheep gives birth to lambs.,schaap,,,,,,,7.6,False,1,
+c426,concept,cc,426,onion,an onion can cause tears when chopped.,ui,,,,,,,7.6,False,16,
+c114,concept,cc,114,kingfisher,a kingfisher can have a orange belly.,ijsvogel,,,,,,,7.6,False,11,12
+c206,concept,cc,206,machete,a machete can cut through forrest vegetation.,machete,,,,,,,7.6,False,8,
+c496,concept,cc,496,rattle,a rattle can be noisy.,ratel,,,,,,,7.6,False,2,
+c127,concept,cc,127,gin,gin is made of juniper berries.,jenever,,,,,,,7.6,False,3,
+c107,concept,cc,107,cockerel,a cockerel can crow.,haan,,,,,,,7.6,False,15,
+c364,concept,cc,364,shovel|spade,a shovel is a spade.|a spade is a spade.,schep,,,,,,,7.6,False,14,
+c13,concept,cc,13,whisk,a whisk adds air to a mixture.,garde,,,,,,,7.6,False,2,
+c140,concept,cc,140,bed,a bed can be a bunk.,bed,,,,,,,7.6,False,12,
+c348,concept,cc,348,eggplant,an eggplant is also called eggplant.,aubergine,,,,,,,7.6,False,14,
+c267,concept,cc,267,heron,a heron can catch fishes.,reiger,,,,,,,7.6,False,9,
+c106,concept,cc,106,armor,an armor can be made of chainmail.,pantser,,,,,,,7.6,False,8,
+c352,concept,cc,352,tambourine,a tambourine has bells.,tamboerijn,,,,,,,7.6,False,11,
+c252,concept,cc,252,sandwich,a sandwich can contain cheese.,broodje,,,,,,,7.6,False,9,
+c265,concept,cc,265,strawberry,strawberry has seeds on outside.,aardbei,,,,,,,7.6,False,7,8
+c202,concept,cc,202,seahorse,a seahorse has males carry the eggs.,zeepaardje,,,,,,,7.6,False,5,6
+c266,concept,cc,266,kite,a kite can be made of paper.,vlieger,,,,,,,7.6,False,12,
+c52,concept,cc,52,stove,a stove can be attached to an oven.,fornuis,,,,,,,7.6,False,10,
+c305,concept,cc,305,trombone,a trombone has a curved section.,trombone,,,,,,,7.6,False,10,
+c60,concept,cc,60,camera,a camera can capture memories.,camera,,,,,,,7.6,False,3,
+c301,concept,cc,301,nectarine,a nectarine has furry skin.,nectarine,,,,,,,7.6,False,1,2
+c63,concept,cc,63,cage,a cage can contain rodents.,kooi,,,,,,,7.6,False,4,
+c317,concept,cc,317,belt,a belt is used on trousers.,riem,,,,,,,7.6,False,7,
+c116,concept,cc,116,train,a train can be powered by steam.,trein,,,,,,,7.6,False,16,
+p2141,property,ep,2141,radio,,radio,radio,a radio,can require batteries,een radio,kan batterijen vereisen,kan batterijen nodig hebben,5.175572519083969,False,8,
+p1780,property,ep,1780,bean,,boon,boon,a bean,is chopped,een boon,is gehakt,kan gesneden zijn,5.175572519083969,False,4,
+p214,property,ep,214,gong,,gong,gong,a gong,can raise attention,een gong,kan aandacht trekken,kan de aandacht trekken,5.175572519083969,False,15,16
+p2668,property,ep,2668,flea,,vlo,vlo,a flea,can infect animals,een vlo,kunnen dieren infecteren,kan dieren infecteren,5.175572519083969,False,14,
+p2575,property,ep,2575,bed,,bed,bed,a bed,can support body weight,een bed,kan lichaamsgewicht ondersteunen,ondersteunt het lichaam,5.175572519083969,False,6,
+p1294,property,ep,1294,poppy,,papaver,papaver,a poppy,has a black centre,papaver,heeft een zwart centrum,heeft een zwart hart,5.175572519083969,False,3,
+p3206,property,ep,3206,mayonnaise,,mayonaise,mayonaise,mayonnaise,can squirt,mayonaise,kan spuiten,kan je spuiten,5.175572519083969,False,12,
+p1190,property,ep,1190,watermelon,,watermeloen,watermeloen,watermelon,can have green skin,een watermeloen,kan groene huid hebben,kan een groene schil hebben,5.175572519083969,False,9,
+p1677,property,ep,1677,seahorse,,zeepaardje,zeepaardje,a seahorse,has males carry the eggs,een zeepaardje,heeft mannen de eieren dragen,heeft mannen die de eieren dragen,5.175572519083969,False,7,
+p2058,property,ep,2058,earmuffs,,oorwarmers,oorwarmer,earmuffs,has two ear covers,een oorwarmer,heeft twee oorbedekkingen,heeft twee oorkappen,5.175572519083969,True,2,
+p3141,property,ep,3141,shark,,haai,haai,a shark,hunts seals,een haai,jaagt zeehonden,jaagt op zeehonden,5.175572519083969,False,11,
+p2247,property,ep,2247,ship,,schip,schip,a ship,carries lifeboats,een schip,draagt reddingsboten,heeft reddingsboten,5.175572519083969,False,11,
+p1850,property,ep,1850,scorpion,,schorpioen,schorpioen,a scorpion,has a sting,een schorpioen,heeft een steek,heeft een angel,5.175572519083969,False,3,
+p543,property,ep,543,jam,,jam,jam,jam,can last a long time,jam,kan lang duren,kan lang bewaard worden,5.175572519083969,False,3,
+p2077,property,ep,2077,shirt,,shirt,shirt,a shirt,can be loose,een shirt,kan los zijn,kan los vallen,5.175572519083969,False,12,13
+p3174,property,ep,3174,donut,,donut,donut,a donut,can be covered in sprinkles,een donut,kan worden bedekt met sprinkles,kan worden bedekt met hagelslag,5.175572519083969,False,9,
+p492,property,ep,492,balloon,,ballon,ballon,a balloon,is attached to a string,een ballon,is verbonden met een tekenreeks,is bevestigd aan een koord,5.175572519083969,False,4,
+p2491,property,ep,2491,wetsuit,,duikpak,duikpak,a wetsuit,is diving equipment,een duikpak,is duikuitrusting,kan deel zijn van een duikuitrusting,5.175572519083969,False,3,
+p2323,property,ep,2323,turkey,,kalkoen,kalkoen,a turkey,lives in coops,een kalkoen,woont in coops,woont in een hok,5.175572519083969,False,4,
+p1613,property,ep,1613,otter,,otter,otter,an otter,is found in water,een otter,is te vinden in water,is te vinden in het water,5.175572519083969,False,5,
+p3176,property,ep,3176,sword,,zwaard,zwaard,a sword,can have sharp blades,een zwaard,kan scherpe messen hebben,heeft scherpe randen,5.175572519083969,False,13,
+p2340,property,ep,2340,dandelion,,paardenbloem,paardenbloem,a dandelion,is picked,een paardenbloem,wordt gekozen,wordt geplukt,5.175572519083969,False,10,
+p1894,property,ep,1894,leg,,been,been,a leg,is a limb,een been,is een lid,is een ledemaat,5.175572519083969,False,12,
+p1852,property,ep,1852,salmon,,zalm,zalm,a salmon,is found in freshwater,zalm,is te vinden in zoetwater,is te vinden in zoet water,5.175572519083969,False,9,
+p2516,property,ep,2516,mirror,,spiegel,spiegel,a mirror,has a flat surface,een spiegel,heeft een vlakke oppervlakte,heeft een vlak oppervlakte,5.175572519083969,False,15,
+p2084,property,ep,2084,donut,,donut,donut,a donut,is involved in special occasions,een donut,is betrokken bij speciale gelegenheden,wordt gegeten bij speciale gelegenheden,5.175572519083969,False,14,15
+p2795,property,ep,2795,porcupine,,stekelvarken,stekelvarken,a porcupine,has sharp blades,een stekelvarken,heeft scherpe messen,heeft scherpe stekels,5.175572519083969,False,3,4
+p640,property,ep,640,suit,,pak,pak,a suit,has a jacket,een pak,heeft een jack,heeft een jasje,5.175572519083969,False,1,
+p2146,property,ep,2146,clamp,,klem,klem,a clamp,is used in workshops,een klem,wordt in workshops gebruikt,wordt in werkplaatsen gebruikt,5.175572519083969,False,1,2
+p1370,property,ep,1370,yoghurt,,yoghurt,yoghurt,yoghurt,has lactose,yoghurt,heeft lactose,bevat lactose,5.175572519083969,False,13,14
+p2354,property,ep,2354,scarf,,sjaal,sjaal,a scarf,is put on snowmen,een sjaal,wordt op sneeuwpoppen gezet,wordt bij sneeuwpoppen omgedaan,5.175572519083969,False,5,
+p2830,property,ep,2830,cabbage,,kool,kool,cabbage,is perishable,kool,is bederfelijk,Kool is beperkt houdbaar.,5.175572519083969,False,5,
+p902,property,ep,902,sunflower,,zonnebloem,zonnebloem,a sunflower,has a brown center,een zonnebloem,heeft een bruin centrum,heeft een bruin hart,5.175572519083969,False,14,
+p2351,property,ep,2351,clamp,,klem,klem,a clamp,can crush things,een klem,kan dingen verpletteren,kan dingen vastklemmen,5.175572519083969,False,12,
+p3382,property,ep,3382,platypus,,platypus,vogelbekdier,a platypus,is a monotreme,een vogelbekdier,is een monotrem,is een snaveldier,5.175572519083969,True,11,12
+p429,property,ep,429,eye,,oog,oog,an eye,has a screla,een oog,heeft een sclera,heeft oogwit,5.175572519083969,False,8,
+p2100,property,ep,2100,boomerang,,boomerang,boemerang,a boomerang,travels in an arc,een boemerang,reist in een boog,beschrijft een boog,5.175572519083969,True,5,
+p1016,property,ep,1016,bayonet,,bajonet,bajonet,a bayonet,is for hand to hand combat,een bajonet,is voor hand-tot-handgevecht,wordt gebruikt in een man-tot-mangevecht,5.175572519083969,False,16,
+p2090,property,ep,2090,ear,,oor,oor,an ear,contains tubes,een oor,bevat buizen,heeft gangen,5.175572519083969,False,11,12
+p2923,property,ep,2923,pear,,peer,peer,pear,can produce cider,een peer,kan cider produceren,kan gebruikt worden voor cider,5.175572519083969,False,6,
+p2679,property,ep,2679,caterpillar,,rups,rups,a caterpillar,goes through metamorphosis,een rups,gaat door metamorfose,gaat door een metamorfose,5.175572519083969,False,15,
+p2308,property,ep,2308,raccoon,,wasbeer,wasbeer,a raccoon,has dark ringed eyes,een wasbeer,heeft donkere omringde ogen,heeft donker omringde ogen,5.175572519083969,False,16,
+p2120,property,ep,2120,bench,,Bank,Bank,a bench,can be without a back,een bank,kan zonder rug zijn,hoeft geen rugleuning te hebben,5.175572519083969,False,9,
+p389,property,ep,389,dresser,,dressoir,dressoir,a dresser,can be cumbersome to move around,een dressoir,kan omslachtig zijn om je te verplaatsen,kan omslachtig zijn om te verplaatsen,5.175572519083969,False,13,
+p2131,property,ep,2131,trouser,,broek,broek,a trouser,can be flared,een broek,kan worden geflareld,kan flared zijn,5.175572519083969,False,16,1
+p1191,property,ep,1191,jelly,,jelly,gelei,jelly,is made with jelly mix,gelei,wordt gemaakt met jellymix,wordt gemaakt met geleimix,5.175572519083969,True,8,9
+p1821,property,ep,1821,mango,,mango,mango,mango,can have red skin,een mango,kan rode huid hebben,kan een rode schil hebben,5.175572519083969,False,10,11
+p3513,property,ep,3513,parka,,parka,parka,a parka,is a type of jacket,een parka,is een soort jack.,is een soort jas,5.175572519083969,False,9,
+p1924,property,ep,1924,throne,,troon,troon,a throne,is ornamental,een troon,is ornamentaal,is voor de sier,5.175572519083969,False,11,
+p3540,property,ep,3540,lime,,limoen,limoen,lime,is zesty,een limoen,is pittig,is scherp,5.175572519083969,False,14,
+p2176,property,ep,2176,bookcase,,boekenkast,boekenkast,a bookcase,can be used to hide a secret passageway,een boekenkast,kan worden gebruikt om een geheim doorgang te verbergen,kan worden gebruikt om een geheime doorgang te verbergen,5.175572519083969,False,7,8
+p562,property,ep,562,toaster,,broodrooster,broodrooster,a toaster,has two or more slots,een broodrooster,heeft twee of meer slots,heeft twee of meer sleuven,5.175572519083969,False,11,
+p2660,property,ep,2660,pony,,pony,pony,a pony,has a thick mane,een pony,heeft een dikke manen,heeft dikke manen,5.175572519083969,False,1,
+p1179,property,ep,1179,moped,,bromfiets,bromfiets,a moped,is low-powered,een bromfiets,is laagvermogen,heeft een laag vermogen,5.175572519083969,False,1,
+p2022,property,ep,2022,bucket,,emmer,emmer,a bucket,holds liquid,een emmer,houdt vloeistof,bevat vloeistof,5.175572519083969,False,2,3
+p387,property,ep,387,ice_cream,,ijsje,ijsje,ice cream,is had in summer,een ijsje,heb in de zomer,eet men in de zomer,5.175572519083969,False,1,2
+p3410,property,ep,3410,nose,,neus,neus,a nose,is noticeable,een neus,is merkbaar,valt op,5.175572519083969,False,8,9
+p664,property,ep,664,dress,,jurk,jurk,a dress,is feminine,een jurk,is vrouwelijk,heeft een vrouwelijke uitstraling,5.175572519083969,False,10,
+p2489,property,ep,2489,chicken,,kip,kip,a chicken,can carry salmonella,een kip,kan salmonella dragen,kan salmonella bij zich dragen,5.175572519083969,False,16,1
+p1570,property,ep,1570,soup,,soep,soep,a soup,can be sold in cartons,soep,kan in kartons verkocht worden,kan in pakken verkocht worden,5.175572519083969,False,5,
+p3538,property,ep,3538,veil,,sluier,sluier,a veil,is used to conceal,een sluier,wordt gebruikt om te verbergen,wordt gebruikt om je gezicht mee te verbergen,5.175572519083969,False,3,
+p2032,property,ep,2032,dove,,duif,duif,a dove,is set free at weddings,een duif,is gratis ingesteld bij bruiloften,wordt vrijgelaten tijdens een bruiloft,5.175572519083969,False,7,
+p1379,property,ep,1379,chandelier,,kroonluchter,kroonluchter,a chandelier,can tinkle,een kroonluchter,kan tinkelen,kan schitteren,5.175572519083969,False,1,
+p3395,property,ep,3395,plum,,pruim,pruim,plum,has a center,een pruim,heeft een centrum,heeft een pit,5.175572519083969,False,16,
+p140,property,ep,140,centipede,,duizendpoot,duizendpoot,a centipede,has a hundred legs,een duizendpoot,heeft honderd benen,heeft honderd poten,5.175572519083969,False,13,
+p1349,property,ep,1349,porcupine,,stekelvarken,stekelvarken,a porcupine,lives in jungles,een stekelvarken,woont in jungles,woont in de jungle,5.175572519083969,False,12,
+p2172,property,ep,2172,beer,,bier,bier,beer,can be served from a tap,bier,kan van een kraan worden geserveerd,kan getapt worden,5.175572519083969,False,8,
+p1154,property,ep,1154,chisel,,beitel,beitel,a chisel,can chip,een beitel,kan chip,kan bikken,5.175572519083969,False,10,
+p1219,property,ep,1219,skunk,,skunk,stinkdier,a skunk,can spray harmful scent,een stinkdier,kan schadelijke geur spuiten,kan een schadelijke geur spuiten,5.175572519083969,True,13,14
+p2059,property,ep,2059,submarine,,onderzeeboot,onderzeeboot,a submarine,can be loud,een onderzeeboot,kan luid zijn,kan veel lawaai maken,5.175572519083969,False,8,
+p1737,property,ep,1737,rice,,rijst,rijst,rice,is grown in paddy fields,rijst,wordt in rijstvelden verbouwd,wordt op rijstvelden verbouwd,5.175572519083969,False,9,
+p1718,property,ep,1718,harpsichord,,clavecimbel,klavecimbel,a harpsichord,has a keyboard,een klavecimbel,heeft een toetsenbord,heeft toetsen,5.175572519083969,True,6,
+p1915,property,ep,1915,daisy,,madeliefje,madeliefje,a daisy,has a yellow center,een madeliefje,heeft een geel centrum,heeft een geel hart,5.175572519083969,False,13,
+p3016,property,ep,3016,hose,,slang,tuinslang,a hose,can be used for watering the plants,een tuinslang,kan worden gebruikt voor het water geven van de planten,kan gebruikt worden om de planten water te geven,5.175572519083969,True,3,4
+p1473,property,ep,1473,whiskey,,whisky,whisky,whiskey,is mixed with other drinks,whisky,is gemengd met andere dranken,kan gemengd worden met andere dranken,5.175572519083969,False,14,
+p1326,property,ep,1326,bean,,boon,boon,a bean,is a big seed,een boon,is een grote zaad,is een groot zaadje,5.175572519083969,False,13,
+p2356,property,ep,2356,coach,,koets,koets,a coach,is public transport,een koets,is openbaar vervoer,is een vorm van openbaar vervoer,5.175572519083969,False,6,
+p371,property,ep,371,trumpet,,trompet,trompet,a trumpet,can have a bell,een trompet,kan een bel hebben,heeft een klankbeker,5.175572519083969,False,10,11
+p3278,property,ep,3278,screwdriver,,schroevendraaier,schroevendraaier,a screwdriver,has a shaped end,een schroevendraaier,heeft een gevormde uiteinde,heeft een gevormd uiteinde,5.175572519083969,False,10,
+p661,property,ep,661,dog,,hond,hond,a dog,can fetch ball,een hond,kan bal halen,kan een bal halen,5.175572519083969,False,13,
+p499,property,ep,499,butter,,boter,boter,butter,can be used with toast,boter,kan met toast worden gebruikt,kan met toast worden gegeten,5.175572519083969,False,3,
+p1157,property,ep,1157,ambulance,,ambulance,ambulance,an ambulance,can be bright,een ambulance,kan helder zijn,kan felgekleurd zijn,5.175572519083969,False,6,
+p587,property,ep,587,grape,,druif,druif,grape,can make raisins,een druif,kan rozijnen maken,kan worden gedroogd tot een rozijn,5.175572519083969,False,12,
+p2813,property,ep,2813,train,,trein,trein,a train,runs on tracks,een trein,loopt op sporen,een trein rijdt op het spoor,5.175572519083969,False,15,
+p3317,property,ep,3317,clock,,klok,klok,a clock,has two hands,een klok,heeft twee handen,heeft twee wijzers,5.175572519083969,False,4,
+p3241,property,ep,3241,soup,,soep,soep,a soup,can be stored in cans or tins,soep,kan in blikken of blikken worden opgeslagen,kan in blik worden opgeslagen,5.175572519083969,False,10,
+p1367,property,ep,1367,train,,trein,trein,a train,has stations,een trein,heeft stations,komt aan op stations,5.175572519083969,False,15,16
+p1023,property,ep,1023,celery,,selderij,selderij,celery,is part of low diet food,selderij,maakt deel uit van voedsel met een laag dieet,is caloriearm dieetvoedsel,5.175572519083969,False,12,
+p2455,property,ep,2455,hawk,,havik,havik,a hawk,can be found in mountains,een havik,kan in bergen gevonden worden,kan in de bergen gevonden worden,5.175572519083969,False,10,
+p124,property,ep,124,chestnut,,kastanje,kastanje,a chestnut tree,has a green case,een kastanje,heeft een groene case,heeft een groene bast,5.175572519083969,False,2,
+p86,property,ep,86,helicopter,,helikopter,helikopter,a helicopter,has rotating blades,een helikopter,heeft roterende messen,heeft roterende bladen,5.175572519083969,False,2,3
+p1766,property,ep,1766,cap,,pet,pet,a cap,is part of casual wear,een pet,maakt deel uit van casual wear,maakt deel uit van vrijetijdskleding,5.175572519083969,False,16,
+p2315,property,ep,2315,cradle,,wieg,wieg,a cradle,is for toddlers,een wieg,is voor peuters,is voor babies,5.175572519083969,False,11,
+p3456,property,ep,3456,chocolate,,chocolade,chocolade,chocolate,is a flavor of milk,chocolade,is een smaak van melk,kan een smaak voor melk zijn,5.175572519083969,False,16,
+p3501,property,ep,3501,toe,,teen,teen,a toe,is on the foot,een teen,is op de voet,zit aan de voet,5.175572519083969,False,14,
+p3405,property,ep,3405,guitar,,gitaar,gitaar,a guitar,can be bass,een gitaar,kan bas zijn,kan een bas zijn,5.175572519083969,False,6,
+p2400,property,ep,2400,scorpion,,schorpioen,schorpioen,a scorpion,has a curly tail,een schorpioen,heeft een krullende staart,heeft een gekrulde staart,5.175572519083969,False,15,
+p468,property,ep,468,washing_machine,,wasmachine,wasmachine,a washing machine,is shaped like a box,een wasmachine,is gevormd als een doos,ziet eruit als een doos,5.175572519083969,False,1,
+p1195,property,ep,1195,moose,,eland,eland,a moose,is a large deer,een eland,is een grote hert,is een groot hert,5.175572519083969,False,7,
+p2586,property,ep,2586,helmet,,helm,helm,a helmet,is fastened at the front,een helm,is aan de voorkant bevestigd,wordt aan de voorkant vastgemaakt,5.175572519083969,False,14,15
+p718,property,ep,718,donut,,donut,donut,a donut,is consumed with tea,een donut,wordt met thee verbruikt,wordt genuttigd met thee,5.175572519083969,False,5,6
+p295,property,ep,295,plate,,bord,bord,a plate,is displayed on walls,een bord,wordt op muren weergegeven,kan aan de muur gehangen worden,5.175572519083969,False,2,
+p368,property,ep,368,jar,,pot,pot,a jar,can store sauce,een pot,kan saus opslaan,kan saus bevatten,5.175572519083969,False,2,
+p1129,property,ep,1129,peacock,,pauwen,pauw,a peacock,can be found in large estates,een pauw,kan worden gevonden in grote landgoederen,kan worden gevonden op grote landgoederen,5.175572519083969,True,6,7
+p1568,property,ep,1568,gong,,gong,gong,a gong,has a ringing sound,een gong,heeft een klingelend geluid,maakt een klingelend geluid,5.175572519083969,False,2,
+p2149,property,ep,2149,bookcase,,boekenkast,boekenkast,a bookcase,can have papers on it,een boekenkast,kan er papieren op staan,kan er papier op hebben liggen,5.175572519083969,False,7,
+p648,property,ep,648,sweet_potato,,zoete aardappel,zoete aardappel,sweet potato,is a yam,een zoete aardappel,is een yam,is een knolgewas,5.175572519083969,False,6,
+p1377,property,ep,1377,jar,,pot,pot,a jar,can store jam,een pot,kan jam opslaan,kan jam bevatten,5.175572519083969,False,12,
+p724,property,ep,724,wine,,wijn,wijn,wine,is dry,wijn,is droog,kan droog zijn,5.175572519083969,False,11,
+p467,property,ep,467,coffee_maker,,koffiezetapparaat,koffiezetapparaat,a coffee maker,has buttons for options,een koffiezetapparaat,heeft knoppen voor opties,heeft knoppen voor verschillende opties,5.175572519083969,False,8,
+p2377,property,ep,2377,shotgun,,jachtgeweer,jachtgeweer,a shotgun,can hurt people,een jachtgeweer,kan mensen kwetsen,kan mensen verwonden,5.175572519083969,False,1,
+p2469,property,ep,2469,jelly,,jelly,gelei,jelly,is solidified,gelei,is verhard,is ingedikt,5.175572519083969,True,8,
+p3403,property,ep,3403,boat,,boot,boot,a boat,has a dagger board,een boot,heeft een dolkboard,heeft een zwaard,5.175572519083969,False,4,5
+p2989,property,ep,2989,falcon,,valk,valk,a falcon,is kept in falconries,een valk,wordt in valkerijen gehouden,wordt in een valkerij gehouden,5.175572519083969,False,9,10
+p1611,property,ep,1611,heart,,hart,hart,a heart,has a pulse,een hart,heeft een pols,heeft een hartslag,5.175572519083969,False,9,
+p1054,property,ep,1054,organ,,orgaan,orgel,an organ,is found in a cathedral,een orgel,wordt in een kathedraal gevonden,is te vinden in een kathedraal,5.175572519083969,True,10,
+p1927,property,ep,1927,boat,,boot,boot,a boat,can be operated by pirates,een boot,kan door piraten worden bedreven,kan door piraten worden bestuurd,5.175572519083969,False,15,
+p1398,property,ep,1398,chopping_board,,snijplank,snijplank,a chopping board,has a tough surface,een snijplank,heeft een harde oppervlakte,heeft een hard opppervlakte,5.175572519083969,False,3,
+p1045,property,ep,1045,rabbit,,konijn,konijn,a rabbit,thumps its feat,een konijn,slaat zijn prestatie,stampt met zijn poten,5.175572519083969,False,7,
+p3062,property,ep,3062,grasshopper,,sprinkhaan,sprinkhaan,a grasshopper,can rub its wings,een sprinkhaan,kan zijn vleugels wrijven,kan zijn vleugels tegen elkaar wrijven,5.175572519083969,False,16,
+p1522,property,ep,1522,kettle,,waterkoker,waterkoker,a kettle,has a spout,een waterkoker,heeft een uitloop,heeft een tuit,5.175572519083969,False,2,
+p321,property,ep,321,parsley,,peterselie,peterselie,parsley,can have flat or curved leaves,peterselie,kan platte of gebogen bladeren hebben,kan platte of gekrulde bladeren hebben,5.175572519083969,False,15,
+p1799,property,ep,1799,otter,,otter,otter,an otter,can work in teams,een otter,kan in teams werken,kan samenwerken,5.175572519083969,False,5,
+p2715,property,ep,2715,television,,televisie,televisie,a television,reports news,een televisie,meldt nieuws,meldt het nieuws,5.175572519083969,False,4,
+p2480,property,ep,2480,centipede,,duizendpoot,duizendpoot,a centipede,is nocturnal,een duizendpoot,is nachtactief,is 's nachts actief,5.175572519083969,False,4,
+p600,property,ep,600,milk,,melk,melk,milk,can make butter,melk,kan boter maken,kan tot boter gemaakt worden,5.175572519083969,False,14,
+p3430,property,ep,3430,chicken,,kip,kip,a chicken,can scratch,een kip,kan krabben,kan scharrelen,5.175572519083969,False,7,
+p2219,property,ep,2219,sheep,,schaap,schaap,a sheep,gives birth to lambs,een schaap,geboorte aan lammeren,baart lammeren,5.175572519083969,False,5,
+p3493,property,ep,3493,dog,,hond,hond,a dog,can be taken on walks,een hond,kan op wandelingen worden genomen,kan meegenomen worden op een wandeling,5.175572519083969,False,7,
+p2697,property,ep,2697,microwave,,magnetron,magnetron,a microwave,cannot have metal placed in it,een magnetron,kan geen metaal in geplaatst worden,mag geen metaal bevatten.,5.175572519083969,False,4,
+p3224,property,ep,3224,oil_tanker,,olietanker,olietanker,an oil tanker,has a funnel,een olietanker,heeft een trechter,heeft een schoorsteen,5.175572519083969,False,5,
+p1226,property,cp,1226,ladle,,lepel,lepel,a ladle,can pick up food,een lepel,kan voedsel oppakken,,17.209876543209877,False,3,
+p2889,property,cp,2889,yoghurt,,yoghurt,yoghurt,yoghurt,contains bacteria,yoghurt,bevat bacteriën,,17.209876543209877,False,6,
+p2809,property,cp,2809,grasshopper,,sprinkhaan,sprinkhaan,a grasshopper,is hard to see,een sprinkhaan,is moeilijk te zien,,17.209876543209877,False,6,
+p192,property,cp,192,yoyo,,yoyo,jojo,a yoyo,goes up and down,een jojo,gaat omhoog en omlaag,,17.209876543209877,True,15,
+p1946,property,cp,1946,stool,,kruk,kruk,a stool,is used to reach something at a height,een kruk,wordt gebruikt om iets op hoogte te bereiken,,17.209876543209877,False,2,3
+p2488,property,cp,2488,pig,,varken,varken,a pig,is eaten as bacon,een varken,wordt als spek gegeten,,17.209876543209877,False,12,13
+p2566,property,cp,2566,spatula,,spatel,spatel,a spatula,is used in chemistry,een spatel,wordt in de scheikunde gebruikt,,17.209876543209877,False,1,
+p3104,property,cp,3104,leg,,been,been,a leg,is connected to the hip,een been,is verbonden met de heup,,17.209876543209877,False,1,
+p862,property,cp,862,foot,,voet,voet,a foot,can be a unit of measurement,een voet,kan een meeteenheid zijn,,17.209876543209877,False,11,
+p889,property,cp,889,nose,,neus,neus,a nose,can sneeze,een neus,kan niezen,,17.209876543209877,False,7,
+p797,property,cp,797,turtle,,schildpad,schildpad,a turtle,lays eggs on beach,een schildpad,legt eieren op het strand,,17.209876543209877,False,14,
+p50,property,cp,50,spatula,,spatel,spatel,a spatula,can be used to flip food,een spatel,kan worden gebruikt om voedsel om te draaien,,17.209876543209877,False,9,
+p359,property,cp,359,horse,,paard,paard,a horse,resembles a horse,een paard,lijkt op een paard,,17.209876543209877,False,3,4
+p1484,property,cp,1484,typewriter,,typewriter,typemachine,a typewriter,uses ink,een typemachine,gebruikt inkt,,17.209876543209877,True,13,
+p1220,property,cp,1220,throne,,troon,troon,a throne,is used in coronations,een troon,wordt gebruikt bij kroningen,,17.209876543209877,False,13,14
+p925,property,cp,925,football,,voetbal,voetbal,a football,is made of animal hide,een voetbal,is gemaakt van dierenhuid,,17.209876543209877,False,10,
+p2757,property,cp,2757,tractor,,tractor,tractor,a tractor,has multiple parts,een tractor,heeft meerdere delen,,17.209876543209877,False,4,
+p1094,property,cp,1094,dinghy,,rubberboot,rubberboot,a dinghy,is a lifeboat,een rubberboot,is een reddingsboot,,17.209876543209877,False,7,
+p2033,property,cp,2033,gong,,gong,gong,a gong,can be made of bronze,een gong,kan van brons gemaakt worden,,17.209876543209877,False,9,
+p639,property,cp,639,slug,,naaktslak,naaktslak,a slug,leaves a trail,een naaktslak,laat een spoor achter,,17.209876543209877,False,13,14
+p996,property,cp,996,penguin,,pinguïn,pinguïn,a penguin,is hunted by sealions,een pinguïn,wordt door zeeleeuwen gejaagd,,17.209876543209877,False,9,
+p3381,property,cp,3381,yoghurt,,yoghurt,yoghurt,yoghurt,is made of fermented milk,yoghurt,is gemaakt van gefermenteerde melk,,17.209876543209877,False,7,
+p928,property,cp,928,bat,,vleermuis,vleermuis,a bat,is blind,een vleermuis,is blind,,17.209876543209877,False,3,
+p131,property,cp,131,eagle,,arend,arend,an eagle,is a bird,een arend,is een vogel,,17.209876543209877,False,12,
+p60,property,cp,60,chicken,,kip,kip,a chicken,is bred with roosters,een kip,is gekruist met hanen,,17.209876543209877,False,6,7
+p2132,property,cp,2132,mussel,,mossel,mossel,a mussel,has a soft body,een mossel,heeft een zacht lichaam,,17.209876543209877,False,1,2
+p1033,property,cp,1033,boat,,boot,boot,a boat,has a rudder,een boot,heeft een roer,,17.209876543209877,False,6,
+p542,property,cp,542,suit,,pak,pak,a suit,can contain a waistcoat,een pak,kan een vest bevatten,,17.209876543209877,False,15,
+p746,property,cp,746,leg,,been,been,a leg,can kick,een been,kan trappen,,17.209876543209877,False,10,
+p1392,property,cp,1392,van,,van,busje,a van,can pollute the environment,een busje,kan het milieu vervuilen,,17.209876543209877,True,1,2
+p1717,property,cp,1717,donut,,donut,donut,a donut,is made using butter,een donut,wordt gemaakt met boter,,17.209876543209877,False,12,
+p2546,property,cp,2546,trout,,forel,forel,a trout,is slimy,een forel,is slijmerig,,17.209876543209877,False,15,
+p3231,property,cp,3231,jar,,pot,pot,a jar,can hold or contain liquid,een pot,kan vloeistof vasthouden of bevatten,,17.209876543209877,False,15,16
+p877,property,cp,877,armor,,pantser,pantser,an armor,was used in medieval warfare,een pantser,werd gebruikt in de middeleeuwse oorlogsvoering,,17.209876543209877,False,15,
+p3376,property,cp,3376,foot,,voet,voet,a foot,is used to jump,een voet,wordt gebruikt om te springen,,17.209876543209877,False,2,
+p466,property,cp,466,plate,,bord,bord,a plate,can be found on cupboards,een bord,kan op kasten worden gevonden,,17.209876543209877,False,10,
+p819,property,cp,819,carrot,,wortel,wortel,carrot,can improve eyesight,een wortel,kan het gezichtsvermogen verbeteren,,17.209876543209877,False,4,
+p21,property,cp,21,toe,,teen,teen,a toe,is involved in movement,een teen,is betrokken bij beweging,,17.209876543209877,False,4,5
+p1022,property,cp,1022,turnip,,raap,raap,turnip,has a stem,een raap,heeft een stam,,17.209876543209877,False,6,
+p2194,property,cp,2194,milk,,melk,melk,milk,comes from cows,melk,komt van koeien,,17.209876543209877,False,1,
+p1955,property,cp,1955,platypus,,platypus,vogelbekdier,a platypus,can dig,een vogelbekdier,kan graven,,17.209876543209877,True,11,
+p1309,property,cp,1309,sandwich,,broodje,broodje,a sandwich,can be readymade,een broodje,kan kant-en-klaar zijn,,17.209876543209877,False,8,
+p514,property,cp,514,pelican,,pelikaan,pelikaan,a pelican,can eat smaller birds,een pelikaan,kan kleinere vogels eten,,17.209876543209877,False,4,
+p2584,property,cp,2584,cow,,koe,koe,a cow,can be milked by a machine,een koe,kan door een machine gemolken worden,,17.209876543209877,False,12,
+p2379,property,cp,2379,caterpillar,,rups,rups,a caterpillar,is a larva,een rups,is een larve,,17.209876543209877,False,10,
+p1762,property,cp,1762,tractor,,tractor,tractor,a tractor,is used to pull ploughs,een tractor,wordt gebruikt om ploegen te trekken,,17.209876543209877,False,7,
+p342,property,cp,342,parka,,parka,parka,a parka,is a type of coat,een parka,is een soort jas,,17.209876543209877,False,2,
+p2050,property,cp,2050,table,,tafel,tafel,a table,can be covered in cloth,een tafel,kan met stof bedekt zijn,,17.209876543209877,False,11,
+p3033,property,cp,3033,heart,,hart,hart,a heart,has two ventricles,een hart,heeft twee ventrikels,,17.209876543209877,False,15,
+p2854,property,cp,2854,rabbit,,konijn,konijn,a rabbit,has a fluffy tail,een konijn,heeft een pluizige staart,,17.209876543209877,False,16,
+p2283,property,cp,2283,pony,,pony,pony,a pony,can trot,een pony,kan draven,,17.209876543209877,False,7,
+p3110,property,cp,3110,crowbar,,breekijzer,breekijzer,a crowbar,has a prong,een breekijzer,heeft een tand,,17.209876543209877,False,1,
+p1059,property,cp,1059,donut,,donut,donut,a donut,is ring shaped,een donut,is ringvormig,,17.209876543209877,False,9,
+p1709,property,cp,1709,lemonade,,limonade,limonade,lemonade,can be bad for the teeth,limonade,kan slecht zijn voor de tanden,,17.209876543209877,False,10,11
+p1699,property,cp,1699,bee,,bij,bij,a bee,has black and yellow stripes,een bij,heeft zwarte en gele strepen,,17.209876543209877,False,10,
+p203,property,cp,203,mitten,,wanten,want,a mitten,is worn on hands,een want,wordt aan de handen gedragen,,17.209876543209877,True,16,
+p1622,property,cp,1622,coffee,,koffie,koffie,coffee,has a strong flavor,koffie,heeft een sterke smaak,,17.209876543209877,False,10,
+p3233,property,cp,3233,lizard,,hagedis,hagedis,a lizard,has a smooth texture,een hagedis,heeft een gladde textuur,,17.209876543209877,False,5,
+p2875,property,cp,2875,bin,,bak,bak,a bin,can be used for recycling materials,een bak,kan worden gebruikt voor het recyclen van materialen,,17.209876543209877,False,8,9
+p336,property,cp,336,corn,,maïs,maïs,corn,is a crop,maïs,is een gewas,,17.209876543209877,False,3,
+p2690,property,cp,2690,bow,,boog,boog,a bow,can contain leather,een boog,kan leer bevatten,,17.209876543209877,False,2,
+p1475,property,cp,1475,chair,,stoel,stoel,a chair,can contain cloth material,een stoel,kan stofmateriaal bevatten,,17.209876543209877,False,7,
+p2684,property,cp,2684,french_horn,,hoorn,hoorn,a french horn,requires lung power,een hoorn,vereist longkracht,,17.209876543209877,False,2,
+p2974,property,cp,2974,caterpillar,,rups,rups,a caterpillar,turns into a butterfly,een rups,verandert in een vlinder,,17.209876543209877,False,9,10
+p1356,property,cp,1356,harpsichord,,clavecimbel,klavecimbel,a harpsichord,is an old version of a piano,een klavecimbel,is een oude versie van een piano,,17.209876543209877,True,6,7
+p1550,property,cp,1550,mitten,,wanten,want,a mitten,is a glove,een want,is een handschoen,,17.209876543209877,True,16,
+p2492,property,cp,2492,squirrel,,eekhoorn,eekhoorn,a squirrel,collects nuts,een eekhoorn,verzamelt noten,,17.209876543209877,False,14,
+p1457,property,cp,1457,eye,,oog,oog,an eye,has cone cells,een oog,heeft kegeltjes,,17.209876543209877,False,2,
+p2167,property,cp,2167,cookie,,koekje,koekje,a cookie,can be served with ice cream,een koekje,kan geserveerd worden met ijs,,17.209876543209877,False,16,
+p1459,property,cp,1459,speedboat,,snelboot,snelboot,a speedboat,is used for watersports,een snelboot,wordt gebruikt voor watersport,,17.209876543209877,False,6,
+p1071,property,cp,1071,gown,,jurk,jurk,a gown,is worn at hospitals,een jurk,wordt in ziekenhuizen gedragen,,17.209876543209877,False,6,
+p3083,property,cp,3083,nut,,noot,noot,a nut,is a seed,een noot,is een zaad,,17.209876543209877,False,6,
+p914,property,cp,914,lorry,,vrachtwagen,vrachtwagen,a lorry,is used for deliveries,een vrachtwagen,wordt gebruikt voor leveringen,,17.209876543209877,False,12,
+p1884,property,cp,1884,eye,,oog,oog,an eye,has a cornea,een oog,heeft een hoornvlies,,17.209876543209877,False,1,
+p3113,property,cp,3113,nose,,neus,neus,a nose,is between the mouth and eyes,een neus,is tussen de mond en de ogen,,17.209876543209877,False,5,
+p2747,property,cp,2747,raspberry,,framboos,framboos,raspberry,can be used in desserts,een framboos,kan in desserts worden gebruikt,,17.209876543209877,False,5,
+p1540,property,cp,1540,strawberry,,aardbei,aardbei,strawberry,is used to make jam,een aardbei,wordt gebruikt om jam te maken,,17.209876543209877,False,12,13
+p2086,property,cp,2086,lemon,,citroen,citroen,lemon,can be grown,een citroen,kan worden geteeld,,17.209876543209877,False,4,5
+p3356,property,cp,3356,tongue,,tongue,tong,a tongue,is used during kissing,een tong,wordt gebruikt tijdens het kussen,,17.209876543209877,True,5,
+p1223,property,cp,1223,heart,,hart,hart,a heart,is made of fibres,een hart,is gemaakt van vezels,,17.209876543209877,False,3,
+p1323,property,cp,1323,walrus,,zeehond,zeehond,a walrus,has flippers,een zeehond,heeft flippers,,17.209876543209877,False,9,10
+p3413,property,cp,3413,ice_cream,,ijsje,ijsje,ice cream,is served in a bowl,een ijsje,wordt in een kom geserveerd,,17.209876543209877,False,15,
+p509,property,cp,509,ball,,bal,bal,a ball,can be used to play cricket,een bal,kan worden gebruikt om cricket te spelen,,17.209876543209877,False,14,
+p2192,property,cp,2192,ship,,schip,schip,a ship,can be made of steel,een schip,kan van staal worden gemaakt,,17.209876543209877,False,12,
+p3197,property,cp,3197,dog,,hond,hond,a dog,can guard,een hond,kan bewaken,,17.209876543209877,False,4,
+p837,property,cp,837,dandelion,,paardenbloem,paardenbloem,a dandelion,has fluffy seeds,een paardenbloem,heeft donzige zaden,,17.209876543209877,False,16,
+p2810,property,cp,2810,chocolate,,chocolade,chocolade,chocolate,can contain chocolate,chocolade,kan chocolade bevatten,,17.209876543209877,False,8,
+p2726,property,cp,2726,blender,,blender,blender,a blender,is modern,een blender,is modern,,17.209876543209877,False,15,
+p627,property,cp,627,garlic,,knoflook,knoflook,garlic,can be crushed,knoflook,kan worden verpletterd,,17.209876543209877,False,14,
+p1362,property,cp,1362,veil,,sluier,sluier,a veil,is made of sheer fabric,een sluier,is gemaakt van doorschijnende stof,,17.209876543209877,False,15,16
+p2760,property,cp,2760,hair,,haar,haar,hair,can be straight,haar,kan recht zijn,,17.209876543209877,False,16,
+p1058,property,cp,1058,leg,,been,been,a leg,can help balance the body,een been,kan helpen om het lichaam in balans te brengen,,17.209876543209877,False,4,
+p780,property,cp,780,rolling_pin,,deegroller,deegroller,a rolling pin,has handles at both ends,een deegroller,heeft handvatten aan beide uiteinden,,17.209876543209877,False,10,11
+p2350,property,cp,2350,bra,,bh,bh,a bra,can provide support,een bh,kan ondersteuning bieden,,17.209876543209877,False,16,
+p3273,property,cp,3273,salmon,,zalm,zalm,a salmon,swims upstream,een zalm,zwemt stroomopwaarts,,17.209876543209877,False,13,
+p561,property,cp,561,chandelier,,kroonluchter,kroonluchter,a chandelier,has gems,een kroonluchter,heeft edelstenen,,17.209876543209877,False,14,15
+p151,property,cp,151,flea,,vlo,vlo,a flea,has fur,een vlo,heeft vacht,,17.209876543209877,False,12,
+p1793,property,cp,1793,dishwasher,,vaatwasser,vaatwasser,a dishwasher,has a rotor,een vaatwasser,heeft een rotor,,17.209876543209877,False,5,
+p1962,property,cp,1962,basket,,mand,mand,a basket,can be made of straw,een mand,kan van stro gemaakt worden,,17.209876543209877,False,7,
+p3422,property,cp,3422,moped,,bromfiets,bromfiets,a moped,is a scooter,een bromfiets,is een scooter,,17.209876543209877,False,14,
+p1188,property,cp,1188,chipmunk,,sciurus,boomeekhoorn,a chipmunk,can make a squeaky noise,een boomeekhoorn,kan een piepend geluid maken,,17.209876543209877,True,3,
+p2734,property,cp,2734,ice_cream,,ijsje,ijsje,ice cream,is made of ice,een ijsje,is gemaakt van ijs,,17.209876543209877,False,11,
+p1889,property,cp,1889,colander,,zeef,zeef,a colander,is used to wash food,een zeef,wordt gebruikt om voedsel te wassen,,17.209876543209877,False,12,
+p2169,property,cp,2169,squid,,inktvis,inktvis,a squid,is chewy,inktvis,is taai,,17.209876543209877,False,4,
+p3065,property,cp,3065,lamp,,lamp,lamp,a lamp,can shine,een lamp,kan stralen,,17.209876543209877,False,11,
+p1731,property,cp,1731,swimsuit,,badpak,badpak,a swimsuit,is worn in  a pool,een badpak,wordt in een zwembad gedragen,,17.209876543209877,False,13,
+p473,property,cp,473,ashtray,,asbak,asbak,an ashtray,has a flat bottom,een asbak,heeft een vlakke bodem,,17.209876543209877,False,2,
+p1144,property,cp,1144,sledge,,slee,slee,a sledge,slides downhill,een slee,glijdt naar beneden,,17.209876543209877,False,9,
+p1480,property,cp,1480,hummingbird,,kolibrie,kolibrie,a hummingbird,has a thin beak,een kolibrie,heeft een dunne snavel,,17.209876543209877,False,5,
+p2953,property,cp,2953,refrigerator,,koelkast,koelkast,a refrigerator,has wires and cables,een koelkast,heeft draden en kabels,,17.209876543209877,False,8,
+p1764,property,cp,1764,budgie,,parkiet,parkiet,a budgie,can sing,een parkiet,kan zingen,,17.209876543209877,False,5,
+p3099,property,cp,3099,lamp,,lamp,lamp,a lamp,can be found on desks,een lamp,kan op bureaus worden gevonden,,17.209876543209877,False,10,
+p305,property,cp,305,gloves,,handschoenen,handschoen,gloves,is worn by goalkeepers,een handschoen,wordt door keepers gedragen,,17.209876543209877,True,11,12
+p3481,property,cp,3481,ambulance,,ambulance,ambulance,an ambulance,is essential,een ambulance,is essentieel,,17.209876543209877,False,15,
+p1695,property,cp,1695,carrot,,wortel,wortel,carrot,is eaten by rabbits,een wortel,wordt door konijnen gegeten,,17.209876543209877,False,8,
+p1656,property,cp,1656,coach,,koets,koets,a coach,has seatbelts,een koets,heeft veiligheidsgordels,,17.209876543209877,False,5,6
+p2855,property,cp,2855,stove,,fornuis,fornuis,a stove,is made of cast iron,een fornuis,is gemaakt van gietijzer,,17.209876543209877,False,13,
+p922,property,cp,922,llama,,lama,lama,a llama,produces wool,een lama,produceert wol,,17.209876543209877,False,8,
+p2971,property,cp,2971,dog,,hond,hond,a dog,is loyal,een hond,is loyaal,,17.209876543209877,False,3,
+p1606,property,cp,1606,spanner,,moersleutel,moersleutel,a spanner,is used by plumbers,een moersleutel,wordt door loodgieters gebruikt,,17.209876543209877,False,1,
+p3510,property,cp,3510,cod,,kabeljauw,kabeljauw,a cod,lives in cold water,een kabeljauw,leeft in koud water,,17.209876543209877,False,14,15
+p2717,property,cp,2717,toaster,,broodrooster,broodrooster,a toaster,is used for heating food,een broodrooster,wordt gebruikt om voedsel te verwarmen,,17.209876543209877,False,14,
+p2631,property,cp,2631,goldfish,,goudvis,goudvis,a goldfish,is domesticated,een goudvis,is gedomesticeerd,,17.209876543209877,False,6,
+p783,property,cp,783,satchel,,boekentas,boekentas,a satchel,can be used to carry around documents,een boekentas,kan worden gebruikt om documenten mee te nemen,,17.209876543209877,False,13,
+p1687,property,cp,1687,chisel,,beitel,beitel,a chisel,can be used to shape stones,een beitel,kan worden gebruikt om stenen te vormen,,17.209876543209877,False,8,9
+p796,property,cp,796,refrigerator,,koelkast,koelkast,a refrigerator,keeps food fresh,een koelkast,houdt voedsel vers,,17.209876543209877,False,13,
+p2526,property,cp,2526,brussels_sprout,,spruitjes,spruitje,a brussels sprout,is popular in winter,een spruitje,is populair in de winter,,17.209876543209877,True,4,
+p1391,property,cp,1391,falcon,,valk,valk,a falcon,can build nests,een valk,kan nesten bouwen,,17.209876543209877,False,16,
+p160,property,cp,160,mirror,,spiegel,spiegel,a mirror,lets you see behind,een spiegel,laat je achterom kijken,,17.209876543209877,False,1,
+p370,property,cp,370,guinea_pig,,cavia,cavia,a guinea pig,can be found in pet shops,een cavia,is te vinden in dierenwinkels,,17.209876543209877,False,12,
+p599,property,cp,599,armor,,pantser,pantser,an armor,is durable,een pantser,is duurzaam,,17.209876543209877,False,9,
+p3514,property,cp,3514,mussel,,mossel,mossel,a mussel,is a clam,een mossel,is een schelp,,17.209876543209877,False,14,
+p3085,property,cp,3085,jacket,,jas,jas,a jacket,can protect from rain,een jas,kan beschermen tegen regen,,17.209876543209877,False,5,6
+p2786,property,cp,2786,drum,,drum,drum,a drum,is part of a drum kit,een drum,maakt deel uit van een drumstel,,17.209876543209877,False,8,
+p1361,property,cp,1361,gloves,,handschoenen,handschoen,gloves,can be made of insulated material,een handschoen,kan van geïsoleerd materiaal worden gemaakt,,17.209876543209877,True,11,
+p376,property,cp,376,whiskey,,whisky,whisky,whiskey,is made of malt,whisky,is gemaakt van mout,,17.209876543209877,False,11,12
+p2482,property,cp,2482,spirit_level,,waterpas,waterpas,a spirit level,is used for levelling,een waterpas,wordt gebruikt voor nivelleren,,17.209876543209877,False,2,
+p799,property,cp,799,bread,,brood,brood,bread,can be wholegrain,brood,kan volkoren zijn,,17.209876543209877,False,11,
+p2893,property,cp,2893,lobster,,Lobster,kreeft,a lobster,is caught in lobster pots,kreeft,is gevangen in kreeftenvallen,,17.209876543209877,True,7,
+p331,property,cp,331,dragonfly,,libelle,libelle,a dragonfly,has four wings,een libelle,heeft vier vleugels,,17.209876543209877,False,1,
+p3425,property,cp,3425,hose,,slang,tuinslang,a hose,can get knotted,een tuinslang,kan geknoopt worden,,17.209876543209877,True,3,
+p2720,property,cp,2720,seahorse,,zeepaardje,zeepaardje,a seahorse,has a horn,een zeepaardje,heeft een hoorn,,17.209876543209877,False,7,8
+p324,property,cp,324,tambourine,,tamboerijn,tamboerijn,a tambourine,is a percussion instrument,een tamboerijn,is een slaginstrument,,17.209876543209877,False,4,
+p1269,property,cp,1269,snail,,slak,slak,a snail,has moist skin,een slak,heeft vochtige huid,,17.209876543209877,False,7,8
+p752,property,cp,752,goose,,gans,gans,a goose,has two legs,een gans,heeft twee benen,,17.209876543209877,False,13,
+p575,property,cp,575,parakeet,,Parkiet,Parkiet,a parakeet,has a neck,een parkiet,heeft een hals,,17.209876543209877,False,9,
+p1940,property,cp,1940,frisbee,,frisbee,frisbee,a frisbee,is liked by dogs,een frisbee,wordt door honden leuk gevonden,,17.209876543209877,False,14,
+p1125,property,cp,1125,kayak,,kajak,kajak,a kayak,is narrow in shape,een kajak,is smal van vorm,,17.209876543209877,False,2,3
+p1278,property,cp,1278,whale,,wal,walvis,a whale,is the largest animal,een walvis,is het grootste dier,,17.209876543209877,True,10,
+p168,property,cp,168,hair,,haar,haar,hair,is made of keratin,haar,is gemaakt van keratine,,17.209876543209877,False,16,1
+p477,property,cp,477,rat,,rat,rat,a rat,has a hairless tail,een rat,heeft een haarloze staart,,17.209876543209877,False,2,
+p2900,property,cp,2900,clam,,schelp,schelp,a clam,has hinges,een schelp,heeft scharnieren,,17.209876543209877,False,5,
+p162,property,cp,162,pansy,,vijgjesbloem,viooltje,a pansy,has petals,een viooltje,heeft bloemblaadjes,,17.209876543209877,True,8,
+p448,property,cp,448,basket,,mand,mand,a basket,can be woven,een mand,kan worden geweven,,17.209876543209877,False,3,
+p2364,property,cp,2364,ashtray,,asbak,asbak,an ashtray,is used by people who smoke,een asbak,wordt gebruikt door mensen die roken,,17.209876543209877,False,16,1
+p3190,property,cp,3190,spade,,schep,schep,a spade,is used to clear snow,een schep,wordt gebruikt om sneeuw te verwijderen,,17.209876543209877,False,11,
+p1449,property,cp,1449,clock,,klok,klok,a clock,measures time,een klok,meet tijd,,17.209876543209877,False,9,
+p2683,property,cp,2683,cage,,kooi,kooi,a cage,can house animals,een kooi,kan huisdieren huisvesten,,17.209876543209877,False,7,
+p1935,property,cp,1935,broom,,bezem,bezem,a broom,has a brush,een bezem,heeft een penseel,,17.209876543209877,False,3,4
+p764,property,cp,764,ambulance,,ambulance,ambulance,an ambulance,is an emergency vehicle,een ambulance,is een hulpvoertuig,,17.209876543209877,False,8,
+p349,property,cp,349,buffalo,,buffel,buffel,a buffalo,can be found on land,een buffel,kan op land worden gevonden,,17.209876543209877,False,13,
+p2142,property,cp,2142,cherry,,kers,kers,a cherry,grows in bunches,een kers,groeit in trossen,,17.209876543209877,False,15,

@@ -1,0 +1,106 @@
+{
+ "c290": {
+  "old": {
+   "correct": "no",
+   "errors": [
+    "Accuracy: Untranslated text"
+   ],
+   "comment": "",
+   "time": "2026-12-01T15:19:59"
+  },
+  "new": {
+   "correct": "yes",
+   "errors": [],
+   "comment": "",
+   "time": "2026-12-01T15:21:03"
+  }
+ },
+ "c325": {
+  "old": {
+   "correct": "yes",
+   "errors": [],
+   "comment": "",
+   "time": "2026-12-01T15:21:11"
+  }
+ },
+ "c197": {
+  "old": {
+   "correct": "yes",
+   "errors": [],
+   "comment": "",
+   "time": "2026-12-01T15:22:08"
+  }
+ },
+ "p157": {
+  "old": {
+   "correct": "yes",
+   "errors": [],
+   "comment": "",
+   "time": "2026-12-01T15:22:59"
+  },
+  "new": {
+   "correct": "yes",
+   "errors": [],
+   "comment": "",
+   "time": "2026-12-01T15:23:40"
+  },
+  "pairs": {
+   "has_property": [
+    "36595"
+   ],
+   "comment": "",
+   "time": "2026-12-01T15:24:30"
+  }
+ },
+ "p2326": {
+  "old": {
+   "correct": "yes",
+   "errors": [],
+   "comment": "Source error",
+   "time": "2026-12-01T15:25:25"
+  },
+  "new": {
+   "correct": "no",
+   "errors": [
+    "Style: Awkward"
+   ],
+   "comment": "",
+   "time": "2026-12-01T15:25:56"
+  },
+  "pairs": {
+   "has_property": [],
+   "comment": "",
+   "time": "2026-12-01T15:26:03"
+  }
+ },
+ "p1593": {
+  "old": {
+   "correct": "no",
+   "errors": [
+    "Style: Awkward"
+   ],
+   "comment": "",
+   "time": "2026-12-01T15:26:47"
+  },
+  "pairs": {
+   "has_property": [
+    "45117"
+   ],
+   "comment": "",
+   "time": "2026-12-01T15:27:02"
+  }
+ },
+ "p2943": {
+  "old": {
+   "correct": "yes",
+   "errors": [],
+   "comment": "source error",
+   "time": "2026-12-01T15:28:48"
+  },
+  "pairs": {
+   "has_property": [],
+   "comment": "",
+   "time": "2026-12-01T15:28:51"
+  }
+ }
+}
