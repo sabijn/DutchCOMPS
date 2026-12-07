@@ -171,34 +171,60 @@ def _spans_from_separate(tokenizer, prefix: str, stimulus: str, special: set[int
     return ids_p + ids_s, spans
 
 
-def _encode(tokenizer, prefix: str, stimulus: str, prepend_bos: bool) -> dict:
-    """Token ids of prefix + stimulus, the indices of real (non-special) tokens and of the
-    stimulus tokens, and which alignment method was used."""
-    text, boundary = prefix + stimulus, len(prefix)
-    special = set(getattr(tokenizer, "all_special_ids", []) or [])
-    if getattr(tokenizer, "is_fast", False):
-        (ids, spans), method = _spans_from_offsets(tokenizer, text), "offsets"
-    else:
-        found = _spans_from_decoding(tokenizer, text, special)
-        if found is not None:
-            (ids, spans), method = found, "decode"
-        else:
-            (ids, spans), method = _spans_from_separate(tokenizer, prefix, stimulus, special), "separate"
+def _rewrites_input(tokenizer) -> bool:
+    """True for (custom) tokenizers that override __call__, e.g. to segment or normalise the text
+    first (ParadigmFinder: "absorbeert" -> "absorb eert"). Their offsets and decoded text refer
+    to the rewritten string, not to ours, so they can't be used to find the property tokens."""
+    from transformers import PreTrainedTokenizerBase
 
-    bos = tokenizer.bos_token_id
+    return type(tokenizer).__call__ is not PreTrainedTokenizerBase.__call__
+
+
+def _locate_stimulus(text: str, boundary: int, ids, spans, prepend_bos: bool, bos) -> tuple[list, list[int], list[int]]:
+    """(ids, content token indices, stimulus token indices). Raises ValueError if the stimulus
+    tokens can't be separated cleanly from the prefix tokens."""
     if prepend_bos and bos is not None and (not ids or ids[0] != bos):
         ids, spans = [bos] + ids, [None] + spans
-
     content = [t for t, sp in enumerate(spans) if sp is not None]
     stim = [t for t in content if spans[t][1] > boundary]
     if not stim:
-        raise ValueError(f"No property tokens found in {text!r} ({method})")
+        raise ValueError(f"No property tokens found in {text!r}")
     s0 = spans[stim[0]][0]
     if s0 < boundary and text[s0:boundary].strip():
-        raise ValueError(f"Token straddles the concept/property boundary in {text!r} ({method})")
+        raise ValueError(f"Token straddles the concept/property boundary in {text!r}")
     if stim[0] == 0:
-        raise ValueError(f"No context token before the property in {text!r} ({method})")
-    return {"ids": ids, "content": content, "stim": stim, "alignment": method}
+        raise ValueError(f"No context token before the property in {text!r}")
+    return ids, content, stim
+
+
+def _encode(tokenizer, prefix: str, stimulus: str, prepend_bos: bool) -> dict:
+    """Token ids of prefix + stimulus, the indices of real (non-special) tokens and of the
+    stimulus tokens, and which alignment method was used.
+
+    Preferred: tokenize the full sentence and find the stimulus tokens via character offsets
+    (fast tokenizers) or incremental decoding (other tokenizers). If that isn't possible for the
+    tokenizer, or for this sentence a token straddles the concept/property boundary, the prefix
+    and stimulus are tokenized separately and concatenated ("separate", as minicons does)."""
+    text, boundary = prefix + stimulus, len(prefix)
+    special = set(getattr(tokenizer, "all_special_ids", []) or [])
+    bos = tokenizer.bos_token_id
+
+    found, method = None, None
+    if not _rewrites_input(tokenizer):
+        if getattr(tokenizer, "is_fast", False):
+            found, method = _spans_from_offsets(tokenizer, text), "offsets"
+        else:
+            found, method = _spans_from_decoding(tokenizer, text, special), "decode"
+    if found is not None:
+        try:
+            ids, content, stim = _locate_stimulus(text, boundary, *found, prepend_bos, bos)
+            return {"ids": ids, "content": content, "stim": stim, "alignment": method}
+        except ValueError:
+            pass  # fall back to separate tokenization for this sentence
+
+    found = _spans_from_separate(tokenizer, prefix, stimulus, special)
+    ids, content, stim = _locate_stimulus(text, boundary, *found, prepend_bos, bos)
+    return {"ids": ids, "content": content, "stim": stim, "alignment": "separate"}
 
 
 def _logits(model, input_ids, attention_mask):
