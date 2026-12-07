@@ -95,15 +95,15 @@ MODELS = [
     # ("koki324/babylm-multilingual-gpt2-baseline", "main", ["babylm-multilingual-gpt2-baseline"], [52.07], None),
     # ("Shamima/babylm-2026-multilingual-uniform-100M-v2", "main", ["kowloon-2"], [51.26], None),
     # ("zhzh98/code-switch-eng-nld", "main", ["code-switch-eng-nld"], [53.91], None),
-    # ("achille-fusco/gpt2_ParFindFast_eng_nl_zho", "main", ["NeTS-lab_gpt2_ParFindFast_eng_nl_zho"], [79.16], None),
+    ("achille-fusco/gpt2_ParFindFast_eng_nl_zho", "main", ["NeTS-lab_gpt2_ParFindFast_eng_nl_zho"], [79.16], None),
     # ("BabyLM-community/BabyLM-2026-Baseline-GPT2-en_nld_equal", "main", ["BabyLM-2026-Baseline-GPT2-en_nld_equal"], [53.87], None),
     # ("liaocccccc/armor-dp-babylm-2026-d768-currdyn", "89f1f5e14aaa46cdb6f9a42f3b6904abf781280a", ["armor-dp-d768-currdyn-100m-budget"], [51.34], None),
     # ("BabyLM-community/BabyLM-2026-Baseline-GPT2-nld_zho_equal", "main", ["BabyLM-2026-Baseline-GPT2-nld_zho_equal"], [52.68], None),
     # ("BabyLM-community/gpt2-baseline-en_nld_equal", "main", ["gpt2-baseline-en_nld_equal"], [53.87], None),
     # ("amosluna/babylm-2026-b0-seed42", "main", ["b0-seed42-zho-nld-en"], [48.57], None),
     # ("amosluna/babylm-2026-taam_v2-seed42", "main", ["taam_v2-seed42-zho-nld-en", "babylm-2026-taam_v2-seed42"], [49.29, 49.29], None),
-    # Not on the leaderboard: large reference model.
-    ("meta-llama/Llama-3.1-8B", "main", [], [], "bfloat16"),
+    # # Not on the leaderboard: large reference model.
+    # ("meta-llama/Llama-3.1-8B", "main", [], [], "bfloat16"),
 ]
 
 # On the leaderboard, but the repo returned 404 on the Hub (private or removed) on 2026-12-04.
