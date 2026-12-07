@@ -1,23 +1,0 @@
-============================================================================================== 
-Warning! Mixing Conda and module environments may lead to corruption of the
-user environment. 
-We do not recommend users mixing those two environments unless absolutely
-necessary. Note that 
-SURF does not provide any support for Conda environment.
-For more information, please refer to our software policy page:
-https://servicedesk.surf.nl/wiki/display/WIKI/Software+policy+Snellius#SoftwarepolicySnellius-UseofAnacondaandMinicondaenvironmentsonSnellius 
-
-Remember that many packages have already been installed on the system and can
-be loaded using 
-the 'module load <package__name>' command. If you are uncertain if a package is
-already available 
-on the system, please use 'module avail' or 'module spider' to search for it.
-============================================================================================== 
-device=cuda versions=['deduped_v30112026', 'original'] models=1 (shard 0/1)
-[1/1] achille-fusco/gpt2_ParFindFast_eng_nl_zho@main: loading ...
-Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Fetching 14 files:   7%|▋         | 1/14 [00:00<00:07,  1.78it/s]Fetching 14 files:  64%|██████▍   | 9/14 [00:00<00:00, 14.02it/s]Fetching 14 files: 100%|██████████| 14/14 [00:00<00:00, 17.74it/s]
-[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
-Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  30%|██▉       | 44/148 [00:01<00:03, 29.86it/s]Loading weights:  77%|███████▋  | 114/148 [00:01<00:00, 72.76it/s]Loading weights:  86%|████████▌ | 127/148 [00:02<00:00, 56.22it/s]Loading weights:  92%|█████████▏| 136/148 [00:03<00:00, 29.33it/s]Loading weights: 100%|██████████| 148/148 [00:03<00:00, 41.05it/s]
-    FAILED: ValueError: Token straddles the concept/property boundary in 'een kous absorbeert zweet.' (offsets)  (see results/babylm2026/achille-fusco__gpt2_ParFindFast_eng_nl_zho/error.txt)
-  removed /scratch-shared/sperdijk/hf_cache/hub/models--achille-fusco--gpt2_ParFindFast_eng_nl_zho
-summary: results/babylm2026/summary_babylm2026.csv

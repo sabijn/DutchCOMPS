@@ -1,0 +1,39 @@
+{
+  "model": "baby-curriculum-multi/Baby-Curriculum-Multi",
+  "revision": "main",
+  "leaderboard_names": [
+    "Baby-Curriculum-Multi-V2",
+    "Baby-Curriculum-Multi-V1"
+  ],
+  "leaderboard_xcomps_nl": [
+    51.22,
+    51.53
+  ],
+  "dtype": "float32",
+  "limit": null,
+  "seconds": 6.6,
+  "version": "deduped_v30112026",
+  "n_examples": 13672,
+  "n_skipped": 0,
+  "prepend_bos": true,
+  "accuracy_conditional": 0.5429344645991808,
+  "n_correct_conditional": 7423,
+  "accuracy_mean_sentence": 0.5203335283791691,
+  "n_correct_mean_sentence": 7114,
+  "accuracy": 0.5429344645991808,
+  "alignment_counts": {
+    "offsets": 13672
+  },
+  "n_examples_co-occurrence": 3423,
+  "accuracy_conditional_co-occurrence": 0.5103710195734735,
+  "accuracy_mean_sentence_co-occurrence": 0.4981010809231668,
+  "n_examples_overlap": 3391,
+  "accuracy_conditional_overlap": 0.5405485107637865,
+  "accuracy_mean_sentence_overlap": 0.516661751695665,
+  "n_examples_random": 3512,
+  "accuracy_conditional_random": 0.5825740318906606,
+  "accuracy_mean_sentence_random": 0.5253416856492027,
+  "n_examples_taxonomic": 3346,
+  "accuracy_conditional_taxonomic": 0.537059175134489,
+  "accuracy_mean_sentence_taxonomic": 0.5415421398684998
+}

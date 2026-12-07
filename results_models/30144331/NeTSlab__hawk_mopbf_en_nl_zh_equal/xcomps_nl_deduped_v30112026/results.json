@@ -1,0 +1,37 @@
+{
+  "model": "NeTSlab/hawk_mopbf_en_nl_zh_equal",
+  "revision": "main",
+  "leaderboard_names": [
+    "NeTS-lab_hawk_MoPb_en_nl_zh_equal"
+  ],
+  "leaderboard_xcomps_nl": [
+    56.13
+  ],
+  "dtype": "float32",
+  "limit": null,
+  "seconds": 14.4,
+  "version": "deduped_v30112026",
+  "n_examples": 13672,
+  "n_skipped": 0,
+  "prepend_bos": true,
+  "accuracy_conditional": 0.604154476301931,
+  "n_correct_conditional": 8260,
+  "accuracy_mean_sentence": 0.5566851960210649,
+  "n_correct_mean_sentence": 7611,
+  "accuracy": 0.604154476301931,
+  "alignment_counts": {
+    "separate": 13672
+  },
+  "n_examples_co-occurrence": 3423,
+  "accuracy_conditional_co-occurrence": 0.5670464504820333,
+  "accuracy_mean_sentence_co-occurrence": 0.518550978673678,
+  "n_examples_overlap": 3391,
+  "accuracy_conditional_overlap": 0.5768209967561191,
+  "accuracy_mean_sentence_overlap": 0.5600117959304041,
+  "n_examples_random": 3512,
+  "accuracy_conditional_random": 0.6882118451025057,
+  "accuracy_mean_sentence_random": 0.5948177676537585,
+  "n_examples_taxonomic": 3346,
+  "accuracy_conditional_taxonomic": 0.5815899581589958,
+  "accuracy_mean_sentence_taxonomic": 0.5523012552301255
+}

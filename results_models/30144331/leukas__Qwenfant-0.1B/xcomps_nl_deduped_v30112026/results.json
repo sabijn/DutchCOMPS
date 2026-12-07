@@ -1,0 +1,37 @@
+{
+  "model": "leukas/Qwenfant-0.1B",
+  "revision": "main",
+  "leaderboard_names": [
+    "Qwenfant-0.1B"
+  ],
+  "leaderboard_xcomps_nl": [
+    54.28
+  ],
+  "dtype": "float32",
+  "limit": null,
+  "seconds": 12.9,
+  "version": "deduped_v30112026",
+  "n_examples": 13672,
+  "n_skipped": 0,
+  "prepend_bos": true,
+  "accuracy_conditional": 0.5912083089526039,
+  "n_correct_conditional": 8083,
+  "accuracy_mean_sentence": 0.5545640725570509,
+  "n_correct_mean_sentence": 7582,
+  "accuracy": 0.5912083089526039,
+  "alignment_counts": {
+    "offsets": 13672
+  },
+  "n_examples_co-occurrence": 3423,
+  "accuracy_conditional_co-occurrence": 0.5556529360210342,
+  "accuracy_mean_sentence_co-occurrence": 0.5173824130879345,
+  "n_examples_overlap": 3391,
+  "accuracy_conditional_overlap": 0.5818342671778236,
+  "accuracy_mean_sentence_overlap": 0.5750516071955175,
+  "n_examples_random": 3512,
+  "accuracy_conditional_random": 0.6685649202733486,
+  "accuracy_mean_sentence_random": 0.585990888382688,
+  "n_examples_taxonomic": 3346,
+  "accuracy_conditional_taxonomic": 0.5558876270173342,
+  "accuracy_mean_sentence_taxonomic": 0.5388523610280932
+}

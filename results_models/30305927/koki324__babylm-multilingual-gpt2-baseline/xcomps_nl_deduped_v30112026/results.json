@@ -1,0 +1,37 @@
+{
+  "model": "koki324/babylm-multilingual-gpt2-baseline",
+  "revision": "main",
+  "leaderboard_names": [
+    "babylm-multilingual-gpt2-baseline"
+  ],
+  "leaderboard_xcomps_nl": [
+    52.07
+  ],
+  "dtype": "float32",
+  "limit": null,
+  "seconds": 6.4,
+  "version": "deduped_v30112026",
+  "n_examples": 13672,
+  "n_skipped": 0,
+  "prepend_bos": true,
+  "accuracy_conditional": 0.5539057928613225,
+  "n_correct_conditional": 7573,
+  "accuracy_mean_sentence": 0.5318899941486249,
+  "n_correct_mean_sentence": 7272,
+  "accuracy": 0.5539057928613225,
+  "alignment_counts": {
+    "offsets": 13672
+  },
+  "n_examples_co-occurrence": 3423,
+  "accuracy_conditional_co-occurrence": 0.5182588372772422,
+  "accuracy_mean_sentence_co-occurrence": 0.4983932223196027,
+  "n_examples_overlap": 3391,
+  "accuracy_conditional_overlap": 0.554408728988499,
+  "accuracy_mean_sentence_overlap": 0.5384842229430846,
+  "n_examples_random": 3512,
+  "accuracy_conditional_random": 0.5837129840546698,
+  "accuracy_mean_sentence_random": 0.5301822323462415,
+  "n_examples_taxonomic": 3346,
+  "accuracy_conditional_taxonomic": 0.5585774058577406,
+  "accuracy_mean_sentence_taxonomic": 0.5612671846981471
+}

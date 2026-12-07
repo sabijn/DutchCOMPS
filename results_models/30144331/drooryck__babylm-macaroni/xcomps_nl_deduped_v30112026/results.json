@@ -1,0 +1,39 @@
+{
+  "model": "drooryck/babylm-macaroni",
+  "revision": "main",
+  "leaderboard_names": [
+    "babylm-macaroni-curriculum-",
+    "babylm-macaroni-curriculum"
+  ],
+  "leaderboard_xcomps_nl": [
+    52.4,
+    52.4
+  ],
+  "dtype": "float32",
+  "limit": null,
+  "seconds": 6.3,
+  "version": "deduped_v30112026",
+  "n_examples": 13672,
+  "n_skipped": 0,
+  "prepend_bos": true,
+  "accuracy_conditional": 0.5563194850789935,
+  "n_correct_conditional": 7606,
+  "accuracy_mean_sentence": 0.5518578115857227,
+  "n_correct_mean_sentence": 7545,
+  "accuracy": 0.5563194850789935,
+  "alignment_counts": {
+    "offsets": 13672
+  },
+  "n_examples_co-occurrence": 3423,
+  "accuracy_conditional_co-occurrence": 0.5311130587204207,
+  "accuracy_mean_sentence_co-occurrence": 0.5214723926380368,
+  "n_examples_overlap": 3391,
+  "accuracy_conditional_overlap": 0.5603066941905043,
+  "accuracy_mean_sentence_overlap": 0.5664995576526098,
+  "n_examples_random": 3512,
+  "accuracy_conditional_random": 0.590261958997722,
+  "accuracy_mean_sentence_random": 0.5461275626423691,
+  "n_examples_taxonomic": 3346,
+  "accuracy_conditional_taxonomic": 0.5424387328153019,
+  "accuracy_mean_sentence_taxonomic": 0.5741183502689778
+}

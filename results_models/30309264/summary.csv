@@ -1,0 +1,3 @@
+model,revision,slug,version,n_examples,n_skipped,accuracy_conditional,accuracy_mean_sentence
+achille-fusco/gpt2_ParFindFast_eng_nl_zho,main,achille-fusco__gpt2_ParFindFast_eng_nl_zho,deduped_v30112026,13672,0,0.5471767115272089,0.5179929783499122
+achille-fusco/gpt2_ParFindFast_eng_nl_zho,main,achille-fusco__gpt2_ParFindFast_eng_nl_zho,original,13794,574,0.537915035522691,0.5204436711613745

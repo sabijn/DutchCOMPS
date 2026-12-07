@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "/gpfs/scratch1/shared/sperdijk/DutchCOMPS/30144331/run_babylm2026.py", line 212, in main
+    model, tokenizer = load(repo, revision, DTYPES[dtype_name], device, args.cache_dir, args.trust_remote_code)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/scratch1/shared/sperdijk/DutchCOMPS/30144331/run_babylm2026.py", line 121, in load
+    model = AutoModelForCausalLM.from_pretrained(repo, torch_dtype=dtype, **kw)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sperdijk/.conda/envs/babylm2026/lib/python3.12/site-packages/transformers/models/auto/auto_factory.py", line 389, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sperdijk/.conda/envs/babylm2026/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4264, in from_pretrained
+    model = cls(config, *model_args, **model_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch-shared/sperdijk/hf_cache/modules/transformers_modules/zondaxyz/babyconceptLM_hyphen_multi/12d023b28c3007693e890c1a9d6030922e80f5be/modeling_concept_gpt_bert.py", line 1754, in __init__
+    self.concept_gpt_bert = ConceptDominantGPTBertModel(config)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch-shared/sperdijk/hf_cache/modules/transformers_modules/zondaxyz/babyconceptLM_hyphen_multi/12d023b28c3007693e890c1a9d6030922e80f5be/modeling_concept_gpt_bert.py", line 1040, in __init__
+    self.boundary_scorer = BoundaryScorer(config)
+                           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch-shared/sperdijk/hf_cache/modules/transformers_modules/zondaxyz/babyconceptLM_hyphen_multi/12d023b28c3007693e890c1a9d6030922e80f5be/modeling_concept_gpt_bert.py", line 426, in __init__
+    ).item()
+      ^^^^^^
+  File "/home/sperdijk/.conda/envs/babylm2026/lib/python3.12/site-packages/torch/utils/_device.py", line 122, in __torch_function__
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sperdijk/.conda/envs/babylm2026/lib/python3.12/site-packages/torch/_meta_registrations.py", line 8336, in meta_local_scalar_dense
+    raise RuntimeError("Tensor.item() cannot be called on meta tensors")
+RuntimeError: Tensor.item() cannot be called on meta tensors

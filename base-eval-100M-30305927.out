@@ -1,117 +1,0 @@
-============================================================================================== 
-Warning! Mixing Conda and module environments may lead to corruption of the
-user environment. 
-We do not recommend users mixing those two environments unless absolutely
-necessary. Note that 
-SURF does not provide any support for Conda environment.
-For more information, please refer to our software policy page:
-https://servicedesk.surf.nl/wiki/display/WIKI/Software+policy+Snellius#SoftwarepolicySnellius-UseofAnacondaandMinicondaenvironmentsonSnellius 
-
-Remember that many packages have already been installed on the system and can
-be loaded using 
-the 'module load <package__name>' command. If you are uncertain if a package is
-already available 
-on the system, please use 'module avail' or 'module spider' to search for it.
-============================================================================================== 
-device=cuda versions=['deduped_v30112026', 'original'] models=20 (shard 0/1)
-[1/20] missUG/MissUniverse-c-p@main: loading ...
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 7999), got 50256. This may result in unexpected behavior.
-[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 7999), got 50256. This may result in unexpected behavior.
-[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
-Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:  43%|████▎     | 126/292 [00:00<00:00, 315.94it/s]Loading weights:  54%|█████▍    | 158/292 [00:01<00:01, 92.12it/s] Loading weights:  59%|█████▉    | 173/292 [00:05<00:05, 20.84it/s]Loading weights:  62%|██████▏   | 182/292 [00:05<00:04, 22.05it/s]Loading weights:  65%|██████▌   | 191/292 [00:05<00:04, 21.95it/s]Loading weights:  67%|██████▋   | 197/292 [00:06<00:04, 22.62it/s]Loading weights:  70%|██████▉   | 203/292 [00:06<00:04, 21.08it/s]Loading weights:  71%|███████   | 208/292 [00:06<00:04, 20.13it/s]Loading weights:  73%|███████▎  | 214/292 [00:06<00:03, 22.87it/s]Loading weights:  76%|███████▌  | 221/292 [00:07<00:02, 25.51it/s]Loading weights:  80%|███████▉  | 233/292 [00:07<00:01, 29.78it/s]Loading weights:  85%|████████▍ | 247/292 [00:07<00:01, 37.91it/s]Loading weights:  86%|████████▋ | 252/292 [00:07<00:01, 37.00it/s]Loading weights:  88%|████████▊ | 257/292 [00:08<00:01, 25.43it/s]Loading weights:  89%|████████▉ | 261/292 [00:08<00:01, 17.65it/s]Loading weights:  93%|█████████▎| 273/292 [00:08<00:00, 26.73it/s]Loading weights:  95%|█████████▌| 278/292 [00:09<00:00, 25.54it/s]Loading weights:  97%|█████████▋| 283/292 [00:09<00:00, 26.65it/s]Loading weights: 100%|██████████| 292/292 [00:09<00:00, 31.31it/s]
-    deduped_v30112026: n=13672  conditional=0.5210  mean_sentence=0.5297  align={'offsets': 13672}  (19.9s)
-    original: n=13794  conditional=0.5135  mean_sentence=0.5122  align={'offsets': 13794}  (18.3s)
-  removed /scratch-shared/sperdijk/hf_cache/hub/models--missUG--MissUniverse-c-p
-[2/20] yan-vei/huds_structural_transfer_babylm2026@main: loading ...
-Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   7%|▋         | 11/148 [00:00<00:04, 31.95it/s]Loading weights:  70%|██████▉   | 103/148 [00:00<00:00, 267.31it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 308.13it/s]
-    deduped_v30112026: n=13672  conditional=0.5467  mean_sentence=0.5306  align={'offsets': 13672}  (6.7s)
-    original: n=13794  conditional=0.5191  mean_sentence=0.5341  align={'offsets': 13794}  (5.5s)
-  removed /scratch-shared/sperdijk/hf_cache/hub/models--yan-vei--huds_structural_transfer_babylm2026
-[3/20] URCHINBABY/URCHIN_BabyLM2026_Multilingual@main: loading ...
-Loading weights:   0%|          | 0/13 [00:00<?, ?it/s]Loading weights: 100%|██████████| 13/13 [00:00<00:00, 12736.73it/s]
-    deduped_v30112026: n=13672  conditional=0.5123  mean_sentence=0.5004  align={'offsets': 13672}  (11.5s)
-    original: n=13794  conditional=0.5065  mean_sentence=0.5106  align={'offsets': 13794}  (10.3s)
-  removed /scratch-shared/sperdijk/hf_cache/hub/models--URCHINBABY--URCHIN_BabyLM2026_Multilingual
-[4/20] NeTS-lab/babylm26_multiling_hawk_MoP16K_baseline@main: loading ...
-Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:  11%|█▏        | 29/254 [00:00<00:01, 118.74it/s]Loading weights:  72%|███████▏  | 183/254 [00:01<00:00, 145.80it/s]Loading weights: 100%|██████████| 254/254 [00:01<00:00, 199.16it/s]
-    deduped_v30112026: n=13672  conditional=0.5991  mean_sentence=0.5458  align={'offsets': 13672}  (9.0s)
-    original: n=13794  conditional=0.5736  mean_sentence=0.5362  align={'offsets': 13794}  (7.7s)
-  removed /scratch-shared/sperdijk/hf_cache/hub/models--NeTS-lab--babylm26_multiling_hawk_MoP16K_baseline
-[5/20] NeTSlab/hawk_A_mopbf_en_nl_zh_equal@main: loading ...
-Loading weights:   0%|          | 0/380 [00:00<?, ?it/s]Loading weights:   9%|▉         | 35/380 [00:02<00:28, 12.14it/s]Loading weights:  58%|█████▊    | 220/380 [00:10<00:07, 22.06it/s]Loading weights: 100%|██████████| 380/380 [00:10<00:00, 36.63it/s]
-    deduped_v30112026: n=13672  conditional=0.5955  mean_sentence=0.5582  align={'separate': 13672}  (16.8s)
-    original: n=13794  conditional=0.5739  mean_sentence=0.5402  align={'separate': 13794}  (15.4s)
-  removed /scratch-shared/sperdijk/hf_cache/hub/models--NeTSlab--hawk_A_mopbf_en_nl_zh_equal
-[6/20] exusiaiw/emnlp-babylm-2026@main: loading ...
-Loading weights:   0%|          | 0/90 [00:00<?, ?it/s]Loading weights:  44%|████▍     | 40/90 [00:04<00:05,  9.82it/s]Loading weights: 100%|██████████| 90/90 [00:04<00:00, 22.07it/s]
-    deduped_v30112026: n=13672  conditional=0.5983  mean_sentence=0.5664  align={'offsets': 13672}  (7.4s)
-    original: n=13794  conditional=0.5603  mean_sentence=0.5345  align={'offsets': 13794}  (6.3s)
-  removed /scratch-shared/sperdijk/hf_cache/hub/models--exusiaiw--emnlp-babylm-2026
-[7/20] liaocccccc/armor-dp-babylm-2026-d768-currdyn@22108457f61e: loading ...
-Loading weights:   0%|          | 0/294 [00:00<?, ?it/s]Loading weights:   4%|▍         | 13/294 [00:00<00:17, 15.81it/s]Loading weights:  22%|██▏       | 65/294 [00:02<00:08, 28.25it/s]Loading weights:  37%|███▋      | 108/294 [00:04<00:07, 24.19it/s]Loading weights:  61%|██████    | 180/294 [00:05<00:02, 40.52it/s]Loading weights: 100%|██████████| 294/294 [00:05<00:00, 56.25it/s]
-    deduped_v30112026: n=13672  conditional=0.5129  mean_sentence=0.5029  align={'decode': 13672}  (32.5s)
-    original: n=13794  conditional=0.5109  mean_sentence=0.5025  align={'decode': 13794}  (31.0s)
-  removed /scratch-shared/sperdijk/hf_cache/hub/models--liaocccccc--armor-dp-babylm-2026-d768-currdyn
-[8/20] NeTS-lab/babylm26_multiling_gpt2_MoP16K_baseline@main: loading ...
-Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 33/148 [00:00<00:03, 33.56it/s]Loading weights:  63%|██████▎   | 93/148 [00:01<00:00, 59.44it/s]Loading weights:  68%|██████▊   | 100/148 [00:02<00:01, 44.16it/s]Loading weights: 100%|██████████| 148/148 [00:02<00:00, 67.44it/s]
-    deduped_v30112026: n=13672  conditional=0.5866  mean_sentence=0.5391  align={'offsets': 13672}  (7.1s)
-    original: n=13794  conditional=0.5587  mean_sentence=0.5391  align={'offsets': 13794}  (5.8s)
-  removed /scratch-shared/sperdijk/hf_cache/hub/models--NeTS-lab--babylm26_multiling_gpt2_MoP16K_baseline
-[9/20] Shamima/babylm-2026-multilingual-v3-quality-filter@main: loading ...
-Loading weights:   0%|          | 0/110 [00:00<?, ?it/s]Loading weights:  58%|█████▊    | 64/110 [00:04<00:03, 13.48it/s]Loading weights: 100%|██████████| 110/110 [00:04<00:00, 23.14it/s]
-    deduped_v30112026: n=13672  conditional=0.5417  mean_sentence=0.5270  align={'offsets': 13672}  (7.7s)
-    original: n=13794  conditional=0.5171  mean_sentence=0.5036  align={'offsets': 13794}  (6.2s)
-  removed /scratch-shared/sperdijk/hf_cache/hub/models--Shamima--babylm-2026-multilingual-v3-quality-filter
-[10/20] koki324/babylm-multilingual-gpt2-baseline@main: loading ...
-Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 33/148 [00:03<00:11,  9.70it/s]Loading weights:  25%|██▌       | 37/148 [00:06<00:22,  5.01it/s]Loading weights: 100%|██████████| 148/148 [00:06<00:00, 22.99it/s]
-    deduped_v30112026: n=13672  conditional=0.5539  mean_sentence=0.5319  align={'offsets': 13672}  (6.4s)
-    original: n=13794  conditional=0.5286  mean_sentence=0.5275  align={'offsets': 13794}  (5.4s)
-  removed /scratch-shared/sperdijk/hf_cache/hub/models--koki324--babylm-multilingual-gpt2-baseline
-[11/20] Shamima/babylm-2026-multilingual-uniform-100M-v2@main: loading ...
-Loading weights:   0%|          | 0/110 [00:00<?, ?it/s]Loading weights:   8%|▊         | 9/110 [00:00<00:07, 12.64it/s]Loading weights:  45%|████▍     | 49/110 [00:02<00:02, 20.68it/s]Loading weights: 100%|██████████| 110/110 [00:02<00:00, 44.76it/s]
-    deduped_v30112026: n=13672  conditional=0.4998  mean_sentence=0.5185  align={'offsets': 13672}  (7.3s)
-    original: n=13794  conditional=0.5013  mean_sentence=0.5198  align={'offsets': 13794}  (6.2s)
-  removed /scratch-shared/sperdijk/hf_cache/hub/models--Shamima--babylm-2026-multilingual-uniform-100M-v2
-[12/20] zhzh98/code-switch-eng-nld@main: loading ...
-Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  24%|██▍       | 36/148 [00:01<00:05, 21.96it/s]Loading weights: 100%|██████████| 148/148 [00:01<00:00, 89.83it/s]
-    deduped_v30112026: n=13672  conditional=0.5976  mean_sentence=0.5556  align={'offsets': 13672}  (6.6s)
-    original: n=13794  conditional=0.5404  mean_sentence=0.5280  align={'offsets': 13794}  (5.4s)
-  removed /scratch-shared/sperdijk/hf_cache/hub/models--zhzh98--code-switch-eng-nld
-[13/20] achille-fusco/gpt2_ParFindFast_eng_nl_zho@main: loading ...
-[transformers] Encountered exception while importing boundary_discovery: No module named 'boundary_discovery'
-    FAILED: ImportError: This modeling file requires the following packages that were not found in your environment: boundary_discovery. Run `pip install boundary_discovery`  (see results/babylm2026/achille-fusco__gpt2_ParFindFast_eng_nl_zho/error.txt)
-  removed /scratch-shared/sperdijk/hf_cache/hub/models--achille-fusco--gpt2_ParFindFast_eng_nl_zho
-[14/20] BabyLM-community/BabyLM-2026-Baseline-GPT2-en_nld_equal@main: loading ...
-Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  51%|█████▏    | 76/148 [00:00<00:00, 258.92it/s]Loading weights:  69%|██████▉   | 102/148 [00:01<00:00, 70.59it/s]Loading weights:  92%|█████████▏| 136/148 [00:02<00:00, 41.62it/s]Loading weights: 100%|██████████| 148/148 [00:02<00:00, 57.48it/s]
-    deduped_v30112026: n=13672  conditional=0.5864  mean_sentence=0.5526  align={'offsets': 13672}  (6.7s)
-    original: n=13794  conditional=0.5288  mean_sentence=0.5169  align={'offsets': 13794}  (5.4s)
-  removed /scratch-shared/sperdijk/hf_cache/hub/models--BabyLM-community--BabyLM-2026-Baseline-GPT2-en_nld_equal
-[15/20] liaocccccc/armor-dp-babylm-2026-d768-currdyn@89f1f5e14aaa: loading ...
-Loading weights:   0%|          | 0/294 [00:00<?, ?it/s]Loading weights:   5%|▍         | 14/294 [00:04<01:38,  2.83it/s]Loading weights:  84%|████████▎ | 246/294 [00:06<00:01, 45.61it/s]Loading weights: 100%|██████████| 294/294 [00:06<00:00, 43.31it/s]
-    deduped_v30112026: n=13672  conditional=0.5112  mean_sentence=0.5053  align={'decode': 13672}  (32.6s)
-    original: n=13794  conditional=0.5098  mean_sentence=0.5064  align={'decode': 13794}  (31.1s)
-  removed /scratch-shared/sperdijk/hf_cache/hub/models--liaocccccc--armor-dp-babylm-2026-d768-currdyn
-[16/20] BabyLM-community/BabyLM-2026-Baseline-GPT2-nld_zho_equal@main: loading ...
-Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 19/148 [00:00<00:02, 46.14it/s]Loading weights:  59%|█████▉    | 87/148 [00:00<00:00, 175.38it/s]Loading weights:  76%|███████▌  | 112/148 [00:02<00:00, 39.90it/s]Loading weights: 100%|██████████| 148/148 [00:02<00:00, 63.79it/s]
-    deduped_v30112026: n=13672  conditional=0.5682  mean_sentence=0.5515  align={'offsets': 13672}  (6.6s)
-    original: n=13794  conditional=0.5271  mean_sentence=0.5297  align={'offsets': 13794}  (5.5s)
-  removed /scratch-shared/sperdijk/hf_cache/hub/models--BabyLM-community--BabyLM-2026-Baseline-GPT2-nld_zho_equal
-[17/20] BabyLM-community/gpt2-baseline-en_nld_equal@main: loading ...
-Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 33/148 [00:00<00:00, 210.00it/s]Loading weights:  36%|███▋      | 54/148 [00:00<00:01, 53.54it/s] Loading weights:  44%|████▍     | 65/148 [00:07<00:14,  5.92it/s]Loading weights: 100%|██████████| 148/148 [00:07<00:00, 20.08it/s]
-    deduped_v30112026: n=13672  conditional=0.5864  mean_sentence=0.5526  align={'offsets': 13672}  (6.9s)
-    original: n=13794  conditional=0.5288  mean_sentence=0.5169  align={'offsets': 13794}  (5.4s)
-  removed /scratch-shared/sperdijk/hf_cache/hub/models--BabyLM-community--gpt2-baseline-en_nld_equal
-[18/20] amosluna/babylm-2026-b0-seed42@main: loading ...
-Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 12422.24it/s]
-    deduped_v30112026: n=13672  conditional=0.5516  mean_sentence=0.5364  align={'offsets': 13672}  (5.2s)
-    original: n=13794  conditional=0.5175  mean_sentence=0.4954  align={'offsets': 13794}  (4.1s)
-  removed /scratch-shared/sperdijk/hf_cache/hub/models--amosluna--babylm-2026-b0-seed42
-[19/20] amosluna/babylm-2026-taam_v2-seed42@main: loading ...
-Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights:  39%|███▉      | 30/76 [00:02<00:04, 10.81it/s]Loading weights: 100%|██████████| 76/76 [00:02<00:00, 27.34it/s]
-    deduped_v30112026: n=13672  conditional=0.5440  mean_sentence=0.5343  align={'offsets': 13672}  (5.2s)
-    original: n=13794  conditional=0.5199  mean_sentence=0.5072  align={'offsets': 13794}  (4.1s)
-  removed /scratch-shared/sperdijk/hf_cache/hub/models--amosluna--babylm-2026-taam_v2-seed42
-[20/20] meta-llama/Llama-3.1-8B@main: loading ...
-    FAILED: Access to model meta-llama/Llama-3.1-8B is restricted. You must have access to it and be authenticated to access it. Please log in.  (see results/babylm2026/meta-llama__Llama-3.1-8B/error.txt)
-summary: results/babylm2026/summary_babylm2026.csv

@@ -1,0 +1,37 @@
+model,revision,slug,version,n_examples,n_skipped,accuracy_conditional,accuracy_mean_sentence,leaderboard_names,leaderboard_xcomps_nl
+NeTS-lab/babylm26_multiling_hawk_MoP16K_baseline,main,NeTS-lab__babylm26_multiling_hawk_MoP16K_baseline,deduped_v30112026,13672,0,0.5991076653013458,0.5457870099473376,NeTS-1ab_hawk_base1ine_MoP_eng_n1d_zho_equa1; NeTS-lab_hawk_MoP_en_nl_zh_equal; NeTS-lab_hawk_baseline_MoP_eng_nld_zho_equal,56.5
+exusiaiw/emnlp-babylm-2026,main,exusiaiw__emnlp-babylm-2026,deduped_v30112026,13672,0,0.5983031012287887,0.5664131070801638,emnlp-babylm-2026,54.64
+zhzh98/code-switch-eng-nld,main,zhzh98__code-switch-eng-nld,deduped_v30112026,13672,0,0.5976448215330603,0.5555880631948508,code-switch-eng-nld,53.91
+NeTSlab/hawk_A_mopbf_en_nl_zh_equal,main,NeTSlab__hawk_A_mopbf_en_nl_zh_equal,deduped_v30112026,13672,0,0.5955236980690463,0.5582211819777648,NeTSlab-hawkA_MoPb_en_nl_zh_equal,55.64
+NeTS-lab/babylm26_multiling_gpt2_MoP16K_baseline,main,NeTS-lab__babylm26_multiling_gpt2_MoP16K_baseline,deduped_v30112026,13672,0,0.5866003510825044,0.5391310708016384,NeTS-lab_gpt2_baseline_MoP_eng_nld_zho_equal,54.83
+BabyLM-community/BabyLM-2026-Baseline-GPT2-en_nld_equal,main,BabyLM-community__BabyLM-2026-Baseline-GPT2-en_nld_equal,deduped_v30112026,13672,0,0.5863809245172615,0.5525892334698654,BabyLM-2026-Baseline-GPT2-en_nld_equal,53.87
+BabyLM-community/gpt2-baseline-en_nld_equal,main,BabyLM-community__gpt2-baseline-en_nld_equal,deduped_v30112026,13672,0,0.5863809245172615,0.5525892334698654,gpt2-baseline-en_nld_equal,53.87
+BabyLM-community/BabyLM-2026-Baseline-GPT2-nld_zho_equal,main,BabyLM-community__BabyLM-2026-Baseline-GPT2-nld_zho_equal,deduped_v30112026,13672,0,0.5681685196021065,0.5514921006436513,BabyLM-2026-Baseline-GPT2-nld_zho_equal,52.68
+koki324/babylm-multilingual-gpt2-baseline,main,koki324__babylm-multilingual-gpt2-baseline,deduped_v30112026,13672,0,0.5539057928613225,0.5318899941486249,babylm-multilingual-gpt2-baseline,52.07
+amosluna/babylm-2026-b0-seed42,main,amosluna__babylm-2026-b0-seed42,deduped_v30112026,13672,0,0.5515652428320655,0.5363516676418958,b0-seed42-zho-nld-en,48.57
+yan-vei/huds_structural_transfer_babylm2026,main,yan-vei__huds_structural_transfer_babylm2026,deduped_v30112026,13672,0,0.5466647162083089,0.5305734347571679,huds_structural_transfer_babylm2026,52.99
+amosluna/babylm-2026-taam_v2-seed42,main,amosluna__babylm-2026-taam_v2-seed42,deduped_v30112026,13672,0,0.5439584552369807,0.5343036863662961,taam_v2-seed42-zho-nld-en; babylm-2026-taam_v2-seed42,49.29
+Shamima/babylm-2026-multilingual-v3-quality-filter,main,Shamima__babylm-2026-multilingual-v3-quality-filter,deduped_v30112026,13672,0,0.541691047396138,0.5269894675248683,kowloon-3,51.78
+missUG/MissUniverse-c-p,main,missUG__MissUniverse-c-p,deduped_v30112026,13672,0,0.5209918080748976,0.5296957284961966,MissUniverse-c-p,50.95
+liaocccccc/armor-dp-babylm-2026-d768-currdyn,22108457f61e9c5ebb7fb24f7e8fa02a3cfd7534,liaocccccc__armor-dp-babylm-2026-d768-currdyn@22108457f61e,deduped_v30112026,13672,0,0.5129461673493271,0.5028525453481568,armor-dp-d768-currdyn-100m-budget-full,51.34
+URCHINBABY/URCHIN_BabyLM2026_Multilingual,main,URCHINBABY__URCHIN_BabyLM2026_Multilingual,deduped_v30112026,13672,0,0.5122878876535986,0.5004388531304856,URCHIN_BabyLM2026_Multilingual,49.71
+liaocccccc/armor-dp-babylm-2026-d768-currdyn,89f1f5e14aaa46cdb6f9a42f3b6904abf781280a,liaocccccc__armor-dp-babylm-2026-d768-currdyn@89f1f5e14aaa,deduped_v30112026,13672,0,0.5111907548273844,0.5053393797542423,armor-dp-d768-currdyn-100m-budget,51.34
+Shamima/babylm-2026-multilingual-uniform-100M-v2,main,Shamima__babylm-2026-multilingual-uniform-100M-v2,deduped_v30112026,13672,0,0.4997805734347572,0.5185049736688122,kowloon-2,51.26
+NeTSlab/hawk_A_mopbf_en_nl_zh_equal,main,NeTSlab__hawk_A_mopbf_en_nl_zh_equal,original,13794,574,0.5738726982746122,0.5402348847324924,NeTSlab-hawkA_MoPb_en_nl_zh_equal,55.64
+NeTS-lab/babylm26_multiling_hawk_MoP16K_baseline,main,NeTS-lab__babylm26_multiling_hawk_MoP16K_baseline,original,13794,574,0.5735827171233869,0.5362476439031463,NeTS-1ab_hawk_base1ine_MoP_eng_n1d_zho_equa1; NeTS-lab_hawk_MoP_en_nl_zh_equal; NeTS-lab_hawk_baseline_MoP_eng_nld_zho_equal,56.5
+exusiaiw/emnlp-babylm-2026,main,exusiaiw__emnlp-babylm-2026,original,13794,574,0.5603160794548354,0.5345077569957952,emnlp-babylm-2026,54.64
+NeTS-lab/babylm26_multiling_gpt2_MoP16K_baseline,main,NeTS-lab__babylm26_multiling_gpt2_MoP16K_baseline,original,13794,574,0.558721183123097,0.5390749601275917,NeTS-lab_gpt2_baseline_MoP_eng_nld_zho_equal,54.83
+zhzh98/code-switch-eng-nld,main,zhzh98__code-switch-eng-nld,original,13794,574,0.5403798753081049,0.527983181093229,code-switch-eng-nld,53.91
+BabyLM-community/BabyLM-2026-Baseline-GPT2-en_nld_equal,main,BabyLM-community__BabyLM-2026-Baseline-GPT2-en_nld_equal,original,13794,574,0.5287806292590982,0.5168914020588662,BabyLM-2026-Baseline-GPT2-en_nld_equal,53.87
+BabyLM-community/gpt2-baseline-en_nld_equal,main,BabyLM-community__gpt2-baseline-en_nld_equal,original,13794,574,0.5287806292590982,0.5168914020588662,gpt2-baseline-en_nld_equal,53.87
+koki324/babylm-multilingual-gpt2-baseline,main,koki324__babylm-multilingual-gpt2-baseline,original,13794,574,0.5286356386834856,0.5274757140785848,babylm-multilingual-gpt2-baseline,52.07
+BabyLM-community/BabyLM-2026-Baseline-GPT2-nld_zho_equal,main,BabyLM-community__BabyLM-2026-Baseline-GPT2-nld_zho_equal,original,13794,574,0.5271132376395534,0.5296505727127737,BabyLM-2026-Baseline-GPT2-nld_zho_equal,52.68
+amosluna/babylm-2026-taam_v2-seed42,main,amosluna__babylm-2026-taam_v2-seed42,original,13794,574,0.5199362041467305,0.507177033492823,taam_v2-seed42-zho-nld-en; babylm-2026-taam_v2-seed42,49.29
+yan-vei/huds_structural_transfer_babylm2026,main,yan-vei__huds_structural_transfer_babylm2026,original,13794,574,0.519066260693055,0.5340727852689575,huds_structural_transfer_babylm2026,52.99
+amosluna/babylm-2026-b0-seed42,main,amosluna__babylm-2026-b0-seed42,original,13794,574,0.5175438596491229,0.4954327968682036,b0-seed42-zho-nld-en,48.57
+Shamima/babylm-2026-multilingual-v3-quality-filter,main,Shamima__babylm-2026-multilingual-v3-quality-filter,original,13794,574,0.517108887922285,0.5035522691025084,kowloon-3,51.78
+missUG/MissUniverse-c-p,main,missUG__MissUniverse-c-p,original,13794,574,0.5134841235319704,0.5121792083514571,MissUniverse-c-p,50.95
+liaocccccc/armor-dp-babylm-2026-d768-currdyn,22108457f61e9c5ebb7fb24f7e8fa02a3cfd7534,liaocccccc__armor-dp-babylm-2026-d768-currdyn@22108457f61e,original,13794,574,0.5109467884587502,0.5024648397854139,armor-dp-d768-currdyn-100m-budget-full,51.34
+liaocccccc/armor-dp-babylm-2026-d768-currdyn,89f1f5e14aaa46cdb6f9a42f3b6904abf781280a,liaocccccc__armor-dp-babylm-2026-d768-currdyn@89f1f5e14aaa,original,13794,574,0.5097868638538495,0.5063795853269537,armor-dp-d768-currdyn-100m-budget,51.34
+URCHINBABY/URCHIN_BabyLM2026_Multilingual,main,URCHINBABY__URCHIN_BabyLM2026_Multilingual,original,13794,574,0.5065245759025664,0.5105843120197188,URCHIN_BabyLM2026_Multilingual,49.71
+Shamima/babylm-2026-multilingual-uniform-100M-v2,main,Shamima__babylm-2026-multilingual-uniform-100M-v2,original,13794,574,0.5013049151805132,0.5197912135711179,kowloon-2,51.26

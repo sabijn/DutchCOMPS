@@ -1,0 +1,17 @@
+model,revision,slug,version,method,negative_sample_type,accuracy,n_examples
+meta-llama/Llama-3.1-8B,main,meta-llama__Llama-3.1-8B,deduped_v30112026,conditional,co-occurrence,0.6806894536955886,3423
+meta-llama/Llama-3.1-8B,main,meta-llama__Llama-3.1-8B,deduped_v30112026,conditional,overlap,0.6596874078442937,3391
+meta-llama/Llama-3.1-8B,main,meta-llama__Llama-3.1-8B,deduped_v30112026,conditional,random,0.8060933940774487,3512
+meta-llama/Llama-3.1-8B,main,meta-llama__Llama-3.1-8B,deduped_v30112026,conditional,taxonomic,0.6688583383144052,3346
+meta-llama/Llama-3.1-8B,main,meta-llama__Llama-3.1-8B,deduped_v30112026,mean_sentence,co-occurrence,0.5898334794040315,3423
+meta-llama/Llama-3.1-8B,main,meta-llama__Llama-3.1-8B,deduped_v30112026,mean_sentence,overlap,0.5812444706576231,3391
+meta-llama/Llama-3.1-8B,main,meta-llama__Llama-3.1-8B,deduped_v30112026,mean_sentence,random,0.6927676537585421,3512
+meta-llama/Llama-3.1-8B,main,meta-llama__Llama-3.1-8B,deduped_v30112026,mean_sentence,taxonomic,0.5977286312014346,3346
+meta-llama/Llama-3.1-8B,main,meta-llama__Llama-3.1-8B,original,conditional,co-occurrence,0.5457705677867902,3452
+meta-llama/Llama-3.1-8B,main,meta-llama__Llama-3.1-8B,original,conditional,overlap,0.5611385419692129,3443
+meta-llama/Llama-3.1-8B,main,meta-llama__Llama-3.1-8B,original,conditional,random,0.6580325960419092,3436
+meta-llama/Llama-3.1-8B,main,meta-llama__Llama-3.1-8B,original,conditional,taxonomic,0.5613629800750795,3463
+meta-llama/Llama-3.1-8B,main,meta-llama__Llama-3.1-8B,original,mean_sentence,co-occurrence,0.5327346465816918,3452
+meta-llama/Llama-3.1-8B,main,meta-llama__Llama-3.1-8B,original,mean_sentence,overlap,0.5512634330525704,3443
+meta-llama/Llama-3.1-8B,main,meta-llama__Llama-3.1-8B,original,mean_sentence,random,0.6233993015133876,3436
+meta-llama/Llama-3.1-8B,main,meta-llama__Llama-3.1-8B,original,mean_sentence,taxonomic,0.5437481952064683,3463

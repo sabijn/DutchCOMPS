@@ -1,0 +1,37 @@
+{
+  "model": "yan-vei/huds_structural_transfer_babylm2026",
+  "revision": "main",
+  "leaderboard_names": [
+    "huds_structural_transfer_babylm2026"
+  ],
+  "leaderboard_xcomps_nl": [
+    52.99
+  ],
+  "dtype": "float32",
+  "limit": null,
+  "seconds": 5.5,
+  "version": "original",
+  "n_examples": 13794,
+  "n_skipped": 574,
+  "prepend_bos": true,
+  "accuracy_conditional": 0.519066260693055,
+  "n_correct_conditional": 7160,
+  "accuracy_mean_sentence": 0.5340727852689575,
+  "n_correct_mean_sentence": 7367,
+  "accuracy": 0.519066260693055,
+  "alignment_counts": {
+    "offsets": 13794
+  },
+  "n_examples_co-occurrence": 3452,
+  "accuracy_conditional_co-occurrence": 0.503476245654693,
+  "accuracy_mean_sentence_co-occurrence": 0.5031865585168018,
+  "n_examples_overlap": 3443,
+  "accuracy_conditional_overlap": 0.5288992158001743,
+  "accuracy_mean_sentence_overlap": 0.5492303223932616,
+  "n_examples_random": 3436,
+  "accuracy_conditional_random": 0.5291036088474971,
+  "accuracy_mean_sentence_random": 0.5250291036088475,
+  "n_examples_taxonomic": 3463,
+  "accuracy_conditional_taxonomic": 0.5148714987005486,
+  "accuracy_mean_sentence_taxonomic": 0.5587640773895466
+}

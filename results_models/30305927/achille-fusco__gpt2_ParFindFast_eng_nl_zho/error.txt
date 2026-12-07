@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/gpfs/scratch1/shared/sperdijk/DutchCOMPS/30305927/run_babylm2026.py", line 212, in main
+    model, tokenizer = load(repo, revision, DTYPES[dtype_name], device, args.cache_dir, args.trust_remote_code)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/scratch1/shared/sperdijk/DutchCOMPS/30305927/run_babylm2026.py", line 120, in load
+    tokenizer = AutoTokenizer.from_pretrained(repo, use_fast=True, **kw)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sperdijk/.conda/envs/babylm2026/lib/python3.12/site-packages/transformers/models/auto/tokenization_auto.py", line 798, in from_pretrained
+    tokenizer_class = get_class_from_dynamic_module(class_ref, pretrained_model_name_or_path, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sperdijk/.conda/envs/babylm2026/lib/python3.12/site-packages/transformers/dynamic_module_utils.py", line 612, in get_class_from_dynamic_module
+    final_module = get_cached_module_file(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sperdijk/.conda/envs/babylm2026/lib/python3.12/site-packages/transformers/dynamic_module_utils.py", line 441, in get_cached_module_file
+    modules_needed = check_imports(resolved_module_file)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sperdijk/.conda/envs/babylm2026/lib/python3.12/site-packages/transformers/dynamic_module_utils.py", line 258, in check_imports
+    raise ImportError(
+ImportError: This modeling file requires the following packages that were not found in your environment: boundary_discovery. Run `pip install boundary_discovery`

@@ -1,0 +1,37 @@
+{
+  "model": "missUG/MissUniverse-c-p",
+  "revision": "main",
+  "leaderboard_names": [
+    "MissUniverse-c-p"
+  ],
+  "leaderboard_xcomps_nl": [
+    50.95
+  ],
+  "dtype": "float32",
+  "limit": null,
+  "seconds": 19.9,
+  "version": "deduped_v30112026",
+  "n_examples": 13672,
+  "n_skipped": 0,
+  "prepend_bos": true,
+  "accuracy_conditional": 0.5209918080748976,
+  "n_correct_conditional": 7123,
+  "accuracy_mean_sentence": 0.5296957284961966,
+  "n_correct_mean_sentence": 7242,
+  "accuracy": 0.5209918080748976,
+  "alignment_counts": {
+    "offsets": 13672
+  },
+  "n_examples_co-occurrence": 3423,
+  "accuracy_conditional_co-occurrence": 0.5150452819164476,
+  "accuracy_mean_sentence_co-occurrence": 0.5074496056091148,
+  "n_examples_overlap": 3391,
+  "accuracy_conditional_overlap": 0.5110586847537599,
+  "accuracy_mean_sentence_overlap": 0.5216750221173695,
+  "n_examples_random": 3512,
+  "accuracy_conditional_random": 0.52249430523918,
+  "accuracy_mean_sentence_random": 0.5182232346241458,
+  "n_examples_taxonomic": 3346,
+  "accuracy_conditional_taxonomic": 0.5355648535564853,
+  "accuracy_mean_sentence_taxonomic": 0.5726240286909743
+}

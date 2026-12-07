@@ -1,0 +1,3 @@
+model,revision,slug,version,n_examples,n_skipped,accuracy_conditional,accuracy_mean_sentence
+meta-llama/Llama-3.1-8B,main,meta-llama__Llama-3.1-8B,deduped_v30112026,13672,0,0.7047981275599766,0.6160766530134582
+meta-llama/Llama-3.1-8B,main,meta-llama__Llama-3.1-8B,original,13794,574,0.5814847034942728,0.5627084239524431

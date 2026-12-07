@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/gpfs/scratch1/shared/sperdijk/DutchCOMPS/30144331/run_babylm2026.py", line 217, in main
+    result = evaluate_xcomps_nl(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/scratch1/shared/sperdijk/DutchCOMPS/30144331/xcomps_nl.py", line 301, in evaluate_xcomps_nl
+    scores = score_sentences(model, tokenizer, items, device, batch_size=batch_size, prepend_bos=prepend_bos)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/scratch1/shared/sperdijk/DutchCOMPS/30144331/xcomps_nl.py", line 261, in score_sentences
+    encoded = [_encode(tokenizer, prefix, stimulus, prepend_bos) for prefix, stimulus in items]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/scratch1/shared/sperdijk/DutchCOMPS/30144331/xcomps_nl.py", line 195, in _encode
+    raise ValueError(f"No property tokens found in {text!r} ({method})")
+ValueError: No property tokens found in 'een sok absorbeert zweet.' (offsets)
