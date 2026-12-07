@@ -1,0 +1,41 @@
+task_id,item_id,item_type,translation,output,errors,parse_error,p_no_mistakes,correct
+c0_old,c0,concept,old,[],,,0.9999260625446471,yes
+c10_old,c10,concept,old,[],,,0.9999575326638249,yes
+c11_old,c11,concept,old,"[""Accuracy: Mistranslation""]",Accuracy: Mistranslation,,0.16414708806522593,no
+c12_old,c12,concept,old,[],,,0.9999904574929891,yes
+c13_old,c13,concept,old,"[""Accuracy: Mistranslation""]",Accuracy: Mistranslation,,0.0004873347676069551,no
+c14_old,c14,concept,old,[],,,0.9991812702380733,yes
+c15_old,c15,concept,old,[],,,0.9999682428364064,yes
+c16_new,c16,concept,new,[],,,0.9958461136535218,yes
+c16_old,c16,concept,old,[],,,0.9999151968036174,yes
+c17_old,c17,concept,old,[],,,0.9999655112648713,yes
+c18_new,c18,concept,new,"[""Accuracy: Mistranslation""]",Accuracy: Mistranslation,,0.14743769988824798,no
+c18_old,c18,concept,old,[],,,0.9999952151619512,yes
+c19_old,c19,concept,old,[],,,0.9999491821611421,yes
+c1_old,c1,concept,old,[],,,0.999988521707181,yes
+c20_old,c20,concept,old,[],,,0.999580001500705,yes
+c21_old,c21,concept,old,[],,,0.999991294963912,yes
+c22_old,c22,concept,old,[],,,0.9999980053666486,yes
+c23_old,c23,concept,old,[],,,0.9999852616956489,yes
+c24_old,c24,concept,old,[],,,0.9998863236852354,yes
+c25_old,c25,concept,old,[],,,0.9999050649369288,yes
+c26_old,c26,concept,old,[],,,0.9999930380338339,yes
+c27_old,c27,concept,old,[],,,0.9999724655039296,yes
+c28_old,c28,concept,old,[],,,0.9999724649214735,yes
+c29_old,c29,concept,old,[],,,0.9999448347988474,yes
+c2_old,c2,concept,old,[],,,0.9700238413368104,yes
+c30_old,c30,concept,old,[],,,0.9999952150926397,yes
+c31_new,c31,concept,new,[],,,0.9999067984943846,yes
+c31_old,c31,concept,old,[],,,0.8646723146313566,yes
+c32_old,c32,concept,old,[],,,0.97017145123502,yes
+c33_old,c33,concept,old,[],,,0.9998599183199155,yes
+c34_old,c34,concept,old,[],,,0.9999986290842621,yes
+c35_old,c35,concept,old,[],,,0.9999308620905848,yes
+c36_old,c36,concept,old,[],,,0.9998721902915522,yes
+c3_old,c3,concept,old,[],,,0.9999885216375088,yes
+c4_old,c4,concept,old,[],,,0.9992789275562498,yes
+c5_old,c5,concept,old,[],,,0.9726225486800048,yes
+c6_old,c6,concept,old,[],,,0.9836229432179497,yes
+c7_old,c7,concept,old,[],,,0.9999599380399653,yes
+c8_old,c8,concept,old,[],,,0.9617239681106812,yes
+c9_old,c9,concept,old,[],,,0.9999727985271512,yes
