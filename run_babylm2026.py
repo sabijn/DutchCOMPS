@@ -47,7 +47,9 @@ job can simply be restarted.
 """
 
 import argparse
+import contextlib
 import gc
+import sys
 import json
 import shutil
 import time
@@ -113,6 +115,33 @@ MISSING = [
 
 def slug_for(repo: str, revision: str) -> str:
     return model_slug(repo, None if revision == "main" else revision[:12])
+
+
+@contextlib.contextmanager
+def repo_code_on_path(repo: str, revision: str, cache_dir: str | None):
+    """Make a repo's own .py files importable while its model is in use.
+
+    Some custom tokenizers import sibling files as if they were installed packages (e.g.
+    `from boundary_discovery import ...` in the ParadigmFinder repos). transformers only copies
+    relatively imported files, so it asks you to `pip install boundary_discovery`, which doesn't
+    exist. Downloading the repo's .py files (no weights) and putting that folder on sys.path fixes
+    this. Afterwards the folder and its modules are removed again, so files with the same name in
+    other repos (tokenizer.py, modeling_hawk.py, ...) can't clash.
+    """
+    from huggingface_hub import list_repo_files, snapshot_download
+
+    if not any(f.endswith(".py") for f in list_repo_files(repo, revision=revision)):
+        yield
+        return
+    code_dir = snapshot_download(repo, revision=revision, cache_dir=cache_dir, allow_patterns=["*.py"])
+    sys.path.insert(0, code_dir)
+    try:
+        yield
+    finally:
+        sys.path.remove(code_dir)
+        for name, mod in list(sys.modules.items()):
+            if (getattr(mod, "__file__", None) or "").startswith(code_dir):
+                del sys.modules[name]
 
 
 def load(repo, revision, dtype, device, cache_dir, trust_remote_code):
@@ -208,7 +237,10 @@ def main() -> None:
         print(f"[{k}/{len(models)}] {repo}@{revision[:12]}: loading ...", flush=True)
         dtype_name = dtype_name or args.dtype
         model = tokenizer = None
+        repo_code = contextlib.ExitStack()
         try:
+            if args.trust_remote_code:
+                repo_code.enter_context(repo_code_on_path(repo, revision, args.cache_dir))
             model, tokenizer = load(repo, revision, DTYPES[dtype_name], device, args.cache_dir, args.trust_remote_code)
             for version in todo:
                 out_dir = out_dirs[version]
@@ -239,6 +271,7 @@ def main() -> None:
             print(f"    FAILED: {traceback.format_exc().strip().splitlines()[-1]}  (see {model_dir / 'error.txt'})", flush=True)
         finally:
             del model, tokenizer
+            repo_code.close()
             gc.collect()
             if device.type == "cuda":
                 torch.cuda.empty_cache()
