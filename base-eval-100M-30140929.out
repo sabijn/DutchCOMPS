@@ -1,0 +1,84 @@
+============================================================================================== 
+Warning! Mixing Conda and module environments may lead to corruption of the
+user environment. 
+We do not recommend users mixing those two environments unless absolutely
+necessary. Note that 
+SURF does not provide any support for Conda environment.
+For more information, please refer to our software policy page:
+https://servicedesk.surf.nl/wiki/display/WIKI/Software+policy+Snellius#SoftwarepolicySnellius-UseofAnacondaandMinicondaenvironmentsonSnellius 
+
+Remember that many packages have already been installed on the system and can
+be loaded using 
+the 'module load <package__name>' command. If you are uncertain if a package is
+already available 
+on the system, please use 'module avail' or 'module spider' to search for it.
+============================================================================================== 
+device=cuda versions=['deduped_v30112026', 'original'] models=38 (shard 0/1)
+[1/38] leukas/Qwenfant-0.4B@main: loading ...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/267 [00:00<?, ?it/s]Loading weights:  17%|█▋        | 45/267 [00:00<00:00, 237.05it/s]Loading weights:  26%|██▌       | 69/267 [00:00<00:02, 81.23it/s] Loading weights:  32%|███▏      | 86/267 [00:01<00:05, 32.74it/s]Loading weights:  35%|███▌      | 94/267 [00:05<00:16, 10.33it/s]Loading weights:  42%|████▏     | 112/267 [00:05<00:10, 15.25it/s]Loading weights:  45%|████▍     | 120/267 [00:07<00:14,  9.89it/s]Loading weights:  50%|████▉     | 133/267 [00:08<00:13, 10.24it/s]Loading weights:  53%|█████▎    | 141/267 [00:15<00:33,  3.77it/s]Loading weights:  64%|██████▎   | 170/267 [00:23<00:25,  3.74it/s]Loading weights:  82%|████████▏ | 219/267 [00:23<00:05,  8.33it/s]Loading weights:  87%|████████▋ | 233/267 [00:24<00:03,  9.62it/s]Loading weights:  94%|█████████▍| 252/267 [00:26<00:01,  9.70it/s]Loading weights: 100%|██████████| 267/267 [00:26<00:00, 10.17it/s]
+    FAILED: ImportError: `Import openpyxl` failed.  Use pip or conda to install the openpyxl package.  (see results/babylm2026/leukas__Qwenfant-0.4B/error.txt)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--leukas--Qwenfant-0.4B
+[2/38] leukas/Qwenfant-0.1B@main: loading ...
+Loading weights:   0%|          | 0/135 [00:00<?, ?it/s]Loading weights:  63%|██████▎   | 85/135 [00:07<00:04, 11.44it/s]Loading weights: 100%|██████████| 135/135 [00:07<00:00, 18.17it/s]
+    FAILED: ImportError: `Import openpyxl` failed.  Use pip or conda to install the openpyxl package.  (see results/babylm2026/leukas__Qwenfant-0.1B/error.txt)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--leukas--Qwenfant-0.1B
+[3/38] 1ghub/babylm-2026-mtl-bigckpt@main: loading ...
+Loading weights:   0%|          | 0/172 [00:00<?, ?it/s]Loading weights:  18%|█▊        | 31/172 [00:00<00:03, 45.86it/s]Loading weights:  21%|██        | 36/172 [00:00<00:02, 45.62it/s]Loading weights:  31%|███▏      | 54/172 [00:02<00:06, 19.10it/s]Loading weights:  65%|██████▌   | 112/172 [00:04<00:02, 22.70it/s]Loading weights: 100%|██████████| 172/172 [00:04<00:00, 37.02it/s]
+[transformers] [1mGPT2LMHeadModel LOAD REPORT[0m from: 1ghub/babylm-2026-mtl-bigckpt
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+mtp_proj.{0, 1, 2}.weight | UNEXPECTED |  | 
+mtp_proj.{0, 1, 2}.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+    FAILED: ImportError: `Import openpyxl` failed.  Use pip or conda to install the openpyxl package.  (see results/babylm2026/1ghub__babylm-2026-mtl-bigckpt/error.txt)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--1ghub--babylm-2026-mtl-bigckpt
+[4/38] 1ghub/babylm-2026-mtl-stage2@main: loading ...
+Loading weights:   0%|          | 0/172 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 23/172 [00:00<00:06, 23.36it/s]Loading weights:  33%|███▎      | 57/172 [00:02<00:05, 20.97it/s]Loading weights:  37%|███▋      | 63/172 [00:04<00:08, 12.88it/s]Loading weights:  66%|██████▋   | 114/172 [00:08<00:04, 12.94it/s]Loading weights: 100%|██████████| 172/172 [00:08<00:00, 21.13it/s]
+[transformers] [1mGPT2LMHeadModel LOAD REPORT[0m from: 1ghub/babylm-2026-mtl-stage2
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+mtp_proj.{0, 1, 2}.weight | UNEXPECTED |  | 
+mtp_proj.{0, 1, 2}.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+    FAILED: ImportError: `Import openpyxl` failed.  Use pip or conda to install the openpyxl package.  (see results/babylm2026/1ghub__babylm-2026-mtl-stage2/error.txt)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--1ghub--babylm-2026-mtl-stage2
+[5/38] 1ghub/babylm-2026-mtl-candDmtpcurr@main: loading ...
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  70%|███████   | 104/148 [00:00<00:00, 290.16it/s]Loading weights:  93%|█████████▎| 138/148 [00:02<00:00, 45.84it/s] Loading weights: 100%|██████████| 148/148 [00:02<00:00, 60.72it/s]
+    FAILED: ImportError: `Import openpyxl` failed.  Use pip or conda to install the openpyxl package.  (see results/babylm2026/1ghub__babylm-2026-mtl-candDmtpcurr/error.txt)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--1ghub--babylm-2026-mtl-candDmtpcurr
+[6/38] NeTSlab/gpt2_parfind_en_nl_zh_equal@main: loading ...
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 12138.62it/s]
+    FAILED: ImportError: `Import openpyxl` failed.  Use pip or conda to install the openpyxl package.  (see results/babylm2026/NeTSlab__gpt2_parfind_en_nl_zh_equal/error.txt)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--NeTSlab--gpt2_parfind_en_nl_zh_equal
+[7/38] drooryck/babylm-macaroni@main: loading ...
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 10920.75it/s]
+    FAILED: ImportError: `Import openpyxl` failed.  Use pip or conda to install the openpyxl package.  (see results/babylm2026/drooryck__babylm-macaroni/error.txt)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--drooryck--babylm-macaroni
+[8/38] exusiaiw/emnlp-babylm-2026-v2@main: loading ...
+Loading weights:   0%|          | 0/90 [00:00<?, ?it/s]Loading weights: 100%|██████████| 90/90 [00:00<00:00, 11838.66it/s]
+    FAILED: ImportError: `Import openpyxl` failed.  Use pip or conda to install the openpyxl package.  (see results/babylm2026/exusiaiw__emnlp-babylm-2026-v2/error.txt)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--exusiaiw--emnlp-babylm-2026-v2
+[9/38] jinx2321/qwen3-babylm2026-multilingual@main: loading ...
+Loading weights:   0%|          | 0/182 [00:00<?, ?it/s]Loading weights:   1%|          | 1/182 [00:00<01:01,  2.97it/s]Loading weights:  13%|█▎        | 23/182 [00:03<00:21,  7.34it/s]Loading weights:  63%|██████▎   | 115/182 [00:05<00:03, 22.33it/s]Loading weights: 100%|██████████| 182/182 [00:05<00:00, 31.03it/s]
+    FAILED: ImportError: `Import openpyxl` failed.  Use pip or conda to install the openpyxl package.  (see results/babylm2026/jinx2321__qwen3-babylm2026-multilingual/error.txt)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--jinx2321--qwen3-babylm2026-multilingual
+[10/38] zondaxyz/babyconceptLM-multi@12d023b28c30: loading ...
+    FAILED: RuntimeError: Tensor.item() cannot be called on meta tensors  (see results/babylm2026/zondaxyz__babyconceptLM-multi@12d023b28c30/error.txt)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--zondaxyz--babyconceptLM-multi
+[11/38] NeTSlab/hawk_switch_mopbf_en_nl_zh_equal@main: loading ...
+Loading weights:   0%|          | 0/262 [00:00<?, ?it/s]Loading weights:  15%|█▌        | 40/262 [00:01<00:10, 20.88it/s]Loading weights:  60%|██████    | 158/262 [00:02<00:01, 93.80it/s]Loading weights: 100%|██████████| 262/262 [00:02<00:00, 122.46it/s]
+    FAILED: ImportError: `Import openpyxl` failed.  Use pip or conda to install the openpyxl package.  (see results/babylm2026/NeTSlab__hawk_switch_mopbf_en_nl_zh_equal/error.txt)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--NeTSlab--hawk_switch_mopbf_en_nl_zh_equal
+[12/38] NeTSlab/hawk_mopbf_en_nl_zh_equal@main: loading ...
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:  32%|███▏      | 81/254 [00:00<00:00, 742.12it/s]Loading weights:  61%|██████▏   | 156/254 [00:00<00:00, 166.19it/s]Loading weights:  76%|███████▌  | 193/254 [00:01<00:00, 175.35it/s]Loading weights: 100%|██████████| 254/254 [00:01<00:00, 250.97it/s]
+    FAILED: ImportError: `Import openpyxl` failed.  Use pip or conda to install the openpyxl package.  (see results/babylm2026/NeTSlab__hawk_mopbf_en_nl_zh_equal/error.txt)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--NeTSlab--hawk_mopbf_en_nl_zh_equal
+[13/38] BabyLM-community/BabyLM-2026-Baseline-GPT2-en_nld_zho_equal@main: loading ...
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  15%|█▍        | 22/148 [00:03<00:20,  6.03it/s]Loading weights:  26%|██▋       | 39/148 [00:06<00:19,  5.58it/s]Loading weights:  49%|████▉     | 73/148 [00:07<00:05, 13.57it/s]Loading weights:  79%|███████▉  | 117/148 [00:07<00:01, 27.47it/s]Loading weights:  95%|█████████▍| 140/148 [00:12<00:00, 10.58it/s]Loading weights: 100%|██████████| 148/148 [00:12<00:00, 11.64it/s]
+[2026-12-04T11:18:48.823] error: *** JOB 30140929 ON gcn135 CANCELLED AT 2026-12-04T11:18:48 DUE to SIGNAL Terminated ***

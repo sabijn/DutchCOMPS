@@ -1,0 +1,124 @@
+============================================================================================== 
+Warning! Mixing Conda and module environments may lead to corruption of the
+user environment. 
+We do not recommend users mixing those two environments unless absolutely
+necessary. Note that 
+SURF does not provide any support for Conda environment.
+For more information, please refer to our software policy page:
+https://servicedesk.surf.nl/wiki/display/WIKI/Software+policy+Snellius#SoftwarepolicySnellius-UseofAnacondaandMinicondaenvironmentsonSnellius 
+
+Remember that many packages have already been installed on the system and can
+be loaded using 
+the 'module load <package__name>' command. If you are uncertain if a package is
+already available 
+on the system, please use 'module avail' or 'module spider' to search for it.
+============================================================================================== 
+device=cuda versions=['deduped_v30112026', 'original'] models=38 (shard 0/1)
+[1/38] leukas/Qwenfant-0.4B@main: loading ...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/267 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 33/267 [00:01<00:08, 28.76it/s]Loading weights:  23%|██▎       | 61/267 [00:03<00:11, 18.27it/s]Loading weights:  48%|████▊     | 128/267 [00:05<00:06, 22.41it/s]Loading weights:  54%|█████▍    | 144/267 [00:06<00:05, 22.86it/s]Loading weights:  58%|█████▊    | 154/267 [00:06<00:04, 23.06it/s]Loading weights: 100%|██████████| 267/267 [00:06<00:00, 39.10it/s]
+    deduped_v30112026: n=13672  conditional=0.6061  mean_sentence=0.5603  align={'offsets': 13672}  (30.0s)
+    original: n=13794  conditional=0.5666  mean_sentence=0.5358  align={'offsets': 13794}  (26.9s)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--leukas--Qwenfant-0.4B
+[2/38] leukas/Qwenfant-0.1B@main: loading ...
+Loading weights:   0%|          | 0/135 [00:00<?, ?it/s]Loading weights:   4%|▍         | 6/135 [00:00<00:03, 39.89it/s]Loading weights:  10%|▉         | 13/135 [00:01<00:15,  7.91it/s]Loading weights:  26%|██▌       | 35/135 [00:05<00:15,  6.56it/s]Loading weights:  56%|█████▌    | 75/135 [00:06<00:04, 13.59it/s]Loading weights: 100%|██████████| 135/135 [00:06<00:00, 21.36it/s]
+    deduped_v30112026: n=13672  conditional=0.5912  mean_sentence=0.5546  align={'offsets': 13672}  (12.9s)
+    original: n=13794  conditional=0.5578  mean_sentence=0.5249  align={'offsets': 13794}  (11.0s)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--leukas--Qwenfant-0.1B
+[3/38] 1ghub/babylm-2026-mtl-bigckpt@main: loading ...
+Loading weights:   0%|          | 0/172 [00:00<?, ?it/s]Loading weights:   2%|▏         | 4/172 [00:00<00:04, 35.82it/s]Loading weights:   5%|▍         | 8/172 [00:00<00:04, 33.24it/s]Loading weights:  10%|▉         | 17/172 [00:00<00:04, 36.20it/s]Loading weights:  12%|█▏        | 21/172 [00:05<00:54,  2.76it/s]Loading weights:  14%|█▍        | 24/172 [00:05<00:43,  3.38it/s]Loading weights:  19%|█▊        | 32/172 [00:05<00:23,  5.96it/s]Loading weights:  20%|██        | 35/172 [00:06<00:28,  4.78it/s]Loading weights:  30%|██▉       | 51/172 [00:06<00:10, 11.58it/s]Loading weights:  48%|████▊     | 83/172 [00:06<00:02, 29.73it/s]Loading weights:  76%|███████▌  | 130/172 [00:07<00:00, 62.58it/s]Loading weights:  88%|████████▊ | 151/172 [00:07<00:00, 74.90it/s]Loading weights: 100%|██████████| 172/172 [00:07<00:00, 23.85it/s]
+[transformers] [1mGPT2LMHeadModel LOAD REPORT[0m from: 1ghub/babylm-2026-mtl-bigckpt
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+mtp_proj.{0, 1, 2}.bias   | UNEXPECTED |  | 
+mtp_proj.{0, 1, 2}.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+    deduped_v30112026: n=13672  conditional=0.6307  mean_sentence=0.5867  align={'offsets': 13672}  (7.6s)
+    original: n=13794  conditional=0.5530  mean_sentence=0.5439  align={'offsets': 13794}  (6.8s)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--1ghub--babylm-2026-mtl-bigckpt
+[4/38] 1ghub/babylm-2026-mtl-stage2@main: loading ...
+Loading weights:   0%|          | 0/172 [00:00<?, ?it/s]Loading weights:  11%|█         | 19/172 [00:00<00:01, 128.28it/s]Loading weights:  19%|█▊        | 32/172 [00:00<00:01, 101.54it/s]Loading weights:  19%|█▊        | 32/172 [00:31<00:01, 101.54it/s]Loading weights:  40%|████      | 69/172 [00:31<00:58,  1.75it/s] Loading weights:  80%|███████▉  | 137/172 [00:31<00:07,  4.79it/s]Loading weights: 100%|██████████| 172/172 [00:31<00:00,  5.38it/s]
+[transformers] [1mGPT2LMHeadModel LOAD REPORT[0m from: 1ghub/babylm-2026-mtl-stage2
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+mtp_proj.{0, 1, 2}.bias   | UNEXPECTED |  | 
+mtp_proj.{0, 1, 2}.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+    deduped_v30112026: n=13672  conditional=0.6407  mean_sentence=0.6017  align={'offsets': 13672}  (68.8s)
+    original: n=13794  conditional=0.5753  mean_sentence=0.5560  align={'offsets': 13794}  (6.8s)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--1ghub--babylm-2026-mtl-stage2
+[5/38] 1ghub/babylm-2026-mtl-candDmtpcurr@main: loading ...
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  11%|█▏        | 17/148 [00:02<00:20,  6.37it/s]Loading weights:  22%|██▏       | 32/148 [01:07<04:47,  2.48s/it]Loading weights:  93%|█████████▎| 138/148 [01:08<00:03,  2.64it/s]Loading weights: 100%|██████████| 148/148 [01:08<00:00,  2.17it/s]
+    deduped_v30112026: n=13672  conditional=0.6134  mean_sentence=0.5791  align={'offsets': 13672}  (6.5s)
+    original: n=13794  conditional=0.5480  mean_sentence=0.5354  align={'offsets': 13794}  (5.6s)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--1ghub--babylm-2026-mtl-candDmtpcurr
+[6/38] NeTSlab/gpt2_parfind_en_nl_zh_equal@main: loading ...
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  14%|█▍        | 21/148 [00:02<00:15,  8.11it/s]Loading weights:  35%|███▌      | 52/148 [00:03<00:05, 16.21it/s]Loading weights: 100%|██████████| 148/148 [00:03<00:00, 41.07it/s]
+    FAILED: ValueError: Token straddles the concept/property boundary in 'een blender voegt lucht toe aan een mengsel.' (offsets)  (see results/babylm2026/NeTSlab__gpt2_parfind_en_nl_zh_equal/error.txt)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--NeTSlab--gpt2_parfind_en_nl_zh_equal
+[7/38] drooryck/babylm-macaroni@main: loading ...
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  39%|███▊      | 57/148 [00:00<00:00, 309.04it/s]Loading weights:  59%|█████▉    | 88/148 [00:00<00:00, 204.57it/s]Loading weights:  74%|███████▍  | 110/148 [00:02<00:01, 28.83it/s]Loading weights: 100%|██████████| 148/148 [00:02<00:00, 55.92it/s]
+    deduped_v30112026: n=13672  conditional=0.5563  mean_sentence=0.5519  align={'offsets': 13672}  (6.3s)
+    original: n=13794  conditional=0.5263  mean_sentence=0.5277  align={'offsets': 13794}  (5.5s)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--drooryck--babylm-macaroni
+[8/38] exusiaiw/emnlp-babylm-2026-v2@main: loading ...
+Loading weights:   0%|          | 0/90 [00:00<?, ?it/s]Loading weights:  42%|████▏     | 38/90 [00:00<00:00, 101.72it/s]Loading weights: 100%|██████████| 90/90 [00:00<00:00, 238.18it/s]
+    deduped_v30112026: n=13672  conditional=0.5983  mean_sentence=0.5664  align={'offsets': 13672}  (7.4s)
+    original: n=13794  conditional=0.5603  mean_sentence=0.5345  align={'offsets': 13794}  (6.2s)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--exusiaiw--emnlp-babylm-2026-v2
+[9/38] jinx2321/qwen3-babylm2026-multilingual@main: loading ...
+Loading weights:   0%|          | 0/182 [00:00<?, ?it/s]Loading weights:   7%|▋         | 13/182 [00:00<00:08, 20.21it/s]Loading weights:  65%|██████▌   | 119/182 [00:02<00:01, 51.93it/s]Loading weights:  90%|████████▉ | 163/182 [00:12<00:01, 11.03it/s]Loading weights: 100%|██████████| 182/182 [00:12<00:00, 14.98it/s]
+    deduped_v30112026: n=13672  conditional=0.5463  mean_sentence=0.5356  align={'offsets': 13672}  (8.1s)
+    original: n=13794  conditional=0.5262  mean_sentence=0.5244  align={'offsets': 13794}  (7.2s)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--jinx2321--qwen3-babylm2026-multilingual
+[10/38] zondaxyz/babyconceptLM-multi@12d023b28c30: loading ...
+    FAILED: RuntimeError: Tensor.item() cannot be called on meta tensors  (see results/babylm2026/zondaxyz__babyconceptLM-multi@12d023b28c30/error.txt)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--zondaxyz--babyconceptLM-multi
+[11/38] NeTSlab/hawk_switch_mopbf_en_nl_zh_equal@main: loading ...
+Loading weights:   0%|          | 0/262 [00:00<?, ?it/s]Loading weights: 100%|██████████| 262/262 [00:00<00:00, 5949.79it/s]
+    deduped_v30112026: n=13672  conditional=0.6065  mean_sentence=0.5578  align={'separate': 13672}  (14.8s)
+    original: n=13794  conditional=0.5787  mean_sentence=0.5384  align={'separate': 13794}  (13.8s)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--NeTSlab--hawk_switch_mopbf_en_nl_zh_equal
+[12/38] NeTSlab/hawk_mopbf_en_nl_zh_equal@main: loading ...
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 12392.30it/s]
+    deduped_v30112026: n=13672  conditional=0.6042  mean_sentence=0.5567  align={'separate': 13672}  (14.4s)
+    original: n=13794  conditional=0.5792  mean_sentence=0.5387  align={'separate': 13794}  (13.3s)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--NeTSlab--hawk_mopbf_en_nl_zh_equal
+[13/38] BabyLM-community/BabyLM-2026-Baseline-GPT2-en_nld_zho_equal@main: loading ...
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   4%|▍         | 6/148 [00:00<00:05, 24.87it/s]Loading weights:  13%|█▎        | 19/148 [00:00<00:02, 55.79it/s]Loading weights:  22%|██▏       | 33/148 [00:00<00:01, 72.82it/s]Loading weights:  28%|██▊       | 42/148 [00:00<00:01, 67.63it/s]Loading weights:  39%|███▉      | 58/148 [00:01<00:02, 35.78it/s]Loading weights:  68%|██████▊   | 100/148 [00:01<00:00, 77.21it/s]Loading weights:  83%|████████▎ | 123/148 [00:01<00:00, 80.14it/s]Loading weights:  91%|█████████ | 134/148 [00:02<00:00, 68.96it/s]Loading weights: 100%|██████████| 148/148 [00:02<00:00, 71.41it/s]
+    deduped_v30112026: n=13672  conditional=0.5549  mean_sentence=0.5355  align={'offsets': 13672}  (6.6s)
+    original: n=13794  conditional=0.5262  mean_sentence=0.5246  align={'offsets': 13794}  (5.5s)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--BabyLM-community--BabyLM-2026-Baseline-GPT2-en_nld_zho_equal
+[14/38] knalin55/gpt2-merged@main: loading ...
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  14%|█▎        | 20/148 [00:00<00:05, 24.46it/s]Loading weights:  24%|██▍       | 36/148 [00:01<00:02, 38.76it/s]Loading weights:  28%|██▊       | 42/148 [00:01<00:02, 40.41it/s]Loading weights:  47%|████▋     | 70/148 [00:01<00:00, 80.83it/s]Loading weights:  68%|██████▊   | 101/148 [00:05<00:03, 14.61it/s]Loading weights:  78%|███████▊  | 116/148 [00:11<00:05,  6.14it/s]Loading weights:  84%|████████▍ | 125/148 [00:14<00:04,  5.29it/s]Loading weights: 100%|██████████| 148/148 [00:14<00:00, 10.09it/s]
+    FAILED: ValueError: No property tokens found in 'een sok absorbeert zweet.' (offsets)  (see results/babylm2026/knalin55__gpt2-merged/error.txt)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--knalin55--gpt2-merged
+[15/38] missUG/MissUniverse-p-cr@main: loading ...
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   3%|▎         | 8/292 [00:00<00:07, 39.29it/s]Loading weights:   5%|▌         | 15/292 [00:00<00:09, 30.35it/s]Loading weights:   8%|▊         | 23/292 [00:00<00:09, 27.03it/s]Loading weights:  10%|▉         | 29/292 [00:00<00:08, 30.74it/s]Loading weights:  12%|█▏        | 36/292 [00:01<00:13, 18.67it/s]Loading weights:  15%|█▍        | 43/292 [00:01<00:12, 20.57it/s]Loading weights:  16%|█▌        | 46/292 [00:02<00:12, 20.32it/s]Loading weights:  17%|█▋        | 49/292 [00:02<00:15, 15.21it/s]Loading weights:  17%|█▋        | 51/292 [00:02<00:18, 13.35it/s]Loading weights:  23%|██▎       | 68/292 [00:03<00:13, 16.49it/s]Loading weights:  25%|██▍       | 72/292 [00:04<00:18, 12.07it/s]Loading weights:  35%|███▍      | 101/292 [00:04<00:06, 28.19it/s]Loading weights:  39%|███▉      | 115/292 [00:05<00:08, 21.77it/s]Loading weights:  43%|████▎     | 127/292 [00:05<00:05, 27.52it/s]Loading weights:  45%|████▌     | 132/292 [00:07<00:11, 13.68it/s]Loading weights:  49%|████▉     | 143/292 [00:07<00:10, 14.85it/s]Loading weights:  51%|█████▏    | 150/292 [00:08<00:11, 12.75it/s]Loading weights:  54%|█████▍    | 158/292 [00:08<00:08, 15.86it/s]Loading weights:  55%|█████▌    | 162/292 [00:09<00:11, 11.69it/s]Loading weights:  57%|█████▋    | 165/292 [00:11<00:19,  6.67it/s]Loading weights:  57%|█████▋    | 167/292 [00:11<00:18,  6.88it/s]Loading weights:  65%|██████▍   | 189/292 [00:11<00:05, 17.64it/s]Loading weights:  66%|██████▌   | 193/292 [00:14<00:15,  6.34it/s]Loading weights:  67%|██████▋   | 196/292 [00:14<00:13,  6.92it/s]Loading weights:  70%|██████▉   | 203/292 [00:15<00:10,  8.65it/s]Loading weights:  71%|███████   | 206/292 [00:15<00:08,  9.58it/s]Loading weights:  72%|███████▏  | 209/292 [00:15<00:09,  8.90it/s]Loading weights:  72%|███████▏  | 211/292 [00:16<00:09,  8.49it/s]Loading weights:  74%|███████▎  | 215/292 [00:16<00:07, 10.84it/s]Loading weights:  74%|███████▍  | 217/292 [00:16<00:07, 10.64it/s]Loading weights:  80%|███████▉  | 233/292 [00:16<00:02, 24.74it/s]Loading weights:  81%|████████  | 237/292 [00:16<00:02, 23.94it/s]Loading weights:  84%|████████▍ | 246/292 [00:17<00:01, 27.48it/s]Loading weights:  86%|████████▌ | 250/292 [00:17<00:01, 24.38it/s]Loading weights:  87%|████████▋ | 255/292 [00:18<00:03,  9.43it/s]Loading weights:  89%|████████▉ | 260/292 [00:19<00:04,  7.66it/s]Loading weights:  90%|████████▉ | 262/292 [00:21<00:07,  4.26it/s]Loading weights:  93%|█████████▎| 271/292 [00:23<00:04,  4.44it/s]Loading weights:  93%|█████████▎| 272/292 [00:24<00:04,  4.04it/s]Loading weights:  97%|█████████▋| 283/292 [00:24<00:01,  7.04it/s]Loading weights: 100%|██████████| 292/292 [00:24<00:00, 11.91it/s]
+    deduped_v30112026: n=13672  conditional=0.5244  mean_sentence=0.5154  align={'offsets': 13672}  (19.1s)
+    original: n=13794  conditional=0.5157  mean_sentence=0.5043  align={'offsets': 13794}  (17.9s)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--missUG--MissUniverse-p-cr
+[16/38] NeTSlab/hawk_film_mopbf_en_nl_zh_equal@main: loading ...
+Loading weights:   0%|          | 0/261 [00:00<?, ?it/s]Loading weights:   8%|▊         | 21/261 [00:00<00:01, 126.41it/s]Loading weights:  13%|█▎        | 34/261 [00:00<00:04, 53.47it/s] Loading weights:  16%|█▌        | 42/261 [00:01<00:06, 33.17it/s]Loading weights:  27%|██▋       | 71/261 [00:01<00:02, 64.84it/s]Loading weights:  48%|████▊     | 125/261 [00:01<00:00, 137.03it/s]Loading weights:  57%|█████▋    | 148/261 [00:02<00:01, 58.84it/s] Loading weights:  90%|█████████ | 235/261 [00:02<00:00, 123.54it/s]Loading weights: 100%|██████████| 261/261 [00:02<00:00, 105.10it/s]
+    deduped_v30112026: n=13672  conditional=0.6110  mean_sentence=0.5721  align={'separate': 13672}  (15.4s)
+    original: n=13794  conditional=0.5817  mean_sentence=0.5462  align={'separate': 13794}  (14.1s)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--NeTSlab--hawk_film_mopbf_en_nl_zh_equal
+[17/38] baby-curriculum-multi/Baby-Curriculum-Multi@main: loading ...
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  20%|██        | 30/148 [00:02<00:10, 11.41it/s]Loading weights:  22%|██▏       | 32/148 [00:03<00:12,  9.17it/s]Loading weights: 100%|██████████| 148/148 [00:03<00:00, 44.77it/s]
+    deduped_v30112026: n=13672  conditional=0.5429  mean_sentence=0.5203  align={'offsets': 13672}  (6.6s)
+    original: n=13794  conditional=0.5221  mean_sentence=0.5107  align={'offsets': 13794}  (5.6s)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--baby-curriculum-multi--Baby-Curriculum-Multi
+[18/38] missUG/MissUniverse-c-p-cr@main: loading ...
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 7999), got 50256. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 7999), got 50256. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   1%|          | 2/292 [00:00<00:18, 15.85it/s]Loading weights:   1%|▏         | 4/292 [00:01<02:10,  2.20it/s]Loading weights:   6%|▌         | 17/292 [00:01<00:21, 12.64it/s]Loading weights:   8%|▊         | 22/292 [00:02<00:33,  7.99it/s]Loading weights:  11%|█▏        | 33/292 [00:03<00:19, 13.29it/s]Loading weights:  13%|█▎        | 37/292 [00:03<00:18, 13.65it/s]Loading weights:  15%|█▌        | 45/292 [00:03<00:13, 17.96it/s]Loading weights:  18%|█▊        | 54/292 [00:03<00:09, 24.35it/s]Loading weights:  20%|██        | 59/292 [00:03<00:09, 24.92it/s]Loading weights:  23%|██▎       | 68/292 [00:04<00:07, 30.41it/s]Loading weights:  25%|██▌       | 73/292 [00:04<00:07, 28.57it/s]Loading weights:  26%|██▋       | 77/292 [00:04<00:11, 19.17it/s]Loading weights:  27%|██▋       | 80/292 [00:05<00:12, 16.43it/s]Loading weights:  31%|███       | 91/292 [00:05<00:11, 17.16it/s]Loading weights:  39%|███▊      | 113/292 [00:05<00:05, 35.35it/s]Loading weights:  41%|████      | 119/292 [00:05<00:04, 36.39it/s]Loading weights:  43%|████▎     | 126/292 [00:06<00:07, 23.56it/s]Loading weights:  55%|█████▍    | 160/292 [00:09<00:09, 13.72it/s]Loading weights:  56%|█████▌    | 164/292 [00:09<00:09, 14.02it/s]Loading weights:  61%|██████    | 177/292 [00:11<00:09, 12.48it/s]Loading weights:  62%|██████▏   | 180/292 [00:12<00:13,  8.39it/s]Loading weights:  62%|██████▏   | 182/292 [00:13<00:13,  8.05it/s]Loading weights:  68%|██████▊   | 198/292 [00:13<00:07, 12.96it/s]Loading weights:  69%|██████▉   | 201/292 [00:16<00:14,  6.10it/s]Loading weights:  70%|██████▉   | 203/292 [00:16<00:13,  6.42it/s]Loading weights:  72%|███████▏  | 211/292 [00:16<00:09,  8.91it/s]Loading weights:  73%|███████▎  | 213/292 [00:16<00:08,  9.36it/s]Loading weights:  75%|███████▌  | 220/292 [00:17<00:06, 10.95it/s]Loading weights:  76%|███████▌  | 222/292 [00:17<00:06, 10.16it/s]Loading weights:  77%|███████▋  | 224/292 [00:18<00:11,  6.14it/s]Loading weights:  82%|████████▏ | 239/292 [00:18<00:03, 13.40it/s]Loading weights:  83%|████████▎ | 242/292 [00:19<00:06,  8.30it/s]Loading weights:  86%|████████▌ | 251/292 [00:20<00:04,  8.22it/s]Loading weights:  88%|████████▊ | 258/292 [00:21<00:03, 10.82it/s]Loading weights:  92%|█████████▏| 269/292 [00:21<00:01, 16.16it/s]Loading weights:  93%|█████████▎| 273/292 [00:21<00:01, 13.13it/s]Loading weights:  95%|█████████▍| 276/292 [00:22<00:01, 13.25it/s]Loading weights:  97%|█████████▋| 282/292 [00:23<00:01,  6.94it/s]Loading weights: 100%|██████████| 292/292 [00:23<00:00, 12.20it/s]
+    deduped_v30112026: n=13672  conditional=0.5261  mean_sentence=0.5309  align={'offsets': 13672}  (19.0s)
+    original: n=13794  conditional=0.5047  mean_sentence=0.5125  align={'offsets': 13794}  (17.9s)
+  removed /scratch-shared/sperdijk/hf_cache/hub/models--missUG--MissUniverse-c-p-cr
+[19/38] missUG/MissUniverse-c-p@main: loading ...
+[2026-12-04T15:20:34.015] error: *** JOB 30144331 ON gcn103 CANCELLED AT 2026-12-04T15:20:34 DUE TO TIME LIMIT ***
