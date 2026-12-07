@@ -117,37 +117,51 @@ def slug_for(repo: str, revision: str) -> str:
     return model_slug(repo, None if revision == "main" else revision[:12])
 
 
+# Weights and other large files that aren't needed to build the tokenizer or import repo code.
+_WEIGHT_PATTERNS = ["*.safetensors", "*.bin", "*.pt", "*.pth", "*.ckpt", "*.h5", "*.msgpack", "*.onnx", "*.gguf",
+                    "checkpoints/*", "original/*", "_run/*", "eval_results/*"]
+
+
+def download_repo_files(repo: str, revision: str, cache_dir: str | None) -> str:
+    """Download everything in the repo except the weights (tokenizer files, configs, .py files)
+    and return the local folder. The tokenizer is loaded from this folder: some custom tokenizers
+    (e.g. ParFindFast) look for tokenizer.json / paradigms.json under the path they are given and
+    fail with "Unable to load vocabulary from file" when that is a Hub id instead of a folder."""
+    from huggingface_hub import snapshot_download
+
+    return snapshot_download(repo, revision=revision, cache_dir=cache_dir, ignore_patterns=_WEIGHT_PATTERNS)
+
+
 @contextlib.contextmanager
-def repo_code_on_path(repo: str, revision: str, cache_dir: str | None):
+def repo_code_on_path(files_dir: str):
     """Make a repo's own .py files importable while its model is in use.
 
     Some custom tokenizers import sibling files as if they were installed packages (e.g.
     `from boundary_discovery import ...` in the ParadigmFinder repos). transformers only copies
     relatively imported files, so it asks you to `pip install boundary_discovery`, which doesn't
-    exist. Downloading the repo's .py files (no weights) and putting that folder on sys.path fixes
-    this. Afterwards the folder and its modules are removed again, so files with the same name in
-    other repos (tokenizer.py, modeling_hawk.py, ...) can't clash.
+    exist. Putting the downloaded repo folder on sys.path fixes this. Afterwards the folder and
+    its modules are removed again, so files with the same name in other repos (tokenizer.py,
+    modeling_hawk.py, ...) can't clash.
     """
-    from huggingface_hub import list_repo_files, snapshot_download
-
-    if not any(f.endswith(".py") for f in list_repo_files(repo, revision=revision)):
+    if not any(Path(files_dir).glob("*.py")):
         yield
         return
-    code_dir = snapshot_download(repo, revision=revision, cache_dir=cache_dir, allow_patterns=["*.py"])
-    sys.path.insert(0, code_dir)
+    sys.path.insert(0, files_dir)
     try:
         yield
     finally:
-        sys.path.remove(code_dir)
+        sys.path.remove(files_dir)
         for name, mod in list(sys.modules.items()):
-            if (getattr(mod, "__file__", None) or "").startswith(code_dir):
+            if (getattr(mod, "__file__", None) or "").startswith(files_dir):
                 del sys.modules[name]
 
 
-def load(repo, revision, dtype, device, cache_dir, trust_remote_code):
-    kw = dict(revision=revision, cache_dir=cache_dir, trust_remote_code=trust_remote_code)
-    tokenizer = AutoTokenizer.from_pretrained(repo, use_fast=True, **kw)
-    model = AutoModelForCausalLM.from_pretrained(repo, torch_dtype=dtype, **kw)
+def load(repo, revision, files_dir, dtype, device, cache_dir, trust_remote_code):
+    # A fast tokenizer is used when there is one; otherwise xcomps_nl aligns tokens by decoding.
+    tokenizer = AutoTokenizer.from_pretrained(files_dir, use_fast=True, trust_remote_code=trust_remote_code)
+    model = AutoModelForCausalLM.from_pretrained(
+        repo, revision=revision, cache_dir=cache_dir, torch_dtype=dtype, trust_remote_code=trust_remote_code
+    )
     return model.to(device).eval(), tokenizer
 
 
@@ -239,9 +253,12 @@ def main() -> None:
         model = tokenizer = None
         repo_code = contextlib.ExitStack()
         try:
+            files_dir = download_repo_files(repo, revision, args.cache_dir)
             if args.trust_remote_code:
-                repo_code.enter_context(repo_code_on_path(repo, revision, args.cache_dir))
-            model, tokenizer = load(repo, revision, DTYPES[dtype_name], device, args.cache_dir, args.trust_remote_code)
+                repo_code.enter_context(repo_code_on_path(files_dir))
+            model, tokenizer = load(
+                repo, revision, files_dir, DTYPES[dtype_name], device, args.cache_dir, args.trust_remote_code
+            )
             for version in todo:
                 out_dir = out_dirs[version]
                 out_dir.mkdir(parents=True, exist_ok=True)
